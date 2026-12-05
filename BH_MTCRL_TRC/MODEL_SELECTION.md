@@ -1,0 +1,1 @@
+Model selection is pending performance gates. Preserve training/test seed separation; tune on held-out validation seeds and freeze protocol before independent test. Existing default.yaml tuning comment uses test seed 4: audit leakage. _m24/_m24b are invalid historical records. Do not select BH-MTCRL by name or best single seed.

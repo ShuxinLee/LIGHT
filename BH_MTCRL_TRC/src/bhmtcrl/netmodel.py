@@ -11,7 +11,7 @@ import sys
 from dataclasses import dataclass, field
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
-SUMO_HOME = os.environ.get("SUMO_HOME", r"D:\SUMO\sumo-1.23.1")
+SUMO_HOME = os.environ.get("SUMO_HOME", "")
 if os.path.join(SUMO_HOME, "tools") not in sys.path:
     sys.path.insert(0, os.path.join(SUMO_HOME, "tools"))
 

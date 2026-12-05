@@ -1,5 +1,6 @@
 name: bhmtcrl
 channels:
+  - pytorch
   - defaults
 dependencies:
   - python=3.9.13
@@ -11,6 +12,8 @@ dependencies:
   - matplotlib=3.5.2
   - pytorch=2.1.1          # CPU build (cpuonly); no CUDA device was available
   - pyyaml=6.0
+  - pyarrow=21.0.0
+  - psutil
   - pip
 # External (not conda): SUMO 1.23.1
 #   SUMO_HOME=D:\SUMO\sumo-1.23.1

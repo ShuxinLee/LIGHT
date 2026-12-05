@@ -26,3 +26,13 @@ data/raw/behavior/*.csv
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Preparation artifacts with unconfirmed redistribution permission.
+ASSET_MANIFEST.csv
+TRC_RESEARCH_READY/
+data/processed/behavior/
+data/processed/automated_vehicle/
+data/processed/emissions/
+research_assets/EXTERNAL_RESEARCH_ASSETS.csv
+research_assets/ABSOLUTE_PATH_REFERENCES.csv
+results/preparation_smoke/

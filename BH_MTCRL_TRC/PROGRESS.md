@@ -1,0 +1,1 @@
+Preparation generated physical-file/hash inventory, raw/full behavior derivatives, DBNet-window feature summaries, environment probe and bounded execution checks. Full historical algorithm adjudication, raw trajectory restoration, licensing, clean Linux and multiprocess checks remain open. See final report for completed/partial status.

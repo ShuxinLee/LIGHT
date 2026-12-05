@@ -1,0 +1,1 @@
+Research objective: TRC study of driving-behavior heterogeneity in mixed-autonomy low-carbon signal control and route guidance. Three HDV styles plus AV; ordinary vehicles only. Current stage: preparation and verification; formal paper drafting paused.

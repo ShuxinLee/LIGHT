@@ -1,0 +1,245 @@
+{
+  "duration_s": 300,
+  "training_episodes": 1,
+  "purpose": "execution only, not performance",
+  "checks": [
+    {
+      "check": "sumo_network_four_types_av_route_and_co2",
+      "status": "PASS",
+      "wall_s": 10.38,
+      "details": {
+        "av_route_command_accepted": true,
+        "route_edges": 4,
+        "co2_mg_s": 752.3543996108729,
+        "note": "route command uses valid remaining path; alternate-route benefit not assessed",
+        "vehicle_types": [
+          "DEFAULT_BIKETYPE",
+          "DEFAULT_CONTAINERTYPE",
+          "DEFAULT_PEDTYPE",
+          "DEFAULT_RAILTYPE",
+          "DEFAULT_TAXITYPE",
+          "DEFAULT_VEHTYPE",
+          "behavior_aggressive",
+          "behavior_av",
+          "behavior_calm",
+          "behavior_neutral"
+        ],
+        "tls_count": 16
+      }
+    },
+    {
+      "check": "fixed_time_300s",
+      "status": "PASS",
+      "wall_s": 2.25,
+      "details": {
+        "co2_kg": 239.69708802962901,
+        "ttt_veh_h": 28.883055555555558,
+        "vkt_km": 181.20636000000002,
+        "mean_queue": 49.25,
+        "completed": 132.0,
+        "unfinished": 9178.0,
+        "mean_travel_time": 127.61363636363636,
+        "mean_waiting_time": 11.515151515151516,
+        "total_distance_km": 181.20636000000002,
+        "reward_sum": 24.16457012499471,
+        "co2_per_km": 1322.785182758646,
+        "steps": 60.0,
+        "_rows": [
+          {
+            "co2_kg": 239.69708802962901,
+            "ttt_veh_h": 28.883055555555558,
+            "vkt_km": 181.20636000000002,
+            "mean_queue": 49.25,
+            "completed": 132,
+            "unfinished": 9178,
+            "mean_travel_time": 127.61363636363636,
+            "mean_waiting_time": 11.515151515151516,
+            "total_distance_km": 181.20636000000002,
+            "reward_sum": 24.16457012499471,
+            "co2_per_km": 1322.785182758646,
+            "by_class_n": {
+              "calm": 65,
+              "aggressive": 15,
+              "av": 47,
+              "neutral": 5
+            },
+            "by_class_tt": {
+              "calm": 134.47692307692307,
+              "aggressive": 95.93333333333334,
+              "av": 120.95744680851064,
+              "neutral": 196.0
+            },
+            "steps": 60
+          }
+        ]
+      }
+    },
+    {
+      "check": "max_pressure_300s",
+      "status": "PASS",
+      "wall_s": 2.59,
+      "details": {
+        "co2_kg": 234.7687511273574,
+        "ttt_veh_h": 28.904722222222226,
+        "vkt_km": 173.65771,
+        "mean_queue": 61.983333333333334,
+        "completed": 129.0,
+        "unfinished": 9181.0,
+        "mean_travel_time": 123.32558139534883,
+        "mean_waiting_time": 10.372093023255815,
+        "total_distance_km": 173.65771,
+        "reward_sum": 24.21127412893806,
+        "co2_per_km": 1351.9051421751294,
+        "steps": 60.0,
+        "_rows": [
+          {
+            "co2_kg": 234.7687511273574,
+            "ttt_veh_h": 28.904722222222226,
+            "vkt_km": 173.65771,
+            "mean_queue": 61.983333333333334,
+            "completed": 129,
+            "unfinished": 9181,
+            "mean_travel_time": 123.32558139534883,
+            "mean_waiting_time": 10.372093023255815,
+            "total_distance_km": 173.65771,
+            "reward_sum": 24.21127412893806,
+            "co2_per_km": 1351.9051421751294,
+            "by_class_n": {
+              "calm": 63,
+              "aggressive": 15,
+              "av": 48,
+              "neutral": 3
+            },
+            "by_class_tt": {
+              "calm": 130.15873015873015,
+              "aggressive": 99.2,
+              "av": 119.66666666666667,
+              "neutral": 159.0
+            },
+            "steps": 60
+          }
+        ]
+      }
+    },
+    {
+      "check": "mp_ecoroute_300s",
+      "status": "PASS",
+      "wall_s": 2.56,
+      "details": {
+        "co2_kg": 235.00203233328898,
+        "ttt_veh_h": 28.901111111111106,
+        "vkt_km": 179.35641999999999,
+        "mean_queue": 58.13333333333333,
+        "completed": 131.0,
+        "unfinished": 9179.0,
+        "mean_travel_time": 125.2442748091603,
+        "mean_waiting_time": 10.755725190839694,
+        "total_distance_km": 179.35641999999999,
+        "reward_sum": 24.209371211058645,
+        "co2_per_km": 1310.2515780215115,
+        "steps": 60.0,
+        "_rows": [
+          {
+            "co2_kg": 235.00203233328898,
+            "ttt_veh_h": 28.901111111111106,
+            "vkt_km": 179.35641999999999,
+            "mean_queue": 58.13333333333333,
+            "completed": 131,
+            "unfinished": 9179,
+            "mean_travel_time": 125.2442748091603,
+            "mean_waiting_time": 10.755725190839694,
+            "total_distance_km": 179.35641999999999,
+            "reward_sum": 24.209371211058645,
+            "co2_per_km": 1310.2515780215115,
+            "by_class_n": {
+              "calm": 61,
+              "aggressive": 15,
+              "av": 51,
+              "neutral": 4
+            },
+            "by_class_tt": {
+              "calm": 127.81967213114754,
+              "aggressive": 99.33333333333333,
+              "av": 124.52941176470588,
+              "neutral": 192.25
+            },
+            "steps": 60
+          }
+        ]
+      }
+    },
+    {
+      "check": "ppo_route_mappo_signal_one_episode_300s",
+      "status": "PASS",
+      "wall_s": 5.97,
+      "details": {
+        "episode": 1,
+        "history": [
+          {
+            "episode": 1,
+            "wall_s": 5.94,
+            "co2_kg": 237.19293878758276,
+            "ttt_veh_h": 28.766111111111115,
+            "vkt_km": 187.48148999999998,
+            "mean_queue": 51.016666666666666,
+            "completed": 133,
+            "unfinished": 9177,
+            "mean_travel_time": 127.0827067669173,
+            "mean_waiting_time": 8.413533834586467,
+            "total_distance_km": 187.48148999999998,
+            "reward_sum": 24.203533575087135,
+            "co2_per_km": 1265.1539028603986,
+            "steps": 60,
+            "signal_pg_loss": -0.00020122765272390097,
+            "signal_v_loss": 3.0480451434850693,
+            "signal_entropy": 0.2725290209054947,
+            "signal_kl": -0.00018758216219794122,
+            "route_pg_loss": -0.0022616107016801834,
+            "route_entropy": 1.301935464143753,
+            "route_kl": -0.001362234354019165,
+            "route_v_loss": 66.16533660888672
+          }
+        ]
+      }
+    },
+    {
+      "check": "existing_checkpoint_load",
+      "status": "PASS",
+      "wall_s": 0.4,
+      "details": [
+        {
+          "file": "results\\raw\\bh_mtcrl_v3\\seed0\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\bh_mtcrl_v3\\seed1\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\bh_mtcrl_v3\\seed2\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\independent_v3\\seed0\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\independent_v3\\seed1\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\mt_no_behavior_v3\\seed0\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\mt_no_behavior_v3\\seed1\\model_final.pt",
+          "episode": 20
+        },
+        {
+          "file": "results\\raw\\mt_no_behavior_v3\\seed2\\model_final.pt",
+          "episode": 20
+        }
+      ]
+    }
+  ]
+}

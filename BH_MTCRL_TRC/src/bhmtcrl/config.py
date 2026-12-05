@@ -26,12 +26,23 @@ def _deep_update(base: Dict[str, Any], extra: Dict[str, Any]) -> Dict[str, Any]:
 
 def load_config(path: str) -> Dict[str, Any]:
     """Load a YAML config, resolving ``includes`` (relative to PROJECT_ROOT)."""
+    if not os.path.isabs(path) and not os.path.exists(path):
+        path = project_path(path)
     with open(path, "r", encoding="utf-8") as fh:
         cfg = yaml.safe_load(fh) or {}
     merged: Dict[str, Any] = {}
     for inc in cfg.pop("includes", []) or []:
         merged = _deep_update(merged, load_config(project_path(inc)))
-    return _deep_update(merged, cfg)
+    merged = _deep_update(merged, cfg)
+    data_root = os.environ.get("TRC_DATA_ROOT")
+    if data_root and "network" in merged:
+        for key in ("net_file", "route_file"):
+            value = merged["network"].get(key, "")
+            if value.replace("\\", "/").startswith("data/"):
+                merged["network"][key] = os.path.join(data_root, *value.replace("\\", "/").split("/")[1:])
+    if os.environ.get("SUMO_BINARY") and "sim" in merged:
+        merged["sim"]["sumo_bin"] = os.environ["SUMO_BINARY"]
+    return merged
 
 
 def resolve(cfg: Dict[str, Any], dotted: str, default: Any = None) -> Any:

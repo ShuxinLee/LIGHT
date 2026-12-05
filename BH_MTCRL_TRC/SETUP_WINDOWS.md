@@ -1,0 +1,2 @@
+Use Python 3.9-compatible environment and SUMO 1.23.1. Existing tested Python: D:/Anconda/python.exe; SUMO: D:/SUMO/sumo-1.23.1.
+For this Conda installation prepend D:/Anconda and D:/Anconda/Library/bin to PATH to load SSL/runtime DLLs. Set SUMO_HOME to SUMO directory, optionally SUMO_BINARY. Run scripts/setup_windows.ps1 -Python <python>. For clean installs use requirements-preparation.txt, reviewing requirements-lock.txt as observed pins; a clean install was not tested. libsumo is optional and absent in tested interpreter.

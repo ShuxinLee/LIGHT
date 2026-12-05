@@ -17,6 +17,7 @@ Accounting layers
 from __future__ import annotations
 
 import os
+import shutil
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Tuple
@@ -32,7 +33,7 @@ from .signal import SignalController
 
 import sys
 
-SUMO_HOME = os.environ.get("SUMO_HOME", r"D:\SUMO\sumo-1.23.1")
+SUMO_HOME = os.environ.get("SUMO_HOME", "")
 if os.path.join(SUMO_HOME, "tools") not in sys.path:
     sys.path.insert(0, os.path.join(SUMO_HOME, "tools"))
 
@@ -90,7 +91,8 @@ class MixedAutonomyEnv:
         self.step_length = float(sim.get("step_length", 1.0))
         self.end = float(sim.get("end", 3600))
         self.clearance = float(sim.get("clearance", 1200))
-        self.sumo_bin = sim.get("sumo_bin", os.path.join(SUMO_HOME, "bin", "sumo.exe"))
+        binary = "sumo.exe" if os.name == "nt" else "sumo"
+        self.sumo_bin = sim.get("sumo_bin") or os.environ.get("SUMO_BINARY") or shutil.which(binary) or os.path.join(SUMO_HOME, "bin", binary)
         self.gui = bool(sim.get("gui", False))
         self.time_to_teleport = float(sim.get("time_to_teleport", -1))
         self.port = int(sim.get("port", 0)) or None

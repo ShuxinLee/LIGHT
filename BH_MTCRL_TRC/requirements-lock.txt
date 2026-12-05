@@ -1,0 +1,12 @@
+# Observed Windows Python 3.9 environment; not a clean cross-platform solver lock.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+torch==2.1.1
+PyYAML==6.0
+pyarrow==21.0.0
+scikit-learn==1.0.2
+statsmodels==0.13.2
+matplotlib==3.5.2
+psutil==5.9.0
+# SUMO/TraCI/sumolib provided by SUMO_HOME/tools, version 1.23.1.
