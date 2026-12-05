@@ -1,0 +1,15 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_algorithm_screening/exp_screen_8_presslight.yml
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false
+
+top_algorithm_200ep:
+  config_name: exp_top_200ep_2_presslight
+  algorithm_name: "PressLight"
+  selected_for_200ep: true
+  behavior_state_enabled: false
+  behavior_reward_enabled: false

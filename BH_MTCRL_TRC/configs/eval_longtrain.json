@@ -1,0 +1,15 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_long",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": false,
+ "test_seeds": [0, 1, 2, 3, 4],
+ "out_dir": "results/eval/longtrain",
+ "methods": [
+  {"label": "FixedTime", "algo": "fixed_time"},
+  {"label": "BH40_s1", "algo": "bh_mtcrl", "train_seed": 1,
+   "ckpt": "results/raw/bh_mtcrl_long/seed1/model_final.pt"}
+ ]
+}

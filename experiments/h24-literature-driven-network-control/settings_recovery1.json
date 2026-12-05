@@ -1,0 +1,31 @@
+{
+  "network": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "route": "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml",
+  "reference_config": "configs/tsc/b22_confirm_ppo_s1121.yml",
+  "native_mp_config": "configs/tsc/b22_maxpressure_screen_s1111.yml",
+  "reference_sim": "configs/sim/b22_confirm_ppo_s1121.cfg",
+  "protocol": "experiments/h24-literature-driven-network-control/protocol_v1.md",
+  "output_root": "outputs/behavior_signal_summary/dbh_h24",
+  "methods": ["maxpressure", "neutral_nmpc", "behavior_nmpc"],
+  "smoke_seed": 1600,
+  "screen_seeds": [1601, 1602, 1603],
+  "smoke_seconds": 600,
+  "screen_seconds": 1800,
+  "step_seconds": 0.5,
+  "action_ticks": 20,
+  "yellow_seconds": 3.0,
+  "expected_intersections": 16,
+  "max_parallel": 2,
+  "wall_timeout_seconds": 5400,
+  "planner": {
+    "interval_seconds": 10,
+    "horizon_intervals": 3,
+    "model_tick_seconds": 1,
+    "yellow_seconds": 3.0,
+    "vehicle_storage_meters": 7.5,
+    "stopped_speed_threshold": 0.1,
+    "headway_seconds": {"calm": 3.0, "neutral": 2.6, "aggressive": 2.4},
+    "startup_seconds": {"calm": 1.0, "neutral": 0.9, "aggressive": 0.8},
+    "type_ids": {"behavior_calm": "calm", "behavior_neutral": "neutral", "behavior_aggressive": "aggressive"}
+  }
+}

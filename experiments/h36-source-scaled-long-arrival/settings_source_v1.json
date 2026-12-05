@@ -1,0 +1,18 @@
+{
+  "stage":"H36A_SOURCE_SCALED_LONG_ARRIVAL",
+  "software_seed":36199,"traffic_authorized":false,"rl_training_authorized":false,
+  "network_file":"data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "native_collector_config":"configs/tsc/fixedtime.yml",
+  "prior_registration":"outputs/behavior_signal_summary/dbh_h35/prediction_fixedtime_v1/registration.json",
+  "prior_outcome_review":"outputs/behavior_signal_summary/dbh_h35/prediction_fixedtime_v1/outcome_review_default_recovery1/independent_outcome_review.json",
+  "protocol":"experiments/h36-source-scaled-long-arrival/protocol_source_v1.md",
+  "output_root":"outputs/behavior_signal_summary/dbh_h36/source_v1",
+  "t_fixed":30,"decision_seconds":10,"step_seconds":0.5,"yellow_seconds":3,
+  "distance_lower_bound_exclusive_m":200,"arrival_radius_m":20,
+  "horizon_rule":"CEIL_MEDIAN_SOURCE_LENGTH_OVER_LIMIT_TO_NATIVE_DECISION",
+  "expected_source_horizon_seconds":80,"source_timeout_seconds":180,
+  "reserved_smoke_seed":36100,"reserved_train_seeds":[36101,36102],
+  "reserved_calibration_seeds":[36103],"reserved_holdout_seeds":[36201,36202],
+  "planned_cohort_stride_seconds":20,"planned_episode_seconds":1800,
+  "future_simulation_authorized":false,"closed_loop_authorized":false,"formal_authorized":false
+}

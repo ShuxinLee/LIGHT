@@ -1,0 +1,23 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_shared_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h6_shared_ppo_lc
+
+redesign_h6:
+  method_name: Shared-PPO-LC
+  hypothesis: behavior_conditioned_parameter_sharing
+  behavior_fusion: none
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

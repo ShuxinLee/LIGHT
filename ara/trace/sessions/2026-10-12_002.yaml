@@ -1,0 +1,56 @@
+session_id: 2026-10-12_002
+recording_phase: post_task_epilogue_after_full_h36_batch_and_closure_completed
+user_goal: Continue registered bounded H36individualarrival prediction study autonomously underoriginal scientific/resourceconstraints.
+provenance:
+  user: Individualbehavior-to-arrival/start/release-to-signal-efficiency mechanism andcontinuationauthorization.
+  ai_suggested: H36source-scaled80s supplement, sameHGB/gates/freshseeds alreadyprospectivelyregistered.
+  ai_executed: Implemented fullactualharness/models/auditor/reviewer, frozenactualinputs, executed/audited andclosed failedcandidate.
+actions:
+  - Firstreadactualstate/findings/log, verifiedtrueWSLnoactiveprocess andaccountsharedquota40%short/78%weeklyinitial.
+  - Newfullprotocol/settings,18fixtures beforetraffic; nofrozenH36B/H35/originalagent/world/trainer edit.
+  - Mechanicallycloned previouscollector/auditor onlyinto newfullversions, appliedlocalbudget/seeds/metadata/stageflow edits.
+  - SixrealHGBsourcefixturefits andexplicitindependenttreeforward,28dimension/80s clipping/missingexactfallback/rowSHA/selectedcoverage/pairedunits/failurestop tested.
+  - RegisteredactualSHA15:09:44.573954UTC;execute python -u scripts/run_h36_prediction.py --run,CPU1thread/max2workers,18000tickbudget.
+  - Qualifiedfresh36101/36102/36103,oncefitprofileSHA beforeactual36201/36202; no olddatafit orheldouttuning.
+  - Allfiverawaudits/evaluate/independentoutcomereview runseriallybycontroller, no duplicatebigreviewwhileactive.
+  - Postcompletionnewsmallreadonlyclosure102checks, actualstylebinarybin witness, no sim/refit.
+  - Maintainedstate/findings/log/reports andpausedsameexistingdbh bytool afterregisteredFAIL; noduplicateautomation.
+results:
+  registered_full_runs_completed: 5
+  failed_running_pending: [0,0,0]
+  environment_ticks: 18000
+  current_cohorts: 435
+  initial_vehicle_rows: 208013
+  arrival_rows: 107517
+  censored_rows: 100496
+  source_tests: {passed: 18, failed: 0}
+  raw_checks: {passed: 98560710, failed: 0}
+  outcome_checks: {passed: 2150, failed: 0}
+  closure_checks: {passed: 102, failed: 0}
+  native_collision_or_teleport: 0
+  negative_local_signed_delay_rows_retained: 1680
+  train_rows: 83236
+  calibration_rows: 41579
+  heldout_rows: [41538,41660]
+  fitted_heads_once: 6
+  model_sha: 40e2336fa0cf79a021ec4c5c5451d62f678db2eb724d94a07e52619a12cd33f5
+  actual_style_binary_bins: [2,2,2]
+  actual_physical_zero_style_bins: [1,1,1]
+  style_feature_splits_all_heads: 0
+  physical_behavior_permutation_restricted_mae_s_identical: [7.102140016298059,7.0089083140528246]
+  paired_label_gain_percent: [0,0]
+  registered_prediction_gate: FAIL_REGISTERED_PREDICTION_GATE
+  learned_policy_updates_or_control_gain_established: false
+decision: ONEsource-scalesupplement closed; noindependently evidencednewboundedcandidate, pauseSAMEdbh insteadofblindarchitectures/heldoutretuning/forcing10%.
+retired_new_heldouts: [36201,36202]
+science_limits:
+  - TrueETA notfabricatedfrom80s restrictedcensoring;2seeds/repeatedsameIDs/routes/types/overlap notunseendrivergeneralization.
+  - Currentstylelabels privilegedsyntheticvTypes, not real individualclassifications fromgriddata.
+  - Predictionnegative notgeneraldriverphysics/controlrefutation; broadhumanC45controlmechanism remainsuntested.
+  - No change toOD/depart/routes/vTypes/demand/nativeSchemeA/fourphases/metrics/zero-safetygates;unfinished kept.
+  - No control/actionvalue/RL/200ep/formal/Word/PDF authorized; noglobaloptimality/paperacceptance/double10% claim.
+engineering_failures: NONE_EXPERIMENT_BATCH_LOCAL_DOC_PATCH_CONTEXT_ERROR_ATOMIC_NO_SCIENCE_ARTIFACT_CHANGE
+automation: {id: dbh, status: PAUSED, interval_minutes_preserved: 30, reason: scientific_bounded_stop_not_quota, duplicate_created: false}
+last_shared_quota_read: {short_remaining_percent: 16, weekly_remaining_percent: 74, exact_task_cost: false}
+nodes_added: [N95,N96,N97]
+claims_added: [C46,C47]

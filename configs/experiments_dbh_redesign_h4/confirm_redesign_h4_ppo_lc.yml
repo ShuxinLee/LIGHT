@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_ppo_lc.yml
+
+model:
+  name: confirm_redesign_h4_ppo_lc
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+
+redesign_h4:
+  phase: independent_confirmation
+  frozen_seeds: [101, 102, 103]

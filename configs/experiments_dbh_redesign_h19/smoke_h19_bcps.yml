@@ -1,0 +1,12 @@
+includes:
+  - configs/experiments_dbh_redesign_h19/smoke_h19_base.yml
+
+model:
+  name: smoke_h19_bcps_ppo
+  h19_mode: aligned
+
+redesign_h19:
+  method_name: BCPS-PPO
+  mode: aligned
+  behavior_input: true
+  capacity_matched_residual: true

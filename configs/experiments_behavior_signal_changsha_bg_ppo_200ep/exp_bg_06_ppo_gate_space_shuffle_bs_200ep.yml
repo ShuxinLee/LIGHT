@@ -1,0 +1,22 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_03_ppo_gate_200ep.yml
+
+world:
+  behavior_perturbation:
+    enabled: true
+    mode: space_shuffle_behavior
+    seed: 42
+    shift_bins: 1
+    preserve_distribution: true
+    log_mapping: true
+
+bg_ppo_200ep:
+  experiment_id: 6
+  method_name: "PPO+Gate Space-Shuffle-BS"
+  behavior_state: true
+  behavior_gate: true
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_reward: false
+  behavior_perturbation: space_shuffle_behavior
+

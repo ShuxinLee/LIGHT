@@ -1,0 +1,82 @@
+includes:
+  - configs/tsc/dqn.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    style_distribution_file: data/behavior/changsha/grid_time_style_distribution_changsha4x4_formal_main_subset.csv
+    intersection_mapping_file: data/behavior/changsha/intersection_grid_mapping.csv
+    simulation_start_time: '2023-09-08 18:30:00'
+    time_bin_minutes: 15
+    default_behavior: uniform
+  behavior_state:
+    enabled: true
+    features:
+      - calm_share
+      - neutral_share
+      - aggressive_share
+      - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: false
+
+model:
+  name: dqn
+  phase: false
+  one_hot: true
+  gamma: 0.99
+  grad_clip: 0.5
+  epsilon: 1.0
+  epsilon_decay: 0.995
+  epsilon_min: 0.05
+  learning_rate: 0.001
+  vehicle_max: 1
+  batch_size: 64
+  hidden_dim: 128
+  update_interval: 64
+  ppo_epochs: 4
+  clip_range: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  global_critic: false
+  use_gpu: true
+  device: cuda
+  diagnostics:
+    q_value_logging: false
+    td_error_logging: false
+    action_distribution_logging: false
+    phase_switching_frequency_logging: false
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+  test_when_train: false
+  buffer_size: 1024
+  action_interval: 10
+  learning_start: 999999
+  update_model_rate: 999999
+  update_target_rate: 999999
+  yellow_length: 3
+
+logger:
+  log_dir: logger
+  replay_dir: replay
+  data_dir: dataset
+  save_rate: 999
+  attention: false
+  get_attention: false
+
+screening:
+  config_name: smoke_screen_1_dqn_bs
+  algorithm_name: "DQN+BS"
+  smoke_ready: true
+  smoke_update_disabled: true
+  blocking_issue: ""

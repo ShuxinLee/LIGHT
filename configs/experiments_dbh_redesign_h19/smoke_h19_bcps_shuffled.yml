@@ -1,0 +1,13 @@
+includes:
+  - configs/experiments_dbh_redesign_h19/smoke_h19_base.yml
+
+model:
+  name: smoke_h19_bcps_ppo_shuffled
+  h19_mode: shuffled
+
+redesign_h19:
+  method_name: BCPS-PPO-Shuffled
+  mode: shuffled
+  behavior_input: true
+  placebo: phase_cyclic_shuffle
+  capacity_matched_residual: true

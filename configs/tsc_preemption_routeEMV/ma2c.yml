@@ -1,0 +1,37 @@
+includes:
+  - configs/tsc_preemption_routeEMV/base.yml
+
+model:
+  name: ma2c
+  learning_rate: 0.0005
+  gamma: 0.97
+  gae_lambda: 0.95
+  update_interval: 512
+  batch_size: 128
+  hidden_dim: 128
+  grad_clip: 0.3
+  entropy_coef: 0.02
+  value_coef: 0.5
+  ac_epochs: 2
+  reward_scale: 0.005
+  stay_bonus: 0.0
+  global_critic: true
+  one_hot: True
+  phase: True
+  train_model: False
+  test_model: True
+  load_model: True
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+  action_interval: 10
+  learning_start: 0
+  buffer_size: 4096
+  update_model_rate: 1
+  update_target_rate: 10
+  yellow_length: 3
+
+logger:
+  save_rate: 20

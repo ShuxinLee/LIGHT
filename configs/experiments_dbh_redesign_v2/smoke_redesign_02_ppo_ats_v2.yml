@@ -1,0 +1,11 @@
+includes:
+  - configs/experiments_dbh_redesign_v2/exp_redesign_02_ppo_ats_v2.yml
+
+model:
+  name: smoke_redesign_02_ppo_ats_v2
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+

@@ -1,0 +1,16 @@
+includes:
+  - configs/experiments_dbh_redesign_v2/exp_redesign_03_dbh_film_ppo_v2.yml
+
+model:
+  name: exp_redesign_04_dbh_experts_ppo_v2
+  expert_scale: 0.5
+
+redesign_v2:
+  method_name: DBH-Experts-PPO
+  observation: advanced_traffic_plus_reliability_aware_behavior
+  representation: behavior_conditioned_residual_experts
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

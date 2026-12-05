@@ -1,0 +1,54 @@
+includes:
+- configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_02_ppo_concat_bs_200ep.yml
+world:
+  network: changsha4x4
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    style_distribution_file: data/behavior/changsha/coverage_masks/grid_time_style_distribution_changsha4x4_formal_main_subset_coverage_75_seed42.csv
+    intersection_mapping_file: data/behavior/changsha/intersection_grid_mapping.csv
+    simulation_start_time: '2023-09-08 18:30:00'
+    time_bin_minutes: 15
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+  behavior_perturbation:
+    enabled: false
+    mode: none
+model:
+  name: ppo
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  behavior_gate: false
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_confidence_gate: false
+  use_gpu: true
+  device: cuda
+  log_behavior_gate: false
+  diagnostic_log_interval_steps: 60
+  diagnostic_dir: outputs/behavior_signal_7g_coverage_sensitivity/changsha/diagnostics/exp_7g_coverage_coverage_75_dbh_drl_ppo
+trainer:
+  episodes: 100
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false
+partc_7g:
+  stage: 7G-A
+  experiment_type: coverage
+  scenario: coverage_75
+  method: DBH-DRL(PPO)
+  engineering_name: PPO+Concat-BS
+  demand_scale: ''
+  coverage_level: coverage_75
+  smoke: false
+  only_signal_control_boundary: true
+  behavior_reward: false
+  behavior_graph: false
+  behavior_confidence: false

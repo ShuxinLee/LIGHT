@@ -1,0 +1,27 @@
+session:
+  id: 2026-09-05_001
+  timestamp: '2026-09-05'
+  summary: H18 is implemented and smoke-tested, not efficacy-validated.
+events_logged:
+  - {type: decision, id: N02, provenance: ai-suggested, summary: Selected supervised action-wise queue forecasts}
+  - {type: experiment, id: N03, provenance: ai-executed, summary: Four smoke runs and 224 regression tests pass}
+  - {type: decision, id: N04, provenance: ai-suggested, summary: Formal entry remains locked}
+  - {type: claim, id: C01, provenance: ai-suggested, summary: Prediction and control advantage remain untested}
+  - {type: claim, id: C02, provenance: ai-executed, summary: Bounded implementation tests passed}
+ai_actions:
+  - action: Added isolated agent, provider, four configs and wrappers, launcher, audit, tests and protocol.
+    provenance: ai-executed
+    files_changed: [agent/behavior_queue_dynamics_ppo.py, utils/behavior/action_queue_provider.py, scripts/run_dbh_h18_smoke.py, scripts/audit_dbh_h18_smoke.py, tests/test_dbh_h18.py]
+  - action: Backed up and repaired four status output paths without rerunning or altering metrics.
+    provenance: ai-executed
+    files_changed: [outputs/behavior_signal_summary/dbh_redesign_h18_smoke]
+claims_touched:
+  - {id: C01, action: created, provenance: ai-suggested}
+  - {id: C02, action: created, provenance: ai-executed}
+open_threads:
+  - Versioned 7F final-test endpoint repair; do not silently replace historical tables
+  - Common held-out predictive check and phase-level placebo strength
+  - Complete-batch final-test analyzer and formal entry freeze
+ai_suggestions_pending:
+  - H18 structural choice is AI-selected in response to a user redesign request
+  - H17 is deferred, not rejected by an efficacy experiment

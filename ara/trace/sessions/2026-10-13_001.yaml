@@ -1,0 +1,59 @@
+session_id: 2026-10-13_001
+recording_phase: post_task_epilogue_after_h37_complete_audited_closed_and_automation_paused
+user_goal: Continue individual-driving-response timing information to signal-efficiency research.
+provenance:
+  user: Broad mechanism and autonomous continuation authorization, not confirmation of specific formula or gates.
+  ai_suggested: ONEH37 acceleration-ceiling exclusion and prospective windows/gates/fresh seeds.
+  ai_executed: Source/runtime implementation, registration, freshshadow collection, independent audits and bounded closure.
+actions:
+  - Readactualstate/findings/log, verifiednoactiveWSLresearch andsharedquota/resources beforework.
+  - Audited pinnedSUMO1.19 current getters/maxNextSpeed and immutablegeometry/vType assumptions.
+  - AddedpureH37bound/sourceprotocol/tests/checker,10fixtures/428checksPASS beforetraffic.
+  - Addedindependentruntime8fixtures/harness/current-profile reader/streamingauditor.
+  - Separatelyfroze37100actualconfig/input/source/library/initialization and600ticksmoke budget.
+  - Qualifiedsmoke then separatelyregistered37101/02 unchanged1800s each;max1CPUworker.
+  - Whilecontroller/child/auditor active onlylightmonitor andmutable progressrecords;noduplicateor frozenedit.
+  - Aftercontroller finished addedsmallreadonlywindow-result accounting1495checks,notbigrawauditrepeat.
+  - Savednegativefullreport/state/findings/log,retiredfreshseeds,paused SAMEdbh existingmonitor.
+results:
+  fixture_tests: {source: 10, runtime: 8, failed: 0}
+  source_checks: {passed: 428, failed: 0}
+  smoke_seed: 37100
+  smoke_ticks: 600
+  smoke_raw_checks: {passed: 2012339, failed: 0}
+  full_seeds: [37101, 37102]
+  full_completed: 2
+  full_failed_running_pending: [0, 0, 0]
+  full_ticks: 7200
+  full_raw_checks: {passed: 74399469, failed: 0}
+  eligible_node_windows_per_full_seed: [2160, 2160]
+  individual_extra_correct_per_full_seed: [4, 4]
+  permutation_extra_correct_per_full_seed: [5, 4]
+  individual_extra_nodes_per_full_seed: [4, 3]
+  extra_window_incidence_percent_not_control_gain: [0.1851851851851852, 0.1851851851851852]
+  individual_physical_false_certificates: [0, 0]
+  native_collision_or_teleport: 0
+  full_negative_signed_local_delay_retained: [275, 354]
+  full_unfinished_trips: [1590, 1581]
+  full_simulation_wall_seconds: [105.383379734, 105.42290087100002]
+  full_audit_wall_seconds: [64.558721505, 65.922374263]
+  closure_checks: {passed: 1495, failed: 0}
+  original_gate: FAIL_REGISTERED_ACTION_LEVERAGE_GATE
+  fit_or_rl_updates: 0
+  behavior_changed_signal_actions: false
+  control_gain_or_formal_dual10_established: false
+decision: CloseONEH37candidate withoutwindow/gate/seedtuning oradditionaldata;noevidencednewregisteredhypothesis, scientificpause notquota/resourceblock.
+limits:
+  - Currentaccelerationupperbound doesnotpredict exactETA/startup/headway andisnot switchsafetycertificate.
+  - Drivergetters privilegedcontrolledinput;SpeedFactor/AllowedSpeed loggedonly,not strictcaps.
+  - Initialallincomingedge unionavoidfutureintentassumption;actualnewentry/phase/route/type/source-bound audited.
+  - C45broaderhumanmechanism remainscontrolUNTESTED, notgenerallyrefutedbythiscandidate.
+  - FixedOD/depart/routes/vTypes/demand/nativeSchemeA/fourphase/metrics/zero-safety andallunfinished unchanged.
+  - No oldretired/formal/heldout fitting,teacher/oracle/save-load,newRL/Word/PDF/globaloptimality orforced10%.
+automation: {id: dbh, status: PAUSED, interval_minutes: 30, duplicate_created: false, reason: scientific_bounded_stop}
+last_shared_quota_read: {short_remaining_percent: 77, weekly_remaining_percent: 69, exact_task_cost: false}
+nodes_added: [N98, N99, N100, N101, N102]
+claims_added: [C48, C49]
+open_threads:
+  - Broadhumanmechanism remainsunsettled;newindependentlyevidencedboundedhypothesis required before moretraffic.
+ai_suggestions_pending: []

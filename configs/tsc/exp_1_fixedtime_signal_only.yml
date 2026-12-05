@@ -1,0 +1,10 @@
+includes:
+  - configs/experiments_behavior_signal/1_fixedtime_signal_only.yml
+
+world:
+  seed: 42
+
+trainer:
+  episodes: 1
+  steps: 100
+  test_steps: 100

@@ -1,0 +1,6 @@
+Method,Behavior State,Travel Time mean ± std,Queue Length mean ± std,Delay mean ± std,Throughput mean ± std,Main Rank,Remark
+PPO/IPPO,No,357.0030 ± 4.1040,10.1219 ± 1.5676,0.3022 ± 0.0073,8789.0000 ± 64.2106,4,PPO base without behavior state
+PPO/IPPO+BS,Yes,353.3848 ± 0.4538,8.9830 ± 0.1014,0.2962 ± 0.0008,8828.6667 ± 6.6583,1,Best overall among candidate methods
+DQN+BS,Yes,353.4751 ± 0.5442,9.0836 ± 0.0745,0.2952 ± 0.0020,8812.6667 ± 6.4291,2,"Strong baseline, close performance"
+PressLight,No,354.5912 ± 0.9676,9.1979 ± 0.1283,0.2948 ± 0.0016,8822.3333 ± 6.8069,3,Stable pressure-based baseline
+PressLight+BS,Yes,358.8635 ± 6.2867,12.1134 ± 4.8675,0.3080 ± 0.0158,8601.0000 ± 385.3816,5,Seed-sensitive in current experiment

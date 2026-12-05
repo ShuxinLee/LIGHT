@@ -1,0 +1,38 @@
+includes:
+  - configs/tsc/base.yml
+
+trainer:
+  learning_start: 0
+  buffer_size: 1024
+  update_model_rate: 1
+  update_target_rate: 10
+  test_when_train: False
+
+model:
+  name: "mappo"
+  train_model: True
+  test_model: True
+  load_model: False
+  graphic: False
+  vehicle_max: 1
+  learning_rate: 0.0003
+  batch_size: 64
+  gamma: 0.99
+  grad_clip: 0.5
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ppo_epochs: 4
+  update_interval: 1024
+  entropy_coef: 0.01
+  value_coef: 0.5
+  hidden_dim: 128
+  reward_scale: 0.01
+  stay_bonus: 0.0
+  global_critic: True
+  one_hot: True
+  phase: True
+
+logger:
+  save_model: True
+  save_rate: 5
+  attention: False

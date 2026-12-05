@@ -1,0 +1,33 @@
+% Abstract
+Urban traffic management now faces two simultaneous transitions: the gradual
+electrification of the fleet and the gradual automation of the driver. Neither is
+uniform, and both unfold on top of a human driver population whose behaviour is
+itself heterogeneous. This paper asks how driving-behaviour heterogeneity and
+automated-vehicle (AV) penetration jointly shape network traffic states,
+intersection discharge capacity and vehicle carbon dioxide emissions, and whether
+the spatial allocation of demand through route guidance and the temporal
+allocation of capacity through signal control can be coordinated to reduce
+emissions without degrading efficiency. We build a behaviour-heterogeneous
+mixed-autonomy simulation environment on a 16-intersection sub-network of
+Changsha, China, with calm, neutral and aggressive human drivers calibrated from
+4.52 million trip records and AVs represented by a distinct car-following and
+lane-changing parameterisation rather than a copy of the calm class. Saturation
+headways are measured for each class with a dedicated single-lane discharge
+experiment (2.088 s, 1.646 s, 1.439 s and 1.400 s respectively; fitted
+heterogeneity correction $\kappa=0.054$, $R^2=0.995$). On this environment we
+implement BH-MTCRL, a multi-timescale cooperative reinforcement learning
+framework that couples a group-based route-guidance policy deciding every 60 s
+with a multi-agent signal policy deciding every 5 s, links the two through
+behaviour-aware arrival and capacity signals, and introduces a joint
+action-value critic with counterfactual credit assignment. All reported numbers
+come from SUMO/PHEMlight simulations with paired fleets across methods. The
+results are deliberately reported as they were obtained, including the parts that
+did not work: at the training horizon the best learned run is within 2.1\,\% of
+fixed time and not significantly different from it, while averaged over training
+seeds the learned joint policy is 9.75\,\% worse than fixed time and 11.4\,\% worse
+than a tuned max-pressure controller combined with eco-routing over the full demand
+horizon, the counterfactual critic fails to resolve route-side counterfactuals, and
+the emission benefit of coordination does not survive a change of decision
+horizon. We quantify what heterogeneity does and does not explain, decompose the
+route and signal contributions to emissions, and discuss what these negative
+findings imply for the design of carbon-aware cooperative control.

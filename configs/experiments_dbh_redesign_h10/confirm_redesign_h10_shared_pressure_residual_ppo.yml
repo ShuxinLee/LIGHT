@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h10/exp_redesign_h10_shared_pressure_residual_ppo.yml
+
+model:
+  name: confirm_redesign_h10_shared_pressure_residual_ppo
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+
+redesign_h10:
+  phase: independent_confirmation
+  frozen_seeds: [201, 202, 203]

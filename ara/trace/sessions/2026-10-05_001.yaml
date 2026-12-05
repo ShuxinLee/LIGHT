@@ -1,0 +1,137 @@
+session_id: 2026-10-05_001
+date: '2026-10-05'
+timestamp: '2026-10-05T02:13:23Z'
+mode: post_task_epilogue
+scope: read_only_failure_review_and_bounded_negative_closure_not_formal_algorithm_acceptance
+user_intent:
+  provenance: user
+  statement: Preserve failures and seeds;independently review records;close candidates failing necessary gates and pause the same automation without blind scans.
+events_logged:
+  - id: N37
+    type: experiment
+    provenance: ai-executed
+    summary: Existing streaming failure review completed; separate metadata and arithmetic verifier passes7461checks.
+  - id: N38
+    type: dead_end
+    provenance: ai-executed
+    summary: Both Q arms fail safety;APC delay worsens against safe neutral N-MPC;two observed BH queue increments fail necessary win count.
+  - id: N39
+    type: decision
+    provenance: ai-executed
+    summary: Applied the human-defined stop rule;closed H29E and verified existing dbh automation PAUSED.
+ai_actions:
+  provenance: ai-executed
+  fresh_simulations_launched: 0
+  frozen_sources_configs_inputs_changed: false
+  original_agent_world_trainer_modified: false
+  retained_all_seeds_and_failures: true
+  new_verifier: scripts/verify_h29_failure_review_outputs_v1.py
+  new_tests: tests/test_h29_closure_verification.py
+  updated_records: [research-state.yaml, findings.md, research-log.md]
+  new_report: outputs/behavior_signal_summary/dbh_h29/h29e_closure_report.md
+  word_or_pdf_generated: false
+completion:
+  provenance: ai-executed
+  planned_tasks: 15
+  completed: 14
+  failed: 1
+  running: 0
+  pending: 0
+  live_experiment_review_auditor_processes: 0
+  failed_run: h29e_bh_apc_ddqn_train1823_test1923
+  failure: PermissionError during atomic status replacement
+  external_lock_cause_known: false
+  whole_batch_engineering_passed: false
+  original_audit_checks: 1255
+  original_audit_passed: 1251
+  original_audit_expected_completeness_failed: 4
+  original_audit_unexpected_failed: 0
+  partial_audit_passed: 51
+  secondary_verification_passed: 7461
+  secondary_verification_failed: 0
+  unit_tests_passed: 14
+  partial_full_training_episodes: 37
+  partial_next_episode_decisions: 1
+  partial_ticks: 133220
+  partial_decisions: 6661
+  partial_optimizer_steps: 6658
+  missing_bh_test_seed: 1923
+  no_missing_metric_imputation: true
+  input_hashes_verified: 112
+  library_hashes_verified: 2
+  frozen_review_source_hashes_verified: 3
+  streamed_physical_ticks_in_original_review: 1623620
+  secondary_verifier_does_not_claim_second_large_tick_reconstruction: true
+negative_results:
+  provenance: ai-executed
+  qualified_external_baseline_in_this_screen: neutral_nmpc
+  comparison_is_not_global_best_baseline_claim: true
+  apc_vs_neutral_nmpc:
+    paired_seeds: [1921, 1922, 1923]
+    queue_gain_mean_pct: 11.889489080838931
+    queue_gain_sample_sd_pp: 3.654386388185773
+    dimensionless_delay_gain_mean_pct: -10.662193823168366
+    dimensionless_delay_gain_sample_sd_pp: 4.230918285559684
+    travel_time_gain_mean_pct: 1.5221273720431683
+    throughput_gain_mean_pct: 0.46741753049188206
+  bh_vs_matched_apc:
+    observed_endpoint_seeds: [1921, 1922]
+    queue_gain_pct: [-10.505934577968077, -0.10414876430757619]
+    delay_gain_pct: [-1.4642670875953072, 5.723806568309923]
+    observed_queue_wins: 0
+    maximum_possible_three_seed_queue_wins: 1
+    required_queue_wins: 2
+    three_seed_mean_computed: false
+  whole_run_teleports:
+    ppo: [652, 1278, 645]
+    apc_ddqn: [121, 118, 109]
+    bh_apc_ddqn_observed_including_partial: [218, 100, 122]
+    maxpressure: [4, 0, 1]
+    neutral_nmpc: [0, 0, 0]
+  registered_zero_teleport_gate_relaxed: false
+  final_dual_ten_percent_established: false
+  control_gain_is_not_behavior_increment: true
+  independent_formal_or_global_optimality_established: false
+operations:
+  provenance: ai-executed
+  same_automation_id: dbh
+  automation_status: PAUSED
+  actual_saved_automation_verified: true
+  duplicate_automation_created: false
+  quota_timestamp_utc: '2026-10-05T02:03:48Z'
+  account_short_remaining_pct: 75
+  account_weekly_remaining_pct: 37
+  account_capacity_is_not_task_specific_cost: true
+  measured_wsl_available_memory_mib: 18903
+  measured_wsl_total_memory_mib: 19669
+  swap_used_mib: 0
+  gpu_used_mib: 1584
+  gpu_total_mib: 16303
+  quota_purchases_or_redemptions: false
+boundaries:
+  - Actual stopped queue uses speed less than0.1m/s;delay is dimensionless speed loss,not seconds per vehicle.
+  - All16signalized nodes retain original OD,departures,route paths,vTypes,reward and four native actions.
+  - Synthetic behavior labels are privileged controlled inputs;current firstTLS intention is not future executed turn truth.
+  - Retired seeds and reserved confirmation/formal tests remain unused and unread.
+  - Full-batch engineeringFAIL and missing BH endpoint remain;record-verificationPASS is a separate statement.
+  - Refutation is limited to the registered H29E candidate,not all behavior-aware signal control.
+claims_touched:
+  - id: C16
+    action: refuted_in_registered_scope
+    provenance: ai-executed
+  - id: C21
+    action: revised_with_historical_launch_retained
+    provenance: ai-executed
+  - id: C22
+    action: created_supported
+    provenance: ai-executed
+open_threads: []
+ai_suggestions_pending: []
+next:
+  provenance: ai-executed
+  action: No automatic experiment;future research requires independently motivated evidence and a new prospective bounded protocol.
+evidence:
+  - outputs/behavior_signal_summary/dbh_h29/h29e_closure_report.md
+  - outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/independent_audit.json
+  - outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/failure_review_v1/partial_raw_audit.json
+  - outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/failure_review_v1/closure_verification_v1.json

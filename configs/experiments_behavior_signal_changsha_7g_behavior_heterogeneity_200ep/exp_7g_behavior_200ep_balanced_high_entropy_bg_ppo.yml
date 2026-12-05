@@ -1,0 +1,63 @@
+includes:
+- configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_03_ppo_gate_200ep.yml
+world:
+  network: changsha4x4_behavior_balanced_high_entropy
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  behavior_data:
+    enabled: true
+    style_distribution_file: data/behavior/changsha/heterogeneity_scenarios/behavior_state_balanced_high_entropy.csv
+    intersection_mapping_file: data/behavior/changsha/intersection_grid_mapping.csv
+    simulation_start_time: '2023-09-08 18:30:00'
+    time_bin_minutes: 15
+    default_behavior: uniform
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+  behavior_perturbation:
+    enabled: false
+    mode: none
+model:
+  name: bcg_ppo
+  use_behavior_gate: true
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  behavior_gate: true
+  behavior_graph: false
+  behavior_confidence: false
+  behavior_confidence_gate: false
+  use_gpu: true
+  device: cuda
+  log_behavior_gate: true
+  diagnostic_log_interval_steps: 60
+  diagnostic_dir: outputs/behavior_signal_7g_behavior_heterogeneity_200ep/changsha/diagnostics/exp_7g_behavior_200ep_balanced_high_entropy_bg_ppo
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false
+partc_7g_d_behavior_heterogeneity:
+  stage: 7G-D-Driving-Behavior-Heterogeneity-Sensitivity-200ep
+  scenario_name: balanced_high_entropy
+  method: BG-PPO
+  engineering_name: PPO+Gate
+  behavior_composition:
+    calm: 0.34
+    neutral: 0.33
+    aggressive: 0.33
+  behavior_state_file: data/behavior/changsha/heterogeneity_scenarios/behavior_state_balanced_high_entropy.csv
+  route_file: data/sumo/changsha4x4/heterogeneity_scenarios/balanced_high_entropy.rou.xml
+  vtype_file: data/sumo/changsha4x4/heterogeneity_scenarios/balanced_high_entropy.vtype.xml
+  route_equivalence_audit: data/sumo/changsha4x4/heterogeneity_scenarios/balanced_high_entropy_route_equivalence_audit.md
+  synthetic_behavior_profile: true
+  demand_scale: 1.0
+  behavior_reward: false
+  behavior_graph: false
+  behavior_confidence: false
+  smoke: false

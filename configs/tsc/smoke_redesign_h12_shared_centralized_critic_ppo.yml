@@ -1,0 +1,2 @@
+includes:
+  - configs/experiments_dbh_redesign_h12/smoke_redesign_h12_shared_centralized_critic_ppo.yml

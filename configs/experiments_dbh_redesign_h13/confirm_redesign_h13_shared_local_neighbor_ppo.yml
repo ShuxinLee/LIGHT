@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h13/exp_redesign_h13_shared_local_neighbor_ppo.yml
+
+model:
+  name: confirm_redesign_h13_shared_local_neighbor_ppo
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+
+redesign_h13:
+  phase: independent_confirmation
+  frozen_seeds: [261, 262, 263]

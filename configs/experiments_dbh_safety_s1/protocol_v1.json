@@ -1,0 +1,24 @@
+{
+  "protocol": "experiments/s1-signal-execution-safety/protocol_v1.md",
+  "protocol_sha256": "F16EFCBAFE3F91DB1A542B9F615F5EACF90279C14CDF57C4DC46375B1AC6344E",
+  "sim_config": "configs/sim/changsha4x4_behavior_spatially_heterogeneous.cfg",
+  "reference_config": "configs/tsc/smoke_redesign_h18_base.yml",
+  "output_root": "outputs/behavior_signal_summary/dbh_safety_s1/v1",
+  "seeds": [421, 422, 423],
+  "conditions": {
+    "legacy_step1p0": {"strict": false, "step_length": 1.0},
+    "strict_step1p0": {"strict": true, "step_length": 1.0},
+    "legacy_step0p5": {"strict": false, "step_length": 0.5},
+    "strict_step0p5": {"strict": true, "step_length": 0.5}
+  },
+  "physical_seconds": 3600,
+  "decision_interval_seconds": 10,
+  "yellow_duration_seconds": 3.0,
+  "intersections": 16,
+  "actions": 4,
+  "demand_scale": 1.0,
+  "expected_departures": 9310,
+  "max_parallel": 1,
+  "run_timeout_seconds": 1800,
+  "control_training_authorized": false
+}

@@ -1,0 +1,122 @@
+session_id: 2026-10-06_001
+date: '2026-10-06'
+timestamp: '2026-10-06T01:27:27Z'
+mode: post_task_epilogue
+scope: new_algorithm_design_and_source_only_prototype_not_traffic_validation
+user_intent:
+  provenance: user
+  statement: Redesign the algorithm; continue authorized autonomous research without reopening closed experiments.
+events_logged:
+  - id: N40
+    type: pivot
+    provenance: user
+    summary: User explicitly requests algorithm redesign after H29 bounded negative closure.
+  - id: N41
+    type: question
+    provenance: ai-suggested
+    summary: New reference-relative paired dynamics model with a small optional style residual and joint-action abstention.
+  - id: N42
+    type: experiment
+    provenance: ai-executed
+    summary: Forty-four H30 fixtures and seventy-seven selected regression fixtures PASS; historical hashes unchanged.
+  - id: N43
+    type: decision
+    provenance: ai-executed
+    summary: Correct single-node support gap before data; retain v1; resume same monitor for bounded fresh H30 work only.
+ai_actions:
+  provenance: ai-executed
+  fresh_simulations_launched: 0
+  policy_training_launched: false
+  closed_experiments_rerun: false
+  original_agent_world_trainer_modified: false
+  retained_all_seeds_and_failures: true
+  new_model: utils/traffic/reference_pareto_dynamics.py
+  new_tests: tests/test_h30_reference_pareto_dynamics.py
+  new_source_checker: scripts/check_h30_architecture.py
+  new_design_directory: experiments/h30-reference-pareto-dynamics/
+  new_report: outputs/behavior_signal_summary/dbh_h30/h30a_architecture_report.md
+  updated_records: [research-state.yaml, findings.md, research-log.md]
+  word_or_pdf_generated: false
+checks:
+  provenance: ai-executed
+  source_only_status: SOFTWARE_ONLY_PASS
+  new_fixtures_passed: 44
+  new_fixture_seconds: 0.046
+  selected_regression_fixtures_passed: 77
+  selected_regression_seconds: 1.843
+  protected_original_hashes_verified: 112
+  protected_library_hashes_verified: 2
+  h30_registered_hashes_verified: 16
+  hash_helper_initial_failure: AttributeError for hashlib.file_digest under Python3.10
+  compatible_read_only_hash_helper_passed: true
+  source_registration_utc: '2026-10-06T01:21:43.641833Z'
+  source_completion_utc: '2026-10-06T01:21:44.567470Z'
+  preparation_wall_seconds: 5.433730295
+  source_guard_passed: true
+  physical_safety_verified: false
+  control_gain_verified: false
+model_scope:
+  provenance: ai-executed
+  methods: [RPD-MPC, BH-RPD-MPC]
+  model_based_not_drl: true
+  common_coefficients: 39
+  optional_style_coefficients: 18
+  common_model_identical_between_arms: true
+  effective_fit_capacity_matched: false
+  same_capacity_permutation_comparator_required: true
+  missing_label_exact_common_prediction: true
+  empirical_error_envelope_is_safety_certificate: false
+  live_feature_mapping_implemented: false
+  joint_search_driver_implemented: false
+  simulator_replay_implemented: false
+  v1_preserved_v2_prospective_joint_support_correction: true
+operations:
+  provenance: ai-executed
+  same_automation_id: dbh
+  automation_status: ACTIVE
+  cadence_minutes: 30
+  actual_saved_automation_verified: true
+  duplicate_automation_created: false
+  last_live_research_process_count: 0
+  account_short_remaining_pct: 88
+  account_weekly_remaining_pct: 34
+  quota_timestamp_utc: '2026-10-06T01:27:27Z'
+  account_capacity_is_not_task_specific_cost: true
+  initial_wsl_available_memory_mib: 18863
+  initial_wsl_total_memory_mib: 19669
+  swap_used_mib: 0
+  gpu_used_mib: 1616
+  gpu_total_mib: 16303
+  quota_purchases_or_redemptions: false
+boundaries:
+  - All16nodes retain original OD,departures,route paths,vTypes,reward and native four phases.
+  - Queue is incoming stopped counts summed per node then averaged over16nodes;delay is native dimensionless speed loss.
+  - Native SchemeA reward averages20ticks; it is not reconstructed from stopped queue or used to rank reported control metrics.
+  - Synthetic vehicle-style labels are privileged controlled input;missing labels are not inferred from grid proportions.
+  - No error-bound algebra or passing unit test establishes physical safety or final dual10percent improvement.
+  - H24-H29 and B24-B28 remain closed;retired and reserved confirmation/formal seeds unused and unread.
+  - Original frozen H30 artifacts are preserved;v2 and metric clarification must be bound in any later actual registration.
+claims_touched:
+  - id: C23
+    action: created_untested
+    provenance: ai-suggested
+  - id: C24
+    action: created_supported_software_only
+    provenance: ai-executed
+open_threads:
+  - Independent causal feature extraction and complete simulator/RNG/world-cache/phase-clock identity replay.
+  - Separately freeze actual inputs and fresh30100/300s smoke after source fixtures pass.
+ai_suggestions_pending:
+  - Reference-relative model efficacy and incremental style utility remain untested hypotheses.
+next:
+  provenance: ai-executed
+  action: Source replay harness and separate actual registration precede fresh smoke; no unregistered simulation or long training.
+evidence:
+  - experiments/h30-reference-pareto-dynamics/design_v1.md
+  - experiments/h30-reference-pareto-dynamics/protocol_architecture_v1.md
+  - experiments/h30-reference-pareto-dynamics/validation_plan_v1.md
+  - experiments/h30-reference-pareto-dynamics/validation_plan_v2.md
+  - outputs/behavior_signal_summary/dbh_h30/architecture_v1/registration.json
+  - outputs/behavior_signal_summary/dbh_h30/architecture_v1/decision.json
+  - outputs/behavior_signal_summary/dbh_h30/architecture_v1/software_tests.log
+  - outputs/behavior_signal_summary/dbh_h30/h30a_architecture_report.md

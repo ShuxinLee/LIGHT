@@ -1,0 +1,17 @@
+includes:
+  - configs/experiments_dbh_redesign_h9/exp_redesign_h9_shared_dbh_online_vtype_film_ppo.yml
+
+model:
+  name: smoke_redesign_h9_shared_dbh_online_vtype_film_ppo
+  h6_diagnostic_interval_updates: 1
+  h9_provider_log_interval_queries: 120
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h9:
+  phase: coverage_probe_and_paired_smoke
+  frozen_seeds: [171]
+

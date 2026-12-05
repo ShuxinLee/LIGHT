@@ -1,0 +1,15 @@
+includes:
+  - configs/experiments_dbh_redesign_h7/exp_redesign_h7_shared_dbh_logit_residual_ppo.yml
+
+model:
+  name: smoke_redesign_h7_shared_dbh_logit_residual_ppo
+  h7_diagnostic_interval_updates: 1
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h7:
+  phase: smoke
+  frozen_seeds: [131]

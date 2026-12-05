@@ -1,0 +1,52 @@
+% !TEX program = pdflatex
+% Carbon-aware joint signal control and route guidance in heterogeneous
+% mixed-autonomy traffic: a multi-timescale reinforcement learning framework
+% Draft prepared for Transportation Research Part C.
+\documentclass[11pt,times]{elsarticle}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{siunitx}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{lineno}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+
+\journal{Transportation Research Part C: Emerging Technologies}
+
+\begin{document}
+\linenumbers
+
+\begin{frontmatter}
+\title{Carbon-aware joint traffic signal control and route guidance in
+heterogeneous mixed-autonomy traffic: a multi-timescale reinforcement
+learning framework}
+
+\author[1]{Shuxin Li}
+\affiliation[1]{organization={School of Design Arts, Changsha University of Science and Technology},
+            city={Changsha}, postcode={410114}, country={China}}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\begin{keyword}
+Mixed autonomy \sep Driving behaviour heterogeneity \sep Traffic signal control \sep
+Route guidance \sep Carbon emissions \sep Multi-timescale reinforcement learning
+\end{keyword}
+\end{frontmatter}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/methodology}
+\input{sections/experimental_design}
+\input{sections/results}
+\input{sections/conclusions}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{references}
+
+\end{document}

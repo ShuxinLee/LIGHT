@@ -1,0 +1,32 @@
+session:
+  id: 2026-10-04_002
+  timestamp: '2026-10-04'
+  summary: Parameter calibration evidence precedes correction design;direct transfer fails.
+user_instruction:
+  provenance: user
+  description: Validate service parameter applicability in the current traffic model before designing behavior correction;avoid complexity alone.
+events_logged:
+  - {id: N14, type: question, provenance: user, summary: Parameter applicability first}
+  - {id: N15, type: experiment, provenance: ai-executed, summary: Frozen H26 five runs and one-pass fit;independent audits}
+  - {id: N16, type: dead_end, provenance: ai-executed, summary: Next10s count gain1.604598% misses5%gate;no newcorrection}
+claims_touched:
+  - {id: C08, action: created, provenance: ai-executed}
+  - {id: C09, action: created, provenance: ai-executed}
+ai_actions:
+  - action: Preregistered H26 calibration1631/1632 and fresh holdout1633/1634 before code/data.
+    provenance: ai-executed
+    files_changed: [experiments/h26-service-parameter-applicability, utils/traffic/service_parameter_validation.py, scripts/run_h26_service_parameter_collection.py]
+  - action: Ran neutral-only smoke and collection;froze medians before scoring holdout;preserved all exclusions.
+    provenance: ai-executed
+    files_changed: [scripts/analyze_h26_service_parameters.py, outputs/behavior_signal_summary/dbh_h26]
+  - action: Independent raw median/score audit798PASS,postrun audit125PASS,combinedtests22PASS;closedv1.
+    provenance: ai-executed
+    files_changed: [scripts/audit_h26_service_parameters_independent.py, scripts/audit_h26_postrun_measurements.py, tests/test_h26_service_parameter_validation.py, tests/test_h26_postrun_measurements.py, research-state.yaml, findings.md, research-log.md]
+open_threads:
+  - Parameter clock/first-discharge identifiability needs separate pre-data registration with fresh seeds.
+  - Physical stopped-queue strongest baseline remains unqualified;no final dual10% control result.
+ai_suggestions_pending:
+  - Validate startup lost-time semantics rather than transfer censored latency into the fluid model.
+observations:
+  - All original reward/action/OD/departure/route/vType inputs unchanged;no optimizer steps.
+  - Retire1633/1634;do not read formal1701-1705. No experiment process at task completion.

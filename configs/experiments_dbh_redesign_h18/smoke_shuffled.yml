@@ -1,0 +1,5 @@
+includes:
+  - configs/experiments_dbh_redesign_h18/smoke_base.yml
+model:
+  name: smoke_redesign_h18_shuffled
+  h18_behavior_mode: shuffled

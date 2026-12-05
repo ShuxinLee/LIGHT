@@ -1,0 +1,15 @@
+includes:
+  - configs/experiments_dbh_redesign_h5/exp_redesign_h5_ppo_lc.yml
+
+model:
+  name: exp_redesign_h4_ppo_lc
+
+redesign_h4:
+  method_name: PPO-LC
+  hypothesis: parameter_sharing
+  parameter_sharing: false
+  pooled_rollouts: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

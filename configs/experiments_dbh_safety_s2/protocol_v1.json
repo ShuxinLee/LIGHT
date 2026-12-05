@@ -1,0 +1,23 @@
+{
+  "protocol": "experiments/s2-generated-yellow-safety/protocol_v1.md",
+  "protocol_sha256": "145FFA31D0C5FEC087C429DACE7D8C3E6B17184BF0884FE73208F4D75F2ACDEC",
+  "runner_sha256": "483328A8B9AC40EC44D9728511C09B2426ADB8E03C137B32CCD413AD4FC078FE",
+  "test_sha256": "0A0827DA550EB1A61559F88FABFF1937CB073520A2BEF5BCF04F1DFE33B45C2A",
+  "sim_config": "configs/sim/changsha4x4_behavior_spatially_heterogeneous.cfg",
+  "reference_config": "configs/tsc/smoke_redesign_h18_base.yml",
+  "output_root": "outputs/behavior_signal_summary/dbh_safety_s2/v1",
+  "seeds": [431, 432, 433],
+  "conditions": {
+    "strict_yellow_step0p5": {"strict": true, "step_length": 0.5}
+  },
+  "physical_seconds": 3600,
+  "decision_interval_seconds": 10,
+  "yellow_duration_seconds": 3.0,
+  "intersections": 16,
+  "actions": 4,
+  "demand_scale": 1.0,
+  "expected_departures": 9310,
+  "max_parallel": 1,
+  "run_timeout_seconds": 1800,
+  "control_training_authorized": false
+}

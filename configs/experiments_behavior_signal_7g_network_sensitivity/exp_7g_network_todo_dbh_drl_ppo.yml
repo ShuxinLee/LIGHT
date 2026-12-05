@@ -1,0 +1,4 @@
+partc_7g_network_sensitivity:
+  status: TODO_MAPPING_UNCONFIRMED
+  method: DBH-DRL(PPO)
+  reason: No verified behavior-grid mapping for a secondary synthetic network yet.

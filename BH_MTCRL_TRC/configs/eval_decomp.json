@@ -1,0 +1,45 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": true,
+ "test_seeds": [
+  0,
+  1,
+  2
+ ],
+ "out_dir": "results/eval/decomp",
+ "methods": [
+  {
+   "label": "E00_ref_ref",
+   "algo": "fixed_time"
+  },
+  {
+   "label": "E10_route_ref",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "flags": {
+    "signal_learning": false,
+    "signal_baseline": "fixed"
+   }
+  },
+  {
+   "label": "E01_ref_signal",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "flags": {
+    "route_learning": false
+   }
+  },
+  {
+   "label": "E11_route_signal",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt"
+  }
+ ]
+}

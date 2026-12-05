@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Compared methods.}
+\label{tab:compared_methods}
+\begin{tabular}{lccccc}
+\toprule
+Method & Algorithm family & Behavior state & Behavior reward & Action space & Role \\
+\midrule
+PPO/IPPO & Policy-gradient RL & No & No & Signal phase only & PPO base for behavior-state ablation \\
+PPO/IPPO+BS & Policy-gradient RL & Yes & No & Signal phase only & Main candidate method \\
+DQN+BS & Value-based RL & Yes & No & Signal phase only & Strong behavior-state baseline \\
+PressLight & Pressure-based RL & No & No & Signal phase only & Pressure-based reference \\
+PressLight+BS & Pressure-based RL & Yes & No & Signal phase only & Seed-sensitive behavior-state reference \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item All methods use fixed OD and route files. The action space contains only signal phase control.
+\end{tablenotes}
+\end{table}

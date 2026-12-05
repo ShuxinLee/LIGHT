@@ -1,0 +1,93 @@
+\section{Related work}
+\label{sec:related}
+
+\subsection{Driving behaviour heterogeneity and mixed autonomy}
+
+Microscopic heterogeneity among human drivers is usually represented by
+distributions of desired speed, desired headway and acceleration rather than by
+discrete classes \cite{treiber2000idm}. Discrete classes are preferable when the object of interest is
+the \emph{composition} of a platoon, because a distributional parameterisation
+cannot be passed to a controller as a low-dimensional state. Two decisions then
+matter: how the classes are obtained, and how they are mapped into car-following
+parameters. Most studies calibrate a small number of archetypes from trajectory
+data and assume that the mapping is stable across sites, an assumption that is
+difficult to test when the underlying trajectories are not available.
+
+For mixed autonomy, the dominant modelling question is whether automated vehicles
+should be represented as a distinct class or as a shift in the parameter
+distribution. Treating AVs as calm human drivers understates the effect of
+cooperative adaptive cruise control on discharge headways, which is the mechanism
+through which AVs change intersection capacity. Recent work on mixed traffic at
+signalised intersections has modelled AV--HDV interaction explicitly, either
+through AV-specific car-following or through coordination at the intersection
+level. What remains uncommon is an environment in which the AV class, the three
+human classes and the empirical composition of the human fleet are represented
+simultaneously and independently of the AV penetration rate.
+
+\subsection{Joint traffic signal control and route guidance}
+
+The two levers have long been studied jointly, most often as a bi-level programme
+in which signal timings are optimised against an assignment that responds to
+travel times, or as a single dynamic traffic assignment problem with signal
+variables. Analytical formulations require a traffic model that is differentiable or at least tractable \cite{varaiya2013}, which limits the behavioural detail they can carry. Rolling
+horizon schemes relax the analytical requirement but pay for it with repeated
+optimisation, and their performance depends on the accuracy of the short-term
+prediction they use.
+
+Reinforcement learning offers an alternative in which the traffic model need not
+be written down. Joint RL formulations differ mainly in how the two actions are
+factored: a single agent over a combined action space, two agents with a shared
+reward, or a hierarchical scheme in which the upper level sets targets and the
+lower level tracks them. All three must answer the same question, namely how to
+attribute a shared return to actions taken at different frequencies.
+
+\subsection{Reinforcement learning for heterogeneous traffic control}
+
+Multi-agent RL for signal control has progressed from independent learners to parameter sharing with centralised critics, and to graph-based communication in which neighbouring intersections exchange representations \cite{wei2019colight,nie2025cmrm}. These methods are
+usually evaluated on homogeneous traffic, so the state does not carry composition
+and the reward does not distinguish the emissions of different vehicle classes.
+When heterogeneity is introduced, it typically enters as an additional input
+channel; whether the controller actually exploits it, rather than merely observing
+it, is rarely tested.
+
+Credit assignment between policies is a separate difficulty. Counterfactual
+baselines, difference rewards and Shapley decomposition have all been used to
+isolate an agent's contribution in cooperative MARL, and the common requirement is
+that the value function be accurate for action combinations that were not taken.
+In traffic control this requirement is testable: because the simulator is
+deterministic given a seed, a state can be restored and the counterfactual action
+can actually be executed. We use this property to test, rather than assume, the
+validity of the counterfactual critic.
+
+\subsection{Carbon-aware traffic management}
+
+Emission-aware signal control has been approached through two routes. The first adds an emission term to the reward of a signal controller \cite{zhang2024dual,duan2025adaptive,sust2023co2}, using either
+instantaneous emission models or aggregated emission factors, and reports
+reductions relative to fixed-time or pressure-based control. The second optimises
+a surrogate such as vehicle stops or idling time, on the argument that stops and
+idling dominate urban emissions. Both routes share a measurement problem: the
+emission model is rarely validated against fuel or emission measurements, and the
+reported reduction can depend on the emission model as much as on the control
+policy.
+
+Constrained formulations, including Lagrangian and constrained policy optimisation \cite{fairlight2024,ieeeaccess2025marl}, have been used to keep efficiency within an acceptable band while
+minimising emissions, which is the appropriate framing when the emission minimum
+is achieved by degrading service. What is still missing is an evaluation that
+separates the emission reduction obtained by rerouting demand from that obtained
+by retiming capacity, and that reports the interaction between the two. Without
+that separation, a reported reduction cannot be attributed to a mechanism, and the
+same reduction could be obtained by refusing vehicles entry to the network.
+
+\subsection{Research gaps}
+
+Three gaps follow from the above. First, composition is usually an input to the
+controller rather than a property of the transition model, so the mechanism
+through which heterogeneity changes capacity is not represented. Second, joint
+signal and routing RL is rarely validated on the counterfactual estimates it relies
+on, although the simulator makes such a validation possible. Third, emission
+reductions are reported as aggregates, without decomposing the route and signal
+contributions or testing whether they survive changes in demand, composition and
+decision horizon. This paper addresses the three gaps in one environment and
+reports the outcome, including the parts of the design that the evidence did not
+support.
+

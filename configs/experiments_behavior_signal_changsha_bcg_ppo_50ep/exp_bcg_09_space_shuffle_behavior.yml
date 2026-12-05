@@ -1,0 +1,2 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/exp_bcg_09_bcg_ppo_space_shuffle_behavior.yml

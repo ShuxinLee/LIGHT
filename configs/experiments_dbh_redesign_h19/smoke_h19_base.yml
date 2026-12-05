@@ -1,0 +1,20 @@
+includes:
+  - configs/tsc/safety_s3_shared_ppo_lc.yml
+
+model:
+  name: smoke_redesign_h4_shared_ppo_lc
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+  action_interval: 20
+
+redesign_h19:
+  method_name: Shared-PPO-LC
+  mode: base
+  behavior_input: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

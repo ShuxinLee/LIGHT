@@ -1,0 +1,179 @@
+\section{Experimental design}
+\label{sec:exp}
+
+\subsection{Data sources and behaviour calibration}
+\label{sec:exp:data}
+
+The class shares come from a trip-level behavioural classification of 4{,}524{,}420
+private-car trips in which each trajectory was summarised by speed statistics,
+acceleration statistics, stop ratio and speeding frequency, and clustered into
+calm, neutral and aggressive groups. The aggregated shares are the only
+individual-level information used here. The raw trajectories behind them were not
+accessible in this study, so the microscopic parameters of the three human classes
+are \emph{not} estimated from trajectories. They are set within documented ranges
+for car-following and are reported in Table~\ref{tab:params}. This limits what the
+paper can claim: the composition of the fleet is empirical, the within-class
+parameterisation is a documented assumption.
+
+The AV class is defined separately, with $\sigma=0$, a desired headway of 0.9\,s, a
+minimum gap of 2.0\,m, a maximum deceleration of 4.2\,m\,s$^{-2}$ and the
+cooperative LC2013 lane-changing model with a speed gain of 1.2. It is therefore
+an automated vehicle in the sense of a well-tuned longitudinal controller, not a
+cautious human driver.
+
+Demand is the calibrated Changsha 4$\times$4 sub-network demand: 9{,}310 vehicles
+departing between 0 and 3{,}400.8\,s, with a peak five-minute volume of 902\,veh
+and a mean of 9{,}855\,veh\,h$^{-1}$ over the loaded period. The full batch is
+always released; no vehicle is withheld to manufacture a reduction.
+
+\subsection{Simulation networks and environment}
+\label{sec:exp:env}
+
+The main network is a 16-intersection sub-network of Changsha with 32 nodes, 80
+non-internal links, 240 lanes and 16 signalised intersections. Each intersection
+has four stages with a design plan of $[30,15,30,15]$\,s and a 3\,s yellow, giving
+a 102\,s cycle. The speed limit is 13.89\,m\,s$^{-1}$ on all links and link lengths
+range from 304.8 to 1{,}708\,m (median 846.9\,m). Simulations run in SUMO~1.23.1
+\cite{krajzewicz2012sumo} with a 1\,s step (0.1\,s in the discharge calibration
+only), a TraCI control loop, and the PHEMlight5 \texttt{PC\_EU4\_G} emission model
+for a Euro-4 petrol passenger car. Emissions are read as instantaneous
+mg\,s$^{-1}$ and converted to kg. Because the fleet is homogeneous in
+powertrain, the emission differences reported below are attributable to speed,
+acceleration and idling, not to electrification. AVs are not assumed to be
+electric.
+
+Two emission computation paths are used. The main experiments query the emission
+of each link once per control interval, which costs 8.5\,ms per simulated second.
+A mechanism subset subscribes to every vehicle, which costs 28.8\,ms per simulated
+second but yields per-class emissions, fuel, stop time and harsh-event counts. The
+agreement between the two paths is reported as a consistency check rather than as
+a validation against measurements: no measured fuel or emission data were
+available, so all emission results are model estimates.
+
+The two decision timescales are 5\,s for signals and 60\,s for routes. Route
+candidates are the $K=4$ shortest loop-free paths under a detour bound of 1.8, and
+the minimum re-planning interval is 120\,s.
+
+\subsection{Baseline methods}
+\label{sec:exp:baselines}
+
+Seven baselines are used, and their implementation status is stated explicitly.
+
+\begin{enumerate}
+\item[B1] Fixed time with the design plan and static shortest paths.
+\item[B2] Max pressure \cite{varaiya2013} with eco-routing. Both free parameters of
+the pressure rule, the downstream weight $\beta$ and the switching margin, were
+tuned on a held-out seed (seed 4) over $\beta\in\{0.5,1.0\}$ and
+margin$\in\{0.0,0.5,1.0\}$; the best configuration ($\beta=1.0$, margin $=1.0$)
+is used everywhere.
+\item[B3] CoLight \cite{wei2019colight} with eco-routing. \emph{Not implemented.}
+The graph-attention agent is absent from our code base and could not be reproduced
+within the compute budget; we do not report a substitute under the CoLight name.
+\item[B4] Rolling-horizon joint signal and routing optimisation. \emph{Only a
+simplified variant is implemented} (a receding-horizon scan over the legal stages
+with eco-routing), and it is labelled as a simplified baseline wherever it appears.
+\item[B5] Independent PPO for routing and independent MAPPO for signals, no shared
+critic and no coordination.
+\item[B6] The same two policies with a shared global reward, which is the standard
+``joint RL'' baseline.
+\item[B7] Multi-timescale cooperative RL without behaviour awareness: the
+multi-timescale return and the shared critic are kept, the behaviour channel and
+the behaviour-aware capacity are removed.
+\end{enumerate}
+
+The proposed method is BH-MTCRL with $\beta_{cf}=0.25$ and $w_{cf}=8$. All methods
+share the demand file, the vehicle types, the candidate-path set, the safety
+constraints and the emission model. They differ only in the controller.
+
+\subsection{Experimental scenarios}
+\label{sec:exp:scenarios}
+
+Four groups of experiments are run.
+
+(i) \emph{Main comparison} at the full-demand horizon: 3{,}600\,s of loading plus
+1{,}200\,s of clearance, so that nearly the whole batch completes and emissions
+are not reduced by leaving vehicles outside the accounting window. Every method is
+evaluated on the same five test seeds; a seed fixes the fleet, the departure times
+and the random draws, so comparisons are paired. The same comparison is repeated
+at the 1{,}800\,s training horizon to separate in-distribution performance from
+horizon transfer.
+
+(ii) \emph{Two-by-two decomposition} on a frozen joint policy: reference route with
+reference signal ($E_{00}$), learned route with reference signal ($E_{10}$),
+reference route with learned signal ($E_{01}$) and both learned ($E_{11}$). The
+route contribution is $E_{00}-E_{10}$, the signal contribution $E_{00}-E_{01}$ and
+the interaction $E_{10}+E_{01}-E_{00}-E_{11}$, which sums to the total by
+construction.
+
+(iii) \emph{Sweeps}: AV penetration $p_{av}\in\{0,0.1,0.2,0.3,0.5,0.7,1.0\}$,
+aggressive share within the HDV fleet $\alpha\in\{0.1,\dots,0.5\}$, and demand
+scale $\{0.6,1.0,1.4,1.8\}$. At $p_{av}=0$ no vehicle is controllable, so the
+route policy must degenerate to no active control; this is checked rather than
+assumed. A crossed $p_{av}\times\alpha$ surface is run with a single realisation
+per cell and is used only for visualisation; the quantitative claims rest on the
+one-dimensional sweeps with three seeds.
+
+(iv) \emph{Ablations} A1--A8: remove the behaviour input (A1), the behaviour-aware
+capacity (A2), the two-way feedback (A3), the multi-timescale return (A4), the
+counterfactual term (A5), the carbon term (A6), keep only route-to-signal
+information (A7) and only signal-to-route information (A8). Every ablation keeps
+the heterogeneous fleet, because removing heterogeneity from the environment
+would change the comparison rather than the method.
+
+\subsection{Evaluation metrics and statistical analysis}
+\label{sec:exp:metrics}
+
+Emission metrics are total CO$_2$ (kg), CO$_2$ per vehicle-kilometre (g\,km$^{-1}$),
+CO$_2$ per completed trip, total fuel (L, mechanism subset only),
+vehicle-kilometres travelled, completed and unfinished trips. Efficiency metrics
+are total vehicle travel time, mean trip time, mean waiting time and mean queue
+length. Mechanism metrics are stop time, harsh acceleration and deceleration
+counts, speed variation, queue discharge time and effective saturation flow.
+
+The unit of replication is the simulation run, not the vehicle and not the time
+step; treating vehicles or steps within one run as independent would inflate
+significance. Comparisons are paired by test seed. For each pair we report the mean
+difference, the paired bootstrap 95\,\% confidence interval (10{,}000 resamples),
+a paired sign-flip permutation test (20{,}000 permutations) and Cohen's $d_z$.
+Multiple comparisons within a family are corrected with Holm's procedure. Where
+several training seeds exist, they are averaged within a test seed before testing,
+so that training variance is not mistaken for traffic variability.
+
+\subsection{Implementation notes and negative controls}
+\label{sec:exp:implementation}
+
+Three implementation facts are reported because they affect the interpretation of
+the results. First, an earlier version of the composition function added the
+aggressive share to the empirical calm and neutral shares without rescaling, which
+made the neutral share negative and silently transferred 4.4\,\% of the fleet from
+neutral to calm. All results reported here were produced after the correction, and
+the earlier training runs were discarded. Second, the max-pressure baseline is
+worse than fixed time when its switching margin is zero, because a 3\,s yellow at
+almost every 5\,s decision destroys capacity; the tuned configuration is therefore
+used, and the tuning grid is reported. Third, the counterfactual weight
+$\beta_{cf}=0.5$ destabilised training (episode CO$_2$ rose from about 4{,}700\,kg
+to 5{,}900\,kg while the queue grew), so the reported configuration uses
+$\beta_{cf}=0.25$ with an eight-episode warm-up. The weight is a stability
+parameter, and its effect is reported in \cref{sec:results:cf}.
+
+\begin{table}[htbp]
+\centering
+\caption{Microscopic parameters of the four vehicle classes. Human classes are set
+within documented car-following ranges because individual trajectories were not
+accessible; the AV class is defined by its longitudinal controller.}
+\label{tab:params}
+\begin{tabular}{lcccccc}
+\toprule
+Class & $a_{\max}$ & $b_{\max}$ & $b_{\rm emerg}$ & $\tau$ (s) & minGap (m) & speedFactor \\
+      & (m\,s$^{-2}$) & (m\,s$^{-2}$) & (m\,s$^{-2}$) & & & \\
+\midrule
+Calm       & 1.8 & 3.5 & 6.0 & 1.4 & 2.8 & $N(0.92,0.04)$ \\
+Neutral    & 2.4 & 4.5 & 6.5 & 1.0 & 2.5 & $N(1.00,0.05)$ \\
+Aggressive & 3.0 & 5.0 & 7.0 & 0.8 & 2.0 & $N(1.08,0.06)$ \\
+Automated  & 2.6 & 4.2 & 7.0 & 0.9 & 2.0 & $N(1.00,0.01)$ \\
+\midrule
+\multicolumn{7}{l}{Driver imperfection $\sigma$: calm 0.25, neutral 0.50, aggressive 0.75, AV 0.00.} \\
+\multicolumn{7}{l}{Lane changing: LC2013; AV speed gain 1.2, cooperation 1.0.} \\
+\bottomrule
+\end{tabular}
+\end{table}

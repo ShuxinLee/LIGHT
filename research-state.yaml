@@ -1,0 +1,3130 @@
+project: dbh_drl_algorithm_redesign_2026
+status: h37_complete_shadow_qualification_pass_action_leverage_fail_bounded_direction_closed
+latest_research_decision:
+  stage: H37C
+  decision: H37_SOURCE_AND_ALL3_LIVE_QUALIFIED_BUT_BOTH_FRESH_FULL_LEVERAGE_GATES_FAIL_CLOSE_ONE_CANDIDATE
+  engineering_passed: true
+  engineering_passed_scope: H37_SOURCE18_FIXTURES_AND_ALL3_FRESH_RUNS_7800TICKS_QUALIFIED_NOT_CONTROL_GAIN
+  independent_audit_passed: true
+  independent_audit_passed_scope: H37_FULL74399469_RAW_AND1495_RESULT_CHECKS_PASS_ORIGINAL_LEVERAGE_FAIL_RETAINED
+  next_registered_executable_hypothesis: NONE_ONE_H37_SUPPLEMENT_EXHAUSTED_NO_EVIDENCED_NEW_CANDIDATE
+  automatic_exploration_stopped: true
+  automation_id: dbh
+  automation_status: PAUSED
+  pause_reason: H37_BOTH_FRESH_LEVERAGE_GATES_FAIL_NO_NEW_EVIDENCED_REGISTERED_CANDIDATE
+  automation_scope: H37_ONE_SIDED_CURRENT_RESPONSE_TEMPORAL_EXCLUSION_H36_STAYS_CLOSED
+  current_work_deferred_reason: BOUNDED_CANDIDATE_CLOSED_CONTROL_EFFECT_UNTESTED_NOT_QUOTA_OR_RESOURCE_BLOCK
+  old_service_branch_closed: true
+  final_control_dual_ten_percent_established: false
+h37:
+  authorization: human_2026_10_13_continue_individual_response_to_timing_to_signal_efficiency
+  hypothesis_provenance: ai_source_supported_acceleration_envelope_not_user_chosen_formula_or_gate
+  stage: all3_fresh_runs_and_independent_checks_complete_original_leverage_fail_closed
+  source_protocol: experiments/h37-individual-response-exclusion/protocol_source_v1.md
+  prototype: utils/traffic/individual_response_exclusion.py
+  source_checker: scripts/check_h37_source.py
+  source_output: outputs/behavior_signal_summary/dbh_h37/source_v1
+  source_tests_passed: 10
+  independent_source_checks_passed: 428
+  runtime_tests_passed: 8
+  live_protocol: experiments/h37-individual-response-exclusion/protocol_live_smoke_v1.md
+  live_settings: experiments/h37-individual-response-exclusion/settings_live_smoke_v1.json
+  live_harness: scripts/run_h37_shadow.py
+  independent_auditor: scripts/audit_h37_shadow.py
+  live_output: outputs/behavior_signal_summary/dbh_h37/live_smoke_v1
+  live_runtime: /home/lee/dbh_h37_runtime/live_smoke_v1
+  smoke_seed: 37100
+  smoke_seconds: 300
+  max_parallel: 1
+  smoke_registered_utc: '2026-10-13T00:02:22.147691+00:00'
+  smoke_controller_finished_utc: '2026-10-13T00:02:47.680832+00:00'
+  smoke_actual_ticks: 600
+  smoke_actual_windows: 30
+  smoke_eligible_node_windows: 368
+  smoke_independent_checks_passed: 2012339
+  smoke_independent_checks_failed: 0
+  smoke_individual_additional_correct: 4
+  smoke_permutation_additional_correct: 2
+  smoke_additional_nodes: 3
+  smoke_individual_false_certificates: 0
+  smoke_physical_false_certificates: 0
+  smoke_collisions_or_teleports: 0
+  smoke_negative_local_delay_rows_retained: 331
+  smoke_completed_trips: 121
+  smoke_unfinished_trips: 634
+  smoke_wall_seconds: 7.239028958000002
+  smoke_audit_wall_seconds: 4.152758413999997
+  validation_seeds_registered_completed: [37101, 37102]
+  retired_no_refit_tuning_or_selection: [37100, 37101, 37102]
+  validation_protocol: experiments/h37-individual-response-exclusion/protocol_validation_v1.md
+  validation_settings: experiments/h37-individual-response-exclusion/settings_validation_v1.json
+  validation_output: outputs/behavior_signal_summary/dbh_h37/validation_v1
+  validation_runtime: /home/lee/dbh_h37_runtime/validation_v1
+  validation_traffic_authorized: false
+  validation_traffic_authorized_scope: CONSUMED_TWO_FRESH_RUNS_NO_REPEAT_OR_CONTROL
+  validation_registered_utc: '2026-10-13T00:04:22.619626+00:00'
+  validation_actual_controller_pid_at_check: 341
+  validation_actual_first_child_pid_at_check: 430
+  process_ids_are_timed_evidence_not_permanent_identity: true
+  validation_current_first_seed_progress_seconds: 1800
+  validation_current_second_seed_pending: false
+  validation_first_seed_complete_raw_audit_pass: true
+  validation_first_seed_independent_checks_passed: 37257911
+  validation_first_seed_individual_additional_correct: 4
+  validation_first_seed_permutation_additional_correct: 5
+  validation_first_seed_additional_nodes: 4
+  validation_first_seed_prospective_leverage_gate_failed: true
+  validation_second_seed_real_child_pid_at_check: 477
+  validation_second_seed_progress_seconds_at_check: 610
+  validation_controller_finished_utc: '2026-10-13T00:10:35.583954+00:00'
+  validation_completed: 2
+  validation_failed_engineering: 0
+  validation_running: 0
+  validation_pending: 0
+  validation_ticks: 7200
+  validation_windows: 360
+  validation_eligible_node_windows_per_seed: [2160, 2160]
+  validation_independent_checks_passed_per_seed: [37257911, 37141558]
+  validation_independent_checks_failed: 0
+  validation_individual_additional_correct: [4, 4]
+  validation_permutation_additional_correct: [5, 4]
+  validation_individual_additional_nodes: [4, 3]
+  validation_individual_additional_window_share_percent_not_control_gain: [0.1851851851851852, 0.1851851851851852]
+  validation_original_gate: FAIL_REGISTERED_ACTION_LEVERAGE_GATE
+  validation_individual_false_certificates: [0, 0]
+  validation_collisions_or_teleports: [0, 0]
+  validation_negative_local_delay_rows_retained: [275, 354]
+  validation_completed_trips: [3352, 3361]
+  validation_unfinished_trips: [1590, 1581]
+  validation_sim_wall_seconds: [105.383379734, 105.42290087100002]
+  validation_audit_wall_seconds: [64.558721505, 65.922374263]
+  independent_result_accounting: outputs/behavior_signal_summary/dbh_h37/result_accounting_v1/result.json
+  independent_result_checks_passed: 1495
+  independent_result_checks_failed: 0
+  independent_result_finished_utc: '2026-10-13T00:11:51.045130+00:00'
+  report: outputs/behavior_signal_summary/dbh_h37/h37_temporal_exclusion_summary_report.md
+  action_value_or_control_authorized: false
+  current_active_batch: NONE_H37_CONTROLLER_CHILD_AUDITOR_ACCOUNTING_COMPLETE
+  actual_total_simulation_ticks: 7800
+  final_wsl_available_mib_at_check: 18919
+  final_wsl_swap_used_mib_at_check: 0
+  no_matching_real_wsl_research_processes_at_check: true
+  latest_shared_short_remaining_percent: 77
+  latest_shared_weekly_remaining_percent: 69
+  latest_shared_short_reset_unix: 1791866463
+  latest_shared_weekly_reset_unix: 1792394363
+  final_same_automation_paused_tool_confirmed: true
+  quota_is_account_shared_not_task_exact_cost: true
+  profile_input_scope: READONLY_PRIVILEGED_CONTROLLED_CURRENT_ACCEL_AND_TYPE_MAX_SPEED
+  speedfactor_and_allowed_speed_used_in_bound: false
+  bound_is_exact_eta: false
+  no_protected_discharge_is_signal_safety_certificate: false
+  prior_h35_h36_heldout_used_for_fit_or_selection: false
+  signal_actions_changed: false
+  fit_or_rl_updates: 0
+  control_gain_established: false
+h36:
+  authorization: ongoing_human_2026_10_12_individual_behavior_to_next_signal_prediction_and_efficiency
+  hypothesis_provenance: ai_suggested_source_geometry_scope_supplement_not_user_confirmed_specific_window
+  current_stage: full_prediction_complete_scoped_label_increment_fail_all_independent_checks_pass_closed
+  protocol: experiments/h36-source-scaled-long-arrival/protocol_prediction_v1.md
+  settings: experiments/h36-source-scaled-long-arrival/settings_prediction_v1.json
+  source_protocol: experiments/h36-source-scaled-long-arrival/protocol_source_v1.md
+  source_settings: experiments/h36-source-scaled-long-arrival/settings_source_v1.json
+  prototype: utils/traffic/source_scaled_long_arrival.py
+  tests: tests/test_source_scaled_long_arrival.py
+  checker: scripts/check_h36_source.py
+  output_root: outputs/behavior_signal_summary/dbh_h36/prediction_v1
+  source_output_root: outputs/behavior_signal_summary/dbh_h36/source_v1
+  report: outputs/behavior_signal_summary/dbh_h36/h36_prediction_summary_report.md
+  negative_stop_report: outputs/behavior_signal_summary/dbh_h36/h36_negative_evidence_stop_report.md
+  previous_progress_report: outputs/behavior_signal_summary/dbh_h36/h36_prediction_progress_report.md
+  live_smoke_report: outputs/behavior_signal_summary/dbh_h36/h36_live_smoke_report.md
+  source_report: outputs/behavior_signal_summary/dbh_h36/h36_source_progress_report.md
+  source_tests_passed: 10
+  source_tests_failed: 0
+  native_source_mock_clock_cases: 24
+  planned_halfsecond_frames_per_case: 160
+  source_finished_utc: '2026-10-12T14:03:00.256976Z'
+  mapped_incoming_lanes: 192
+  median_source_lane_length_m: 982.475
+  median_source_free_traversal_seconds: 70.73254139668828
+  maximum_source_free_traversal_seconds: 122.96688264938804
+  horizon_seconds_source_derived: 80
+  cohort_initial_distance_exclusive_lower_bound_m: 200
+  planned_model_input_dimensions: 28
+  planned_models_per_arm: 2
+  planned_models_total: 6
+  model_architecture_expanded_from_h35: false
+  new_common_plan_features_are_known_policy_not_future_traffic: true
+  completed_smoke_seed_retired_no_retry: 36100
+  registered_training_seeds_completed_and_raw_audited: [36101, 36102]
+  registered_training_rows: [41620, 41616]
+  registered_training_observed_arrivals: [21526, 21522]
+  registered_training_censored_nonarrivals: [20094, 20094]
+  registered_training_collision_teleport_counts: [0, 0]
+  registered_calibration_seed_current: 36103
+  registered_calibration_seeds_completed_and_raw_audited: [36103]
+  registered_calibration_rows: 41579
+  registered_holdout_seeds_completed_after_model_freeze: [36201, 36202]
+  heldout_seeds_retired_no_refit_tuning_or_selection: [36201, 36202]
+  registered_holdout_rows: [41538, 41660]
+  registered_holdout_observed_arrivals: [21464, 21546]
+  registered_holdout_censored_nonarrivals: [20074, 20114]
+  live_runtime_ready: true
+  live_runtime_ready_scope: PRIOR_SMOKE_PLUS_NEW_SOURCE_APPROVED_FULL_PIPELINE_NOT_CONTROL_OR_FULL_PREDICTION_GAIN
+  live_smoke_protocol: experiments/h36-source-scaled-long-arrival/protocol_live_smoke_v1.md
+  live_smoke_settings: experiments/h36-source-scaled-long-arrival/settings_live_smoke_v1.json
+  live_smoke_harness: scripts/run_h36_live_smoke.py
+  live_smoke_auditor: scripts/audit_h36_live_smoke.py
+  live_smoke_tests: tests/test_h36_live_smoke.py
+  live_smoke_source_tests_passed: 15
+  live_smoke_source_tests_failed: 0
+  live_smoke_output: outputs/behavior_signal_summary/dbh_h36/live_smoke_v1
+  live_smoke_runtime: /home/lee/dbh_h36_runtime/live_smoke_v1
+  live_smoke_registered_utc: '2026-10-12T14:39:17.746971Z'
+  live_smoke_controller_finished_utc: '2026-10-12T14:39:59.771345Z'
+  live_smoke_actual_controller_pid: 336
+  live_smoke_pid_is_historical_not_current_process_evidence: true
+  live_smoke_result: LIVE_SMOKE_PASS_REQUIRES_SEPARATE_FIT_COLLECTION_REGISTRATION
+  live_smoke_independent_checks_passed: 1291365
+  live_smoke_independent_checks_failed: 0
+  live_smoke_closure_checks_passed: 5996
+  live_smoke_closure_checks_failed: 0
+  live_smoke_native20tick_reward_intervals: 30
+  live_smoke_complete80s_cohorts: 12
+  live_smoke_initial_vehicle_rows: 1485
+  live_smoke_observed_arrival_rows: 1041
+  live_smoke_censored_nonarrival_rows: 444
+  live_smoke_lost_without_arrival_rows: 0
+  live_smoke_realized_intent_change_rows: 0
+  live_smoke_style_rows: [537, 374, 574]
+  live_smoke_collisions: 0
+  live_smoke_teleports: 0
+  live_smoke_negative_local_signed_delay_rows_retained: 420
+  live_smoke_completed_trips: 118
+  live_smoke_unfinished_trips: 636
+  live_smoke_wall_seconds: 8.435506528999994
+  live_smoke_audit_wall_seconds: 6.531104142000004
+  live_smoke_actual_physical_plan_clock_qualification_is_prediction_gain: false
+  full_predictive_fit_runtime_ready: true
+  fresh_training_collection_authorized: false
+  fresh_training_collection_authorized_scope: CONSUMED5_TASKS_COMPLETE_NOT_NEW_REPEATS
+  full_pipeline_harness: scripts/run_h36_prediction.py
+  full_pipeline_auditor: scripts/audit_h36_prediction.py
+  full_pipeline_fitter_evaluator: scripts/fit_h36_prediction.py
+  full_pipeline_independent_outcome_reviewer: scripts/review_h36_prediction.py
+  full_pipeline_model_helper: utils/traffic/long_arrival_prediction_models.py
+  full_pipeline_tests: tests/test_h36_prediction.py
+  full_pipeline_source_tests_passed: 18
+  full_pipeline_source_tests_failed: 0
+  full_pipeline_registered_utc: '2026-10-12T15:09:44.573954Z'
+  full_pipeline_registration: outputs/behavior_signal_summary/dbh_h36/prediction_v1/registration.json
+  full_pipeline_runtime: /home/lee/dbh_h36_runtime/prediction_v1
+  full_pipeline_max_workers: 2
+  full_pipeline_total_environment_tick_budget: 18000
+  full_pipeline_ticks_per_run: 3600
+  full_pipeline_cohorts_per_run: 87
+  full_pipeline_train_row_cap: 100000
+  full_pipeline_completed: 5
+  full_pipeline_failed: 0
+  full_pipeline_running: 0
+  full_pipeline_pending: 0
+  full_pipeline_controller_finished_utc: '2026-10-12T15:22:11.150028Z'
+  full_pipeline_actual_environment_ticks: 18000
+  full_pipeline_total_cohorts: 435
+  full_pipeline_total_initial_vehicle_rows: 208013
+  full_pipeline_total_observed_arrival_rows: 107517
+  full_pipeline_total_censored_rows: 100496
+  full_pipeline_raw_checks_passed: 98560710
+  full_pipeline_raw_checks_failed: 0
+  full_pipeline_raw_checks_per_seed: [19715826, 19704069, 19720325, 19701897, 19718593]
+  full_pipeline_outcome_review_checks_passed: 2150
+  full_pipeline_outcome_review_checks_failed: 0
+  full_pipeline_outcome_review: outputs/behavior_signal_summary/dbh_h36/prediction_v1/independent_outcome_review_v1/result.json
+  full_pipeline_closure_checks_passed: 102
+  full_pipeline_closure_checks_failed: 0
+  full_pipeline_closure: outputs/behavior_signal_summary/dbh_h36/prediction_v1/closure_accounting_v1/result.json
+  full_pipeline_zero_collisions_or_teleports: true
+  full_pipeline_negative_local_signed_delay_rows: 1680
+  full_pipeline_completed_trips_by_seed: [3360, 3350, 3355, 3358, 3363]
+  full_pipeline_unfinished_trips_by_seed: [1580, 1591, 1585, 1585, 1579]
+  full_prediction_gate: FAIL_REGISTERED_PREDICTION_GATE
+  paired_heldout_arrival_restricted_mae_improvement_percent: [0.0, 0.0]
+  mean_of_paired_heldout_improvement_percent: 0.0
+  heldout_physical_behavior_permutation_mae_seconds_identical_per_seed: [7.102140016298059, 7.0089083140528246]
+  heldout_physical_behavior_permutation_brier_identical_per_seed: [0.0816236991223409, 0.07967502321275696]
+  heldout_brier_or_falsearrival_cost_differences: [0.0, 0.0]
+  behavior_style_binary_inputs_present_in_actual_fitted_bins: true
+  actual_behavior_and_permutation_style_bins_per_head: [2, 2, 2]
+  actual_physical_arm_zero_style_bins_per_head: [1, 1, 1]
+  style_input_splits_by_event_time_head_all_arms: [0, 0]
+  failure_scope: NO_INCREMENTAL_CATEGORICAL_STYLE_PREDICTION_GAIN_IN_REGISTERED_FIXEDTIME_HGB_SCOPE_NOT_ALL_BEHAVIOR_PHYSICS_OR_POLICY_REFUTATION
+  future_supported_action_or_closed_loop_validation_authorized: false
+  full_pipeline_selection: OUTCOME_INDEPENDENT_SHA256_SEED_DECISION_VEHICLE_FIRST100000
+  coverage_gate_scope: ACTUAL_SELECTED_FIT_NODE_CURRENT_PHASE_NOT_GLOBAL_ROW_TOTAL
+  model_heads_per_arm: 2
+  models_registered_for_once_fit: 6
+  initial_actual_controller_pid: 325
+  initial_actual_train_child_pids: [419, 420]
+  process_ids_are_timed_evidence_not_permanent_identity: true
+  current_active_batch: NONE_FULL_CONTROLLER_AND_AUDIT_FIT_REVIEW_COMPLETED
+  traffic_authorized: false
+  traffic_authorized_scope: NONE_CONSUMED_FULL5_RUNS_NOT_REPEATS_OR_CLOSED_LOOP
+  rl_training_authorized: false
+  closed_loop_authorized: false
+  formal_authorized: false
+  simulation_ticks: 18600
+  simulation_ticks_scope: H36_SMOKE600_PLUS_FULL5_RUNS18000_NO_BRANCH_OR_ORACLE
+  supervised_model_fit_updates: 6
+  supervised_model_fit_updates_scope: SIX_ONE_TIME_SUPERVISED_HEAD_FITS_NOT_RL_OR_POLICY_UPDATES
+  full_oncefit_training_rows_full: 83236
+  full_oncefit_training_rows_selected: 83236
+  full_oncefit_calibration_rows: 41579
+  full_oncefit_finished_utc: '2026-10-12T15:17:42.270866Z'
+  full_oncefit_model_sha: 40e2336fa0cf79a021ec4c5c5451d62f678db2eb724d94a07e52619a12cd33f5
+  full_oncefit_selected_keys_sha: 94877fef0be484b6e3547cd1be7cd1f22019b75b2ee0f8215c73885263192886
+  model_sha_frozen_before_actual_newheldout_collection: true
+  actual_newheldout_child_pids_at_1519utc: [563, 564]
+  rl_updates: 0
+  latest_shared_short_remaining_percent: 16
+  latest_shared_weekly_remaining_percent: 74
+  latest_shared_quota_reset_unix: 1791825797
+  latest_shared_weekly_reset_unix: 1792394363
+  latest_wsl_available_mib: 18927
+  latest_wsl_swap_used_mib: 0
+  final_live_process_check: NO_H36_CONTROLLER_CHILD_AUDIT_FIT_EVALUATE_REVIEW_MATCHING_REAL_WSL_PROCESS
+  last_smoke_runtime_ready_is_not_a_current_active_process: true
+  quota_read_is_shared_not_task_exact_cost: true
+  control_or_predictive_gain_established: false
+h35:
+  authorization: human_2026_10_12_behavior_to_individual_arrival_start_release_to_efficiency
+  mechanism_provenance: user
+  numerical_model_and_gates_provenance: ai_suggested_registered_before_fresh_data
+  current_stage: completed_fixedtime_prediction_gate_fail_zero_incremental_label_gain_independently_verified
+  design: experiments/h35-individual-arrival-release/design_v1.md
+  protocol: experiments/h35-individual-arrival-release/protocol_fixedtime_collection_v1.md
+  original_prediction_protocol: experiments/h35-individual-arrival-release/protocol_v1.md
+  settings: experiments/h35-individual-arrival-release/settings_fixedtime_v1.json
+  source_output: outputs/behavior_signal_summary/dbh_h35/prediction_v1/source_v1
+  source_tests_passed: 14
+  source_independent_checks_passed: 1602
+  source_independent_checks_failed: 0
+  source_finished_utc: '2026-10-12T12:45:35.275601Z'
+  harness: scripts/run_h35_prediction_fixedtime_v1.py
+  auditor: scripts/audit_h35_prediction_fixedtime_v1.py
+  fit_and_evaluation: scripts/fit_h35_prediction_fixedtime_v1.py
+  output_root: outputs/behavior_signal_summary/dbh_h35/prediction_fixedtime_v1
+  runtime_root: /home/lee/dbh_h35_runtime/prediction_fixedtime_v1
+  predictor_scope: CURRENT_INDIVIDUAL_PHYSICAL_AND_OPTIONAL_STYLE_FIXED10S_EVENT_AND_RESTRICTED_TIME
+  physical_input_dimensions: 23
+  style_input_dimensions: 3
+  true_uncensored_arrival_times_fabricated_from_10s_censoring: false
+  missing_label_prediction_exact_physical_fallback: true
+  synthetic_vtype_scope: PRIVILEGED_CONTROLLED_INPUT_NOT_REAL_DRIVER_IDENTIFICATION
+  grid_proportions_used_as_individual_labels: false
+  baseline_collector: NATIVE_FIXEDTIME_ORIGINAL_T_FIXED30_MEASUREMENT_NOT_EFFICIENCY_STRONG_BASELINE_CLAIM
+  collector_safety_assumed_without_fresh_validation: false
+  smoke_seed: 35120
+  train_seeds: [35121, 35122]
+  calibration_seeds: [35123]
+  holdout_seeds: [35221, 35222]
+  holdout_read_before_frozen_fit: false
+  source_software_seed_not_traffic: 35199
+  registered_max_workers: 2
+  registered_total_tick_budget: 18600
+  simulation_ticks: 22483
+  simulation_ticks_scope: ORIGINAL0_PLUS_DISQUALIFIED_MP3883_PLUS_ALL_FIXEDTIME18600_NO_BRANCH_OR_ORACLE_TICKS
+  rl_updates: 0
+  closed_loop_authorized: false
+  formal_authorized: false
+  prediction_benefit_established: false
+  control_benefit_established: false
+  latest_available_wsl_mib: 18901
+  wsl_total_mib: 19669
+  swap_used_mib: 0
+  shared_gpu_used_mib: 2731
+  shared_gpu_total_mib: 16303
+  short_quota_remaining_percent_initial: 98
+  weekly_quota_remaining_percent_initial: 87
+  quota_short_reset_unix: 1791825797
+  quota_weekly_reset_unix: 1792394363
+  quota_shared_not_task_exact_cost: true
+  original_v1_failure: TYPED_LAYOUT_DICT_ATTRIBUTE_ERROR_BEFORE_RECORDED_TICKS_ZERO_FIT
+  original_v1_smoke_seed_closed: 35100
+  original_v1_output_preserved: outputs/behavior_signal_summary/dbh_h35/prediction_v1
+  runtime_recovery1_output_preserved: outputs/behavior_signal_summary/dbh_h35/prediction_runtime_recovery1
+  runtime_recovery1_change_scope: RESTORE_NATIVEMOVEMENT_AT_COLLECT_TICK_BOUNDARY_ONLY_NO_MODEL_OR_GATES_CHANGE
+  runtime_recovery1_fresh_smoke_seed: 35110
+  runtime_recovery1_config_tests_passed: 9
+  runtime_recovery1_smoke_checks_passed: 958457
+  runtime_recovery1_smoke_sample_rows: 3045
+  original_mp_train_calibration_closed_not_fitted: [35101, 35102, 35103]
+  original_mp_teleport_counts: [1, 1, 1]
+  original_mp_recorded_ticks: [1130, 1010, 1143]
+  original_mp_sample_rows: [9606, 7742, 9809]
+  original_mp_independent_checks_passed: [2899655, 2394832, 2951131]
+  original_mp_independent_checks_failed: [0, 0, 0]
+  original_mp_holdout_unread_unauthorized: [35201, 35202]
+  collection_failure_is_behavior_prediction_refutation: false
+  fixedtime_alternative_count_limit: 1
+  fixedtime_registered_utc: '2026-10-12T13:14:08.538516Z'
+  fixedtime_config_tests_passed: 9
+  fixedtime_smoke_independent_checks_passed: 1146145
+  fixedtime_smoke_independent_checks_failed: 0
+  fixedtime_smoke_ticks: 600
+  fixedtime_collector_change_disclosed_not_behavior_benefit: true
+  fixedtime_qualified_runs_completed: 6
+  fixedtime_recorded_ticks: 18600
+  fixedtime_smoke_sample_rows: 4833
+  fixedtime_training_rows: [98020, 98475]
+  fixedtime_calibration_rows: 98152
+  fixedtime_heldout_rows: [98121, 98954]
+  fixedtime_raw_audit_checks_passed: [1146145, 21742469, 21824320, 21756548, 21757971, 21875169]
+  fixedtime_all_raw_audit_checks_failed: 0
+  fixedtime_all_collisions_or_teleports: 0
+  fitted_supervised_models: 18
+  actual_rl_training_updates: 0
+  fit_once_wall_seconds: 32.90076525699999
+  model_sha: 17adbfe008c3c775d360e9eba0eb564400cecf3a2f0c320adbfcb006abbf8f1f
+  model_fit_and_freeze_before_actual_holdout: true
+  independent_outcome_review_original_pass: 4303
+  independent_outcome_review_original_metadata_fail: 18
+  independent_outcome_review_original_failure_reason: FULL_DEFAULT_DICTIONARY_OMITTED_INSTALLED_QUANTILE_NONE_NOT_SCIENTIFIC_PARAMETER_OR_ARITHMETIC
+  independent_outcome_review_versioned_recovery_pass: 4324
+  independent_outcome_review_versioned_recovery_fail: 0
+  independent_review_recovery_changed_model_data_or_prediction_gate: false
+  prediction_gate_result: FAIL_REGISTERED_PREDICTION_GATE
+  paired_heldout_release_count_gain_percent: [0.0, 0.0]
+  mean_paired_release_count_gain_percent: 0.0
+  behavior_style_splits_by_arrival_release_and_start_heads: [0, 0, 0, 0, 0, 6]
+  style_feature_blocks_actually_present_and_nonzero: true
+  interpretation: NO_LABEL_INCREMENT_OVER_RICH_CURRENT_PHYSICAL_INPUTS_IN_THIS_SHORT_WINDOW_NOT_GENERAL_BEHAVIOR_OR_CONTROL_REFUTATION
+  heldout_seeds_now_retired_no_refit_or_retune: [35221, 35222]
+  summary_report: outputs/behavior_signal_summary/dbh_h35/h35_prediction_summary_report.md
+  controller_finished_utc: '2026-10-12T13:30:54.313257Z'
+h34:
+  authorization: human_2026_10_09_continue_after_h33_closed
+  names: [AD-SD-PPO, BH-AD-SD-PPO]
+  scope: NATIVE_DIRECT_SIGNAL_ACTUATION_DOMAIN_CORRECTION_NO_ADDED_NEURAL_MODULE
+  current_stage: h34b_closed_native_teleport1_zero_updates_arithmetic_pass
+  source_protocol: experiments/h34-native-actuation-domain/protocol_source_v1.md
+  source_settings: experiments/h34-native-actuation-domain/settings_source_v1.json
+  source_output: outputs/behavior_signal_summary/dbh_h34/source_domain_v1
+  source_registered_tests_passed: 20
+  independent_source_checks_passed: 2293
+  independent_source_checks_failed: 0
+  source_finished_utc: '2026-10-09T08:46:47.245578Z'
+  native_mapped_connections: 192
+  direct_signal_connections: 128
+  invariant_permissive_connections: 64
+  unsupported_connections: 0
+  direct_domain_masks_do_not_guarantee_all_movement_service: true
+  invariant_movements_retained_in_all_metrics_features_and_tick_alarms: true
+  indirect_shared_lane_receiver_network_effects_not_excluded: true
+  old_h33_failure_remains_closed: true
+  live_protocol: experiments/h34-native-actuation-domain/protocol_live_gate_v1.md
+  live_settings: experiments/h34-native-actuation-domain/settings_live_gate_v1.json
+  live_harness: scripts/run_h34_live_gate.py
+  live_auditor: scripts/audit_h34_live_gate.py
+  live_tests: tests/test_h34_live_configuration.py
+  live_output: outputs/behavior_signal_summary/dbh_h34/full_horizon_gate_v1
+  live_runtime: /home/lee/dbh_h34_runtime/full_horizon_gate_v1
+  fresh_live_seed: 34101
+  registered_horizon_seconds: 1800
+  registered_tick_budget: 3600
+  registered_workers: 1
+  registered_optimizer_updates: 0
+  traffic_training_authorized: false
+  real_update_34102_authorized: false
+  screen_confirmation_formal_authorized: false
+  actual_traffic_ticks: 3317
+  actual_traffic_updates: 0
+  control_benefit_established: false
+  live_registered_utc: '2026-10-09T08:56:31.102282Z'
+  live_finished_utc: '2026-10-09T09:00:19.768234Z'
+  controller_finished_utc: '2026-10-09T09:02:19.613172Z'
+  live_configuration_tests_passed: 10
+  live_necessary_gate: FAIL_NECESSARY_INITIALIZATION_GATE
+  live_gate_failure: NATIVE_TELEPORT_12_102_YIELD_FULL_HORIZON_INCOMPLETE
+  encoded_ticks: 3316
+  complete_intervals: 165
+  decisions_written: 166
+  final_simulation_seconds: 1658.5
+  native_collisions: 0
+  native_teleports: 1
+  unknown_incoming_intents: 0
+  discharge_intent_disagreements: 0
+  actual_via_events: 10090
+  direct_receiver_fallback_events: 0
+  negative_signed_delay_node_rows_retained: 121
+  invariant_alarm_rows: 14529
+  overdue_invariant_alarm_rows: 707
+  completed_trips: 2299
+  unfinished_trips: 1969
+  completed_only_censored_travel_time_seconds: 434.9573727707699
+  partial_mean_queue_accounting_only: 37.77954476936991
+  partial_mean_signed_delay_accounting_only: 0.3222508734316027
+  independent_live_checks_passed: 39530917
+  independent_live_checks_failed: 0
+  closure_checks_passed: 312
+  closure_checks_failed: 0
+  registered_hash_group_counts: [117, 147, 10, 7]
+  registered_hash_group_counts_include_overlapping_paths: true
+  synced_receipt_hash_count: 17
+  live_wall_seconds: 209.84672752299997
+  independent_audit_wall_seconds: 86.37861197199999
+  offending_vehicle: '12.102'
+  offending_before_event_movement: 'J16:5'
+  last_encoded_offending_movement_no_discharge_seconds: 299.5
+  last_encoded_offending_movement_oldest_observed_stop_seconds: 713.0
+  last_decision_selected_urgent_movement: 'J16:8'
+  before_event_actual_green_age_seconds: 245.0
+  complete_yield_gridlock_causal_chain_established: false
+  failed_initialization_is_learned_policy_or_behavior_refutation: false
+  report: outputs/behavior_signal_summary/dbh_h34/h34b_negative_evidence_stop_report.md
+  full_horizon_source_gate_pass_is_control_gain: false
+  further_simulation_or_recovery_authorized: false
+  last_verified_running_research_processes: 0
+  wsl_memory_available_mib: 19007
+  wsl_memory_total_mib: 19669
+  swap_used_mib: 0
+  shared_gpu_used_mib: 865
+  shared_gpu_total_mib: 16303
+  shared_gpu_utilization_percent: 3
+  short_quota_remaining_percent_post_audit: 36
+  weekly_quota_remaining_percent_post_audit: 61
+  short_quota_remaining_percent_pre_launch: 47
+  weekly_quota_remaining_percent_pre_launch: 63
+  quota_shared_not_task_exact_cost: true
+  quota_short_reset_unix: 1791545848
+  quota_weekly_reset_unix: 1792041477
+h33:
+  authorization: human_2026_10_08_redesign_based_on_accumulated_failures
+  names: [SD-PPO, BH-SD-PPO]
+  current_stage: h33b_closed_untrained_governor_infeasible_910s_zero_updates_not_behavior_refutation
+  design: experiments/h33-service-deficit-ppo/design_v1.md
+  literature: experiments/h33-service-deficit-ppo/literature_audit_v1.md
+  protocol: experiments/h33-service-deficit-ppo/protocol_architecture_v1.md
+  validation_plan_only: experiments/h33-service-deficit-ppo/validation_plan_v1.md
+  settings: experiments/h33-service-deficit-ppo/settings_architecture_v1.json
+  prototype: utils/traffic/service_deficit_ppo.py
+  tests: tests/test_service_deficit_ppo.py
+  checker: scripts/check_h33_architecture.py
+  reviewer: scripts/review_h33_architecture.py
+  architecture_report: outputs/behavior_signal_summary/dbh_h33/h33a_redesign_report.md
+  report: outputs/behavior_signal_summary/dbh_h33/h33b_negative_evidence_stop_report.md
+  source_output: outputs/behavior_signal_summary/dbh_h33/architecture_v1
+  registered_utc: '2026-10-08T15:53:53.482923Z'
+  software_finished_utc: '2026-10-08T15:54:08.787789Z'
+  software_tests_passed: 33
+  software_tests_failed: 0
+  independent_checks_passed: 1674
+  independent_checks_failed: 0
+  software_suite_wall_seconds: 8.789605178
+  independent_subprocess_wall_seconds: 2.597169229
+  independent_equation_review_wall_seconds: 0.847840615
+  total_source_execution_wall_seconds: 11.852323683
+  protected_hash_count: 90
+  registered_source_hash_count: 9
+  registered_library_file_hash_count: 2
+  protected_and_registered_hashes_unchanged: true
+  static_mapped_connections: 192
+  static_permissive_only_no_uppercase_g_connections: 64
+  static_mapping_is_actual_runtime_coverage: false
+  nominal_parameters_per_node_per_arm: 42629
+  nominal_parameters_all16_per_arm: 682064
+  effective_capacity_equal_established: false
+  same_capacity_label_permutation_required: true
+  common_input_dimensions: 28
+  behavior_input_dimensions: 12
+  behavior_module_scope: ZERO_INIT_CURRENT_STOPPED_LABEL_URGENCY_ACTOR_INPUT_COMMON_CRITIC
+  synthetic_vtype_scope: PRIVILEGED_CONTROLLED_INPUT_NOT_REAL_OBSERVED_DRIVER_STYLE
+  missing_label_terms_exact_zero: true
+  missing_label_zero_is_equal_independently_trained_neutral_policy: false
+  common_initial_tensors_and_outputs_exact_equal: true
+  minimum_actual_green_seconds: 10.0
+  no_discharge_deadline_seconds: 120.0
+  receiver_block_threshold: 0.9
+  governor_settings_are_calibrated_or_derived_safety_bounds: false
+  native_four_action_ids_and_phase_definitions_unchanged: true
+  executed_policy_support_changed_and_disclosed: true
+  native_reward_unchanged: true
+  native_single_return_ppo_clipped_objective: true
+  shared_governor_is_physical_safety_certificate: false
+  core_agent_world_trainer_unchanged: true
+  service_clock_green_alone_resets: false
+  complete_runtime_learner_implemented: false
+  causal_runtime_discharge_receiver_features_validated: true
+  causal_runtime_validation_scope: PARTIAL_910S_1820_TICKS_ALL16_NOT_COMPLETE_1800S_SAFETY_OR_CONTROL_BENEFIT
+  simulation_ticks: 1820
+  traffic_training_updates: 0
+  traffic_authorized: false
+  screen_authorized: false
+  confirmation_authorized: false
+  formal_authorized: false
+  software_seed_not_traffic: 33100
+  used_live_gate_seed: 33101
+  used_live_gate_seed_closed_no_retry: true
+  reserved_live_seeds_plan_only_unrun: [33102]
+  causal_source:
+    protocol: experiments/h33-service-deficit-ppo/protocol_causal_source_v1.md
+    settings: experiments/h33-service-deficit-ppo/settings_causal_source_v1.json
+    telemetry: utils/traffic/h33_causal_telemetry.py
+    output: outputs/behavior_signal_summary/dbh_h33/causal_source_v1
+    status: SOURCE_PASS
+    tests_passed: 16
+    independent_checks_passed: 889
+    independent_checks_failed: 0
+    finished_utc: '2026-10-08T16:39:12.341708Z'
+    total_subprocess_wall_seconds: 10.170585903
+    protected_hash_count: 101
+    registered_new_source_hash_count: 6
+    actual_traffic_ticks: 0
+  full_horizon_gate:
+    protocol: experiments/h33-service-deficit-ppo/protocol_live_gate_v1.md
+    settings: experiments/h33-service-deficit-ppo/settings_live_gate_v1.json
+    harness: scripts/run_h33_live_gate.py
+    auditor: scripts/audit_h33_live_gate.py
+    post_completion_reviewer: scripts/review_h33_gate_closure.py
+    output: outputs/behavior_signal_summary/dbh_h33/full_horizon_gate_v1
+    wsl_runtime: /home/lee/dbh_h33_runtime/full_horizon_gate_v1
+    registered_utc: '2026-10-08T17:00:03.296352Z'
+    source_tests_passed: 8
+    registered_actual_hash_count: 111
+    inherited_protected_hash_count: 107
+    library_entry_and_binary_hash_count: 6
+    runtime_input_and_initialization_hash_count: 7
+    source_input_library_initialization_hashes_unchanged: true
+    synchronized_output_hash_count: 17
+    seed: 33101
+    registered_seconds: 1800
+    registered_ticks: 3600
+    registered_decisions: 180
+    max_workers: 1
+    controller_pid_during_run: 451
+    child_pid_during_run: 454
+    active_process_count_at_final_check: 0
+    status: FAIL_NECESSARY_INITIALIZATION_GATE
+    controller_child_exit_code: 1
+    audit_process_exit_code: 0
+    stopped_at_seconds: 910.0
+    actual_ticks: 1820
+    encoded_ticks: 1820
+    complete_intervals: 91
+    traffic_optimizer_updates: 0
+    unchanged_initial_and_final_all_three_shadow_model_sha: true
+    native_optimizer_state_and_buffers_empty: true
+    exception: 'OVERDUE_MOVEMENT_HAS_NO_PROTECTED_ACTION:J7:9'
+    exception_type: GovernorInfeasible
+    failure_kind: REGISTERED_METHOD_INITIALIZATION_FEASIBILITY_NOT_ENGINEERING_CRASH
+    failed_movement: 'J7:9'
+    failed_node_queue_for_movement: 8
+    failed_movement_no_discharge_seconds: 136.5
+    last_service_reset_seconds: 773.5
+    oldest_observed_stopped_seconds: 223.0
+    failed_movement_receiver_occupancy: 0.00004603523090662194
+    native_phase_characters_for_failed_link: [s, s, s, s]
+    no_protected_action_does_not_mean_no_legal_permissive_service: true
+    collisions: 0
+    teleports: 0
+    unknown_intent: 0
+    intent_discharge_disagreements: 0
+    actual_via_discharge_events: 4592
+    fallback_direct_receiver_events: 0
+    negative_signed_node_delay_rows_preserved: 287
+    unfinished_vehicle_count_preserved: 1451
+    completed_trip_count: 941
+    completed_only_travel_time_seconds_partial_not_ranked: 316.5239107332625
+    partial_only_mean_queue_not_effect_result: 23.04677197802198
+    partial_only_mean_signed_delay_not_effect_result: 0.26757408017721745
+    actual_run_wall_seconds: 87.312275177
+    original_audit_wall_seconds: 37.508209146
+    controller_finished_utc: '2026-10-08T17:02:40.112630Z'
+    original_independent_checks_passed: 16298456
+    original_independent_checks_failed: 0
+    post_completion_crosschecks_passed: 259
+    post_completion_crosschecks_failed: 0
+    scalar_audit_checks_are_not_independent_experiment_sample_size: true
+    full_1800s_safety_gate_passed: false
+    learned_policy_or_behavior_module_refuted: false
+    actual_control_gain_established: false
+    training_or_screen_or_formal_authorized: false
+  reserved_screen_train_unread: [33201, 33202, 33203]
+  reserved_screen_test_unread: [33301, 33302, 33303]
+  reserved_confirmation_train_unread: [33401, 33402, 33403]
+  reserved_confirmation_test_unread: [33501, 33502, 33503]
+  reserved_formal_train_unread: [33601, 33602, 33603, 33604, 33605]
+  reserved_formal_test_unread: [33701, 33702, 33703, 33704, 33705]
+  old_closed_directions_retired_and_unread_seeds_preserved: true
+  latest_process_resource_quota_checked_utc: '2026-10-08T17:06:21Z'
+  actual_research_processes_running: 0
+  wsl_memory_total_mib: 19669
+  wsl_memory_available_mib: 18912
+  wsl_swap_used_mib: 0
+  gpu_shared_memory_used_mib: 1772
+  gpu_memory_total_mib: 16303
+  gpu_shared_utilization_percent: 2
+  quota_initial_remaining_percent: {short: 43, weekly: 76}
+  quota_before_reset_remaining_percent: {short: 37, weekly: 75}
+  quota_after_reset_remaining_percent: {short: 93, weekly: 73}
+  quota_latest_remaining_percent: {short: 86, weekly: 72}
+  quota_short_reset_observed_during_turn: true
+  quota_short_resets_at: 1791496113
+  quota_weekly_resets_at: 1792041477
+  quota_shared_change_is_not_task_exact_cost: true
+  no_credits_purchased_or_redeemed: true
+  automation_active_update_tool_confirmed: false
+  automation_paused_update_tool_confirmed: true
+  automation_check_interval_minutes: 30
+h32:
+  authorization: human_2026_10_08_explicit_algorithm_redesign
+  names: [PA-PPO, BH-PA-PPO]
+  current_stage: h32b3_closed_preupdate_initialization_safety_fail_not_learned_policy_refutation
+  design: experiments/h32-pareto-asymmetric-ppo/design_v1.md
+  literature: experiments/h32-pareto-asymmetric-ppo/literature_audit_v1.md
+  protocol: experiments/h32-pareto-asymmetric-ppo/protocol_architecture_v1.md
+  validation_plan: experiments/h32-pareto-asymmetric-ppo/validation_plan_v1.md
+  settings: experiments/h32-pareto-asymmetric-ppo/settings_architecture_v1.json
+  prototype: utils/traffic/pareto_asymmetric_ppo.py
+  report: outputs/behavior_signal_summary/dbh_h32/h32a_redesign_report.md
+  software_output: outputs/behavior_signal_summary/dbh_h32/architecture_v1
+  registered_utc: '2026-10-08T05:34:58.741732Z'
+  software_finished_utc: '2026-10-08T05:35:14.296619Z'
+  software_tests_passed: 39
+  software_tests_failed: 0
+  software_wall_seconds: 8.031762232
+  independent_review_finished_utc: '2026-10-08T05:35:45.547061Z'
+  independent_checks_passed: 1033
+  independent_checks_failed: 0
+  independent_wall_seconds: 4.795384373
+  protected_source_input_library_hash_count: 280
+  nominal_parameters_per_node_per_arm: 37291
+  nominal_parameters_all16_per_arm: 596656
+  effective_capacity_equal: false
+  same_capacity_current_vehicle_label_permutation_required: true
+  deployment_actor_behavior_blind: true
+  behavior_scope: TRAINING_ONLY_PRIVILEGED_CONTROLLED_VALUE_INPUT_NOT_ONLINE_BEHAVIOR_ACTION
+  actual_traffic_observation_dim_verified: true
+  actual_observation_dimensions_all16: [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+  actual_nominal_parameters_per_node_per_arm: 38315
+  actual_nominal_parameters_all16_per_arm: 613040
+  architecture_parameter_count_above_is_for_dim12_fixture_only: true
+  fixture_observation_dim: 12
+  original_reward_action_route_type_unchanged: true
+  new_learning_objective_disclosed: TWO_COST_POLICY_GRADIENTS_NATIVE_REWARD_SURROGATE_GUARD_NOT_UNCHANGED_PPO_LOSS
+  queue_definition: MEAN16_NODE_INCOMING_STOPPED_SUM_SPEED_LT_0_1_NOT_PER_LANE
+  delay_definition: ORIGINAL_SIGNED_DIMENSIONLESS_LANE_ROAD_NODE_SPEED_LOSS_NOT_SECONDS
+  original_signed_delay_clipped: false
+  shared_network_cost_broadcast_required: true
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  max_sampled_kl: 0.02
+  one_tentative_adam_step_no_backtracking: true
+  full_model_and_both_nonempty_optimizer_rollback_verified: true
+  sampled_guard_is_physical_safety_certificate: false
+  complete_runtime_learner_implemented: true
+  genuine_runtime_optimizer_update_verified: false
+  simulation_ticks: 8864
+  traffic_training_updates: 0
+  traffic_authorized: false
+  screen_authorized: false
+  confirmation_authorized: false
+  formal_authorized: false
+  used_h32b_engineering_seed_not_for_fitting: [32101]
+  reserved_h32b_seeds_not_run: []
+  registered_h32b3_engineering_seed: [32102]
+  reserved_screen_train_unread: [32201, 32202, 32203]
+  reserved_screen_test_unread: [32301, 32302, 32303]
+  reserved_confirmation_train_unread: [32401, 32402, 32403]
+  reserved_confirmation_test_unread: [32501, 32502, 32503]
+  reserved_formal_train_unread: [32601, 32602, 32603, 32604, 32605]
+  reserved_formal_test_unread: [32701, 32702, 32703, 32704, 32705]
+  all_old_closed_directions_and_unread_seeds_preserved: true
+  latest_process_resource_checked_utc: '2026-10-08T07:36:11Z'
+  actual_research_processes_running: 0
+  wsl_memory_total_mib: 19669
+  wsl_memory_available_mib: 18903
+  wsl_swap_used_mib: 0
+  gpu_memory_used_mib: 1635
+  gpu_memory_total_mib: 16303
+  quota_initial_remaining_percent: {short: 98, weekly: 100}
+  quota_latest_remaining_percent: {short: 14, weekly: 87}
+  quota_this_turn_initial_remaining_percent: {short: 29, weekly: 89}
+  quota_latest_checked_utc: '2026-10-08T07:30:40Z'
+  quota_short_resets_at: 1791454677
+  quota_weekly_resets_at: 1792041477
+  quota_is_shared_not_task_precise_cost: true
+  no_credits_purchased_or_redeemed: true
+  automation_resume_confirmed_active: false
+  automation_pause_tool_confirmed: true
+  automation_check_interval_minutes: 30
+h32b1:
+  stage: SOURCE_ONLY_NATIVE_ON_POLICY_INTERFACE
+  helper: utils/traffic/h32_on_policy_interface.py
+  native_comparator_wrapper: utils/traffic/h32_native_ppo_boundary.py
+  original_import_failure_preserved: outputs/behavior_signal_summary/dbh_h32/rollout_interface_v1
+  import_environment_recovery_preserved: outputs/behavior_signal_summary/dbh_h32/rollout_import_recovery1
+  import_recovery_tests_passed: 66
+  import_recovery_tests_errors: 3
+  recovery2_output: outputs/behavior_signal_summary/dbh_h32/rollout_fixture_recovery2
+  recovery2_registered_utc: '2026-10-08T06:34:33.904924Z'
+  original_helper_model_and_assertions_unchanged_in_recovery: true
+  recovery2_scope: FIXTURE_DELAY_ARITHMETIC_AND_ONE_ROW_LITERAL_ENDPOINT_CACHE_NOT_MODEL_OR_GATE_TUNING
+  recovery2_software_finished_utc: '2026-10-08T06:34:59.844239Z'
+  software_tests_passed: 69
+  software_tests_failed: 0
+  software_wall_seconds: 22.742721529
+  independent_review_finished_utc: '2026-10-08T06:35:39.111728Z'
+  independent_checks_passed: 2277
+  independent_checks_failed: 0
+  independent_wall_seconds: 16.984997596
+  protected_hash_count: 306
+  original_bulk_unequal_endpoint_values: 3
+  original_bulk_endpoint_max_abs_error: 5.960464477539063e-08
+  original_fixture_declared_delay: -0.1
+  independently_corrected_fixture_delay: -0.2
+  original_physical_endpoints_exact: true
+  candidate_source_attempts: 64
+  candidate_source_committed: 64
+  candidate_source_not_committed: 0
+  original_native_optimizer_minibatch_steps_per_parameter: 64
+  explicit_reset_gae_and_native1024_budget_preserved: true
+  source_optimization_is_traffic_evidence: false
+h32b2:
+  protocol: experiments/h32-pareto-asymmetric-ppo/protocol_native_probe_v1.md
+  settings: experiments/h32-pareto-asymmetric-ppo/settings_native_probe_v1.json
+  output: outputs/behavior_signal_summary/dbh_h32/native_probe_v1
+  runtime: /home/lee/dbh_h32_runtime/native_probe_v1
+  registration_utc: '2026-10-08T06:45:39.297177Z'
+  controller_finished_utc: '2026-10-08T06:46:53.075502Z'
+  status: COMPLETED
+  independent_status: NATIVE_EVAL_INTERFACE_PASS
+  source_configuration_tests_passed: 9
+  source_configuration_tests_failed: 0
+  checks_passed: 174341
+  checks_failed: 0
+  seed: 32101
+  simulation_seconds: 300
+  actual_ticks: 600
+  complete_intervals: 30
+  actual_frames: 31
+  live_wall_seconds: 9.080811292999996
+  max_parallel: 1
+  execution_device: cpu
+  traffic_updates: 0
+  model_optimizer_and_buffer_frozen: true
+  collision_ids: 0
+  teleport_ids: 0
+  route_type_errors: 0
+  phase_clock_errors: 0
+  included_current_vehicle_observations: 10510
+  excluded_current_vehicle_observations: 0
+  intent_coverage: 1.0
+  metric_max_error: 1.1102230246251565e-16
+  feature_max_error: 2.9038160320737916e-08
+  negative_tick_node_delays_preserved: 470
+  completed_trips: 95
+  unfinished_vehicle_count: 660
+  travel_time_completed_only_seconds: 109.07368421052631
+  short_untrained_probe_metrics_not_ranked: true
+  no_physical_safety_or_efficacy_claim_beyond_observed_probe: true
+  next_genuine_traffic_update_stage_implemented: false
+  next_traffic_authorized: false
+h32b3:
+  status: CLOSED_PREUPDATE_INITIALIZATION_NECESSARY_SAFETY_FAIL
+  report: outputs/behavior_signal_summary/dbh_h32/h32b3_negative_evidence_stop_report.md
+  original_source_output: outputs/behavior_signal_summary/dbh_h32/genuine_update_source_v1
+  original_source_tests_passed: 19
+  original_source_tests_total: 21
+  original_source_errors: 1
+  original_source_failures: 1
+  original_source_failures_preserved: true
+  recording_recovery_scope: INDEPENDENT_SCALAR_RESET_AND_LEGAL_QUEUE_FIXTURE_ONLY_NO_MODEL_OR_GATE_CHANGE
+  recovery_source_output: outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_source_recovery1
+  recovery_source_tests_passed: 22
+  recovery_source_tests_failed: 0
+  recovery_independent_checks_passed: 616
+  recovery_independent_checks_failed: 0
+  protocol: experiments/h32-pareto-asymmetric-ppo/protocol_genuine_update_recording_recovery1.md
+  settings: experiments/h32-pareto-asymmetric-ppo/settings_genuine_update_recording_recovery1.json
+  output: outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_recovery1
+  runtime: /home/lee/dbh_h32_runtime/genuine_update_recording_recovery1
+  registration_utc: '2026-10-08T07:23:00.297303Z'
+  controller_finished_utc: '2026-10-08T07:27:43.980561Z'
+  arms: [native_ppo, pa, bh, permutation]
+  seed: 32102
+  max_parallel: 2
+  execution_device: cpu
+  threads_per_worker: 1
+  registered_max_batch_ticks: 88800
+  actual_batch_ticks: 8264
+  actual_ticks_per_arm: 2066
+  complete_intervals_per_arm: 103
+  actual_frames_per_arm: 104
+  actual_simulation_seconds_per_arm: 1033.0
+  completed_runs: 0
+  failed_runs: 4
+  running_runs: 0
+  pending_runs: 0
+  first_failed_vehicle: '1.89'
+  first_failed_simulation_time_seconds: 1033.0
+  teleport_ids_per_arm: 1
+  collision_ids_per_arm: 0
+  route_type_errors_per_arm: 0
+  phase_clock_errors_per_arm: 0
+  same_complete_action_vectors_across_all_arms: 103
+  traffic_optimizer_updates_all_arms: 0
+  candidate_attempts_all_arms: 0
+  candidate_commits_all_arms: 0
+  source_config_hash_count: 106
+  protected_hash_count: 333
+  library_hash_count: 6
+  runtime_input_config_initialization_hash_count: 20
+  independent_runtime_and_sync_hash_checks_passed: 76
+  independent_runtime_and_sync_hash_checks_failed: 0
+  raw_audit_checks_passed_all_arms: 3363070
+  raw_audit_checks_failed_all_arms: 20
+  expected_necessary_gate_failures_per_arm: 5
+  expected_failed_gates: [complete_budget, zero_safety_violations, one_update_round, residual_56_rows, actual_updates_present]
+  original_engineering_fail_preserved: true
+  negative_review_protocol: experiments/h32-pareto-asymmetric-ppo/protocol_failed_probe_receipt_review_v1.md
+  negative_review_output: outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_recovery1/negative_receipt_review_v1
+  negative_review_finished_utc: '2026-10-08T07:30:39.475244Z'
+  negative_review_checks_passed: 2802
+  negative_review_checks_failed: 0
+  negative_review_raw_tail_ticks_total: 84
+  unfinished_current_vehicle_count_per_arm: 1477
+  completed_trips_partial_summary: UNAVAILABLE_IN_PARTIAL_RESULT
+  completed_only_travel_time_partial_summary: UNAVAILABLE_IN_PARTIAL_RESULT
+  negative_local_tick_node_delays_preserved_per_arm: 302
+  intent_observation_count_per_arm: 86462
+  intent_coverage_per_arm: 1.0
+  metric_max_abs_error: 1.1102230246251565e-16
+  last_tick_queue_not_endpoint_result: 43.375
+  last_tick_signed_delay_not_endpoint_result: 0.33802442558192247
+  trained_policy_ineffective_proven: false
+  behavior_effect_absent_proven: false
+  teleport_root_cause_identified: false
+  screening_confirmation_formal_authorized: false
+  no_rerun_or_seed_replacement_authorized: true
+  automation_id: dbh
+  automation_status: PAUSED
+  automation_pause_tool_confirmed: true
+h31:
+  authorization: latest_human_requested_algorithm_redesign_after_H30B_closure
+  current_stage: h31b3_closed_reference_necessary_safety_fail_not_learned_control_test
+  names: [R-CVPO, BH-R-CVPO]
+  algorithm_family: reference_initialized_discrete_constrained_variational_policy_learning
+  design: experiments/h31-reference-constrained-variational/design_v1.md
+  literature: experiments/h31-reference-constrained-variational/literature_audit_v1.md
+  architecture_protocol: experiments/h31-reference-constrained-variational/protocol_architecture_v1.md
+  validation_plan: experiments/h31-reference-constrained-variational/validation_plan_v1.md
+  model: utils/traffic/reference_constrained_variational.py
+  current_numerical_solver: utils/traffic/reference_constrained_variational_recovery2.py
+  nominal_parameters_per_arm: 432
+  effective_capacity_equal: false
+  mandatory_same_capacity_label_permutation: true
+  common_weights_and_initial_outputs_identical: true
+  actor_and_critic_trunks_separate: true
+  missing_label_zero_input_fallback: true
+  synthetic_type_label_scope: PRIVILEGED_CONTROLLED_INPUT_NOT_REAL_OBSERVED_DRIVER_STYLE
+  original_architecture_registered_utc: '2026-10-06T05:03:29.098425Z'
+  original_architecture_output: outputs/behavior_signal_summary/dbh_h31/architecture_v1
+  original_architecture_tests_passed: 37
+  original_architecture_wall_seconds: 13.385966414
+  original_architecture_protected_hash_checks: 164
+  original_independent_review_output: outputs/behavior_signal_summary/dbh_h31/architecture_review_v1
+  original_independent_review_finished_utc: '2026-10-06T05:06:51.903680Z'
+  original_independent_review_checks_passed: 231
+  original_independent_review_checks_failed: 1
+  original_independent_review_status: INVESTIGATION_REQUIRED
+  original_failure_scope: NUMERIC_FIXTURE_1_INACTIVE_KL_DUAL_PREMATURE_CONVERGENCE_CORRECT_ABSTENTION
+  numerical_recovery1_protocol: experiments/h31-reference-constrained-variational/protocol_numerical_recovery1.md
+  numerical_recovery1_registered_utc: '2026-10-06T05:12:54.584060Z'
+  numerical_recovery1_output: outputs/behavior_signal_summary/dbh_h31/numerical_recovery1
+  numerical_recovery1_tests_passed: 46
+  numerical_recovery1_tests_failed: 1
+  numerical_recovery1_review_output: outputs/behavior_signal_summary/dbh_h31/numerical_recovery1_review
+  numerical_recovery1_review_checks_passed: 284
+  numerical_recovery1_review_checks_failed: 2
+  numerical_recovery1_failure_scope: DUPLICATE_STATE_LP_EXTREME_TARGET_FAILS_KL_CORRECT_ABSTENTION
+  numerical_recovery2_protocol: experiments/h31-reference-constrained-variational/protocol_numerical_recovery2.md
+  numerical_recovery2_registered_utc: '2026-10-06T05:16:13.357174Z'
+  numerical_recovery2_finished_utc: '2026-10-06T05:16:19.611932Z'
+  numerical_recovery2_output: outputs/behavior_signal_summary/dbh_h31/numerical_recovery2
+  current_software_tests_passed: 50
+  current_software_tests_failed: 0
+  numerical_recovery2_wall_seconds: 19.452957454
+  current_protected_hash_checks: 216
+  numerical_recovery2_review_output: outputs/behavior_signal_summary/dbh_h31/numerical_recovery2_review
+  numerical_recovery2_review_finished_utc: '2026-10-06T05:16:32.063203Z'
+  numerical_recovery2_review_checks_passed: 345
+  numerical_recovery2_review_checks_failed: 0
+  numerical_recovery2_review_wall_seconds: 3.301094540
+  repair_scope: EXACT_INACTIVE_KL_LP_CERTIFICATE_AND_EXACT_DUPLICATE_ESTIMATE_TIES_NOT_GATE_RELAXATION
+  numeric_fixture_seed: 31001
+  original_eight_examples_preserved: true
+  all_original_failure_artifacts_and_hashes_retained: true
+  simulation_runs_started: 3
+  traffic_policy_training_started: 0
+  live_feature_harness_implemented: true
+  teacher_collection_implemented: true
+  behavioral_cloning_implemented: true
+  complete_traffic_learner_implemented: false
+  critic_action_support_validated: false
+  physical_safety_verified: false
+  behavioral_control_increment_established: false
+  final_control_dual_ten_percent_established: false
+  simulation_authorized_now: false
+  simulation_authorized_scope: CLOSED_31101_31102_NO_RETRY_FIT_STUDENT_OR_NEW_SCREEN
+  next_stage: BOUNDED_STOP_NO_ALREADY_REGISTERED_EVIDENCED_SAFE_REFERENCE_SUCCESSOR
+  fresh_engineering_smoke_reserved: 31100
+  fresh_teacher_reserved: [31101, 31102]
+  fresh_student_smoke_reserved: 31103
+  fresh_screen_training_reserved: [31201, 31202, 31203]
+  fresh_screen_test_reserved: [31301, 31302, 31303]
+  fresh_confirmation_training_reserved: [31401, 31402, 31403]
+  fresh_confirmation_test_reserved: [31501, 31502, 31503]
+  fresh_formal_training_reserved: [31601, 31602, 31603, 31604, 31605]
+  fresh_formal_test_reserved: [31701, 31702, 31703, 31704, 31705]
+  confirmation_and_formal_authorized: false
+  latest_real_process_query_utc: '2026-10-06T06:59:19.527075Z'
+  active_research_processes: []
+  latest_wsl_available_mib: 18895
+  wsl_total_mib: 19669
+  swap_used_mib: 0
+  gpu_used_mib: 1241
+  gpu_total_mib: 16303
+  gpu_utilization_percent: 2
+  latest_account_shared_remaining_short_percent: 67
+  latest_account_shared_remaining_weekly_percent: 18
+  short_reset_epoch: 1791284886
+  weekly_reset_epoch: 1791598087
+  account_usage_is_exact_task_cost: false
+  report: outputs/behavior_signal_summary/dbh_h31/h31a_redesign_report.md
+  current_probe_protocol: experiments/h31-reference-constrained-variational/protocol_current_feature_probe_v1.md
+  current_probe_settings: experiments/h31-reference-constrained-variational/current_feature_probe_settings_v1.json
+  current_probe_runner: scripts/run_h31_current_feature_probe.py
+  current_probe_auditor: scripts/audit_h31_current_feature_probe.py
+  current_probe_features: utils/traffic/h31_current_features.py
+  current_probe_output: outputs/behavior_signal_summary/dbh_h31/current_feature_probe_v1
+  current_probe_runtime: /home/lee/dbh_h31_runtime/current_feature_probe_v1
+  current_probe_registered_utc: '2026-10-06T06:01:01.961637Z'
+  current_probe_source_hashes: 108
+  current_probe_protected_checks: 248
+  current_probe_source_tests_passed: 72
+  current_probe_max_ticks: 600
+  current_probe_max_wall_seconds: 900
+  current_probe_execution_status: COMPLETED_REFERENCE_ENGINEERING_PASS
+  current_probe_finished_utc: '2026-10-06T06:02:28.288513Z'
+  current_probe_actual_ticks: 600
+  current_probe_actual_intervals: 30
+  current_probe_independent_checks_passed: 174216
+  current_probe_independent_checks_failed: 0
+  current_probe_intent_coverage: 1.0
+  current_probe_negative_tick_node_delays: 590
+  current_probe_feature_max_error: 5.951230019896059e-08
+  current_probe_metric_max_error: 5.551115123125783e-17
+  current_probe_policy_updates: 0
+  current_probe_report: outputs/behavior_signal_summary/dbh_h31/h31b1_current_feature_report.md
+  signed_cost_domain_resolved: true
+  signed_cost_domain_resolved_scope: SOFTWARE_INTERFACE_ONLY_NATIVE_NEGATIVE_LABELS_AND_ORIGINAL_CONSTRAINTS_PRESERVED
+  source_domain_risk: NATIVE_SPEED_LOSS_CAN_BE_NEGATIVE_SOFTPLUS_COST_CANNOT_SILENTLY_CLIP_METRIC
+  signed_return_model: utils/traffic/h31_signed_returns.py
+  signed_return_guarded_actor: utils/traffic/h31_signed_returns_recovery1.py
+  signed_return_settings: experiments/h31-reference-constrained-variational/settings_signed_returns_import_recovery2.json
+  signed_return_auditor: scripts/audit_h31_signed_returns_import_recovery2.py
+  signed_return_output: outputs/behavior_signal_summary/dbh_h31/signed_returns_import_recovery2
+  signed_return_registered_utc: '2026-10-06T06:19:18.441016Z'
+  signed_return_finished_utc: '2026-10-06T06:19:49.276915Z'
+  signed_return_tests_passed: 30
+  signed_return_original_regressions_passed: 72
+  signed_return_independent_checks_passed: 170
+  signed_return_independent_checks_failed: 0
+  signed_return_protected_hash_checks: 440
+  signed_return_original_v1_status: SOFTWARE_FAIL_27_PASS_3_DTYPE_ERRORS
+  signed_return_dtype_recovery1_status: PROCESS_IMPORT_FAIL_NO_FIXTURE_EXECUTED
+  signed_return_import_recovery2_status: SIGNED_INTERFACE_SOFTWARE_PASS
+  signed_return_report: outputs/behavior_signal_summary/dbh_h31/h31b2_signed_return_report.md
+  h31b_complete_learner_engineering_passed: false
+  teacher_protocol: experiments/h31-reference-constrained-variational/protocol_teacher_collection_v1.md
+  teacher_settings: experiments/h31-reference-constrained-variational/settings_teacher_collection_v1.json
+  teacher_output: outputs/behavior_signal_summary/dbh_h31/teacher_collection_v1
+  teacher_runtime: /home/lee/dbh_h31_runtime/teacher_collection_v1
+  teacher_registered_utc: '2026-10-06T06:47:32.866344Z'
+  teacher_fixture_tests_passed: 116
+  teacher_source_hashes: 141
+  teacher_protected_hash_checks: 487
+  teacher_execution_status: STOPPED_AFTER_FAILURE_TWO_REFERENCE_TELEPORTS
+  teacher_max_workers: 2
+  teacher_actual_completed_runs: 0
+  teacher_actual_failed_runs: 2
+  teacher_actual_running_runs: 0
+  teacher_actual_pending_runs: 0
+  teacher_actual_ticks_all_seeds: 6745
+  teacher_actual_full_intervals_all_seeds: 336
+  teacher_partial_interval_ticks_all_seeds: 25
+  teacher_controller_finished_utc: '2026-10-06T06:53:32.348626Z'
+  teacher_seed31101_ticks: 3439
+  teacher_seed31101_intervals: 171
+  teacher_seed31101_first_teleport_time_seconds: 1719.5
+  teacher_seed31101_teleport_vehicle: '4.169'
+  teacher_seed31101_full_audit_pass: 7524779
+  teacher_seed31101_full_audit_fail: 5
+  teacher_seed31102_ticks: 3306
+  teacher_seed31102_intervals: 165
+  teacher_seed31102_first_teleport_time_seconds: 1653.0
+  teacher_seed31102_teleport_vehicle: '12.85'
+  teacher_seed31102_full_audit_pass: 7149964
+  teacher_seed31102_full_audit_fail: 5
+  teacher_collision_events: 0
+  teacher_route_type_errors: 0
+  teacher_intent_coverage_both_seeds: 1.0
+  teacher_reference_failure_classification: NECESSARY_METHOD_REFERENCE_SAFETY_FAIL_NOT_PROVEN_RESOURCE_OR_INFRASTRUCTURE_FAIL
+  teacher_failure_review: outputs/behavior_signal_summary/dbh_h31/teacher_collection_v1/failure_review_v1/independent_review.json
+  teacher_failure_review_pass: 1980
+  teacher_failure_review_fail: 0
+  teacher_failure_review_finished_utc: '2026-10-06T06:56:22.989142Z'
+  teacher_report: outputs/behavior_signal_summary/dbh_h31/h31b3_teacher_negative_evidence_report.md
+  passive_fit_authorized_only_after_both_independent_raw_pass: true
+  passive_fit_three_arms: [neutral, behavior, permutation]
+  passive_fit_executed: false
+  passive_fit_gate_closed: true
+  passive_fit_reason: BOTH_REFERENCE_SEEDS_FAIL_NECESSARY_COLLECTION_SAFETY_GATE
+  passive_fit_epochs_per_arm: 100
+  passive_fit_rows_expected: 5760
+  passive_fit_actor_and_critic_updates_each_per_arm: 2300
+  unobserved_action_estep_authorized: false
+  student_smoke_authorized: false
+h30:
+  authorization: human_requested_redesign_after_H29_closure_not_old_branch_recovery
+  current_stage: h30b_closed_identity_replay_failure_no_predictive_fit_or_control_test
+  names: [RPD-MPC, BH-RPD-MPC]
+  algorithm_family: small_supervised_paired_response_receding_policy_with_joint_reference_abstention_not_DRL
+  design: experiments/h30-reference-pareto-dynamics/design_v1.md
+  literature: experiments/h30-reference-pareto-dynamics/literature_audit_v1.md
+  architecture_protocol: experiments/h30-reference-pareto-dynamics/protocol_architecture_v1.md
+  settings: experiments/h30-reference-pareto-dynamics/settings_architecture_v1.json
+  validation_plan_original: experiments/h30-reference-pareto-dynamics/validation_plan_v1.md
+  validation_plan_current: experiments/h30-reference-pareto-dynamics/validation_plan_v2.md
+  pre_data_plan_amendment_reason: single_node_training_does_not_establish_simultaneous_joint_action_support
+  source_metric_clarification: outputs/behavior_signal_summary/dbh_h30/h30a_architecture_report.md
+  model: utils/traffic/reference_pareto_dynamics.py
+  tests: tests/test_h30_reference_pareto_dynamics.py
+  runner: scripts/check_h30_architecture.py
+  command_executed: python -u scripts/check_h30_architecture.py --prepare
+  registered_utc: '2026-10-06T01:21:43.641833Z'
+  finished_utc: '2026-10-06T01:21:44.567470Z'
+  output: outputs/behavior_signal_summary/dbh_h30/architecture_v1
+  architecture_decision: SOFTWARE_ONLY_PASS
+  new_fixture_tests_passed: 44
+  new_fixture_seconds: 0.046
+  selected_regression_tests_passed: 77
+  selected_regression_seconds: 1.843
+  preparation_seconds: 5.433730295
+  original_H29_inputs_unchanged: 112
+  original_H29_libraries_unchanged: 2
+  H30_registration_hashes_unchanged: 16
+  common_coefficients: 39
+  optional_behavior_coefficients: 18
+  nominal_slots_per_arm: 57
+  effective_capacity_is_equal: false
+  mandatory_same_capacity_label_permutation_control: true
+  common_weights_byte_identical: true
+  missing_label_exact_neutral_fallback: true
+  new_simulations_started: 1
+  new_policy_training_started: 0
+  live_feature_collector_implemented: true
+  replay_restoration_audited: true
+  replay_restoration_passed: false
+  full_joint_search_implemented: false
+  physical_safety_verified: false
+  prediction_gain_established: false
+  control_gain_established: false
+  behavioral_increment_established: false
+  fresh_smoke_reserved: 30100
+  training_reserved: [30101, 30102]
+  calibration_reserved: 30103
+  permutation_reserved: 30104
+  fresh_prediction_holdout_reserved: [30201, 30202]
+  fresh_action_value_reserved: [30301, 30302, 30303]
+  fresh_control_screen_reserved: [30401, 30402, 30403]
+  fresh_confirmation_reserved: [30501, 30502, 30503]
+  fresh_formal_training_reserved: [30601, 30602, 30603, 30604, 30605]
+  fresh_formal_test_reserved: [30701, 30702, 30703, 30704, 30705]
+  simulation_authorized_now: false
+  simulation_authorized_scope: NONE_H30B_STOP_GATE_FAILED_NO_RETRY_OR_UNPAIRED_COLLECTION
+  identity_replay_protocol: experiments/h30-reference-pareto-dynamics/protocol_identity_replay_v1.md
+  identity_replay_settings: experiments/h30-reference-pareto-dynamics/identity_replay_settings_v1.json
+  identity_replay_runner: scripts/run_h30_identity_replay.py
+  identity_replay_auditor: scripts/audit_h30_identity_replay.py
+  identity_replay_features: utils/traffic/h30_causal_features.py
+  identity_replay_bridge: utils/traffic/h30_identity_replay.py
+  identity_replay_tests: tests/test_h30_identity_replay.py
+  identity_replay_registered_utc: '2026-10-06T02:09:56.564023Z'
+  identity_replay_source_tests_passed: 82
+  identity_replay_new_fixture_tests_passed: 38
+  identity_replay_frozen_source_input_hashes: 31
+  identity_replay_seed: 30100
+  identity_replay_source_seconds: 300
+  identity_replay_simulation_ticks_maximum: 1800
+  identity_replay_output: outputs/behavior_signal_summary/dbh_h30/identity_replay_v1
+  identity_replay_runtime: /home/lee/dbh_h30_runtime/identity_replay_v1
+  identity_replay_controller_pid: null
+  identity_replay_child_pid: null
+  identity_replay_historical_controller_pid: 425
+  identity_replay_historical_child_pid: 426
+  identity_replay_execution_status: FAILED_REGISTERED_NECESSARY_SAFETY_GATE
+  identity_replay_child_finished_utc: '2026-10-06T02:10:54.883628Z'
+  identity_replay_child_wall_seconds: 50.108636716
+  identity_replay_actual_ticks: 732
+  identity_replay_branch_ticks: {source: 600, replay_a: 72, replay_b: 60}
+  identity_replay_actual_physical_seconds: 366
+  identity_replay_complete_intervals: 36
+  identity_replay_expected_intervals: 90
+  identity_replay_original_audit_status: ENGINEERING_INCOMPLETE
+  identity_replay_original_audit_checks_passed: 18022
+  identity_replay_original_audit_checks_failed: 598
+  identity_replay_tick_pair_component_mismatches: 538
+  identity_replay_source_recorded_collision_vehicle_ids: 0
+  identity_replay_source_recorded_teleport_start_ids: 0
+  identity_replay_failed_branch: replay_a
+  identity_replay_failed_window: 3
+  identity_replay_failed_tick_zero_based: 11
+  identity_replay_failure_simulation_time_seconds: 36
+  identity_replay_colliding_vehicle_ids: ['2.0', '2.2']
+  identity_replay_teleport_start_ids: ['2.2']
+  identity_replay_route_type_errors: 0
+  identity_replay_maximum_metric_reconstruction_error: 8.326672684688674e-17
+  identity_replay_maximum_feature_reconstruction_error: 3.3306690738754696e-16
+  identity_replay_specific_internal_serialization_cause: UNKNOWN
+  identity_replay_original_raw_result_absent: true
+  identity_replay_all_original_inputs_snapshots_partial_logs_and_failures_retained: true
+  failure_closure_protocol: experiments/h30-reference-pareto-dynamics/protocol_failure_closure_v1.md
+  failure_closure_runner: scripts/verify_h30_identity_failure_v1.py
+  failure_closure_tests: tests/test_h30_failure_closure.py
+  failure_closure_command_executed: python -u scripts/verify_h30_identity_failure_v1.py
+  failure_closure_output: outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/failure_closure_v1
+  failure_closure_status: VERIFIED_NEGATIVE_ENGINEERING_CLOSURE
+  failure_closure_software_tests_passed: 7
+  failure_closure_checks_passed: 3247
+  failure_closure_checks_failed: 0
+  failure_closure_wall_seconds: 13.741449614
+  failure_closure_finished_utc: '2026-10-06T02:17:42.915363Z'
+  failure_closure_preserved_original_audit_hash: true
+  failure_closure_original_hashes_unchanged: 31
+  failure_closure_native_libraries_unchanged: 3
+  failure_closure_output_sync_hashes_verified: 75
+  failure_closure_scope: READ_ONLY_NEGATIVE_EVIDENCE_VERIFICATION_NO_NEW_SIMULATION_OR_EFFICACY_TEST
+  closure_report: outputs/behavior_signal_summary/dbh_h30/h30b_closure_report.md
+  H30C_and_later_stages_unrun_unauthorized: true
+  registered_collection_mechanism_closed: true
+  predictor_behavior_effect_refuted: false
+  identity_replay_max_workers: 1
+  identity_replay_physical_state_exactness_established: false
+  long_training_authorized: false
+  formal_authorized: false
+  default_workers_if_stage_registered: 2
+  same_automation_resumed: true
+  same_automation_paused_after_registered_failure: true
+  automation_interval_minutes: 30
+  automation_updated_utc: '2026-10-06T02:13:33.189Z'
+  automation_saved_toml_paused_verified_utc: '2026-10-06T02:17:54Z'
+  duplicate_automation_created: false
+  latest_account_remaining_short_pct: 62
+  latest_account_remaining_weekly_pct: 30
+  latest_quota_utc: '2026-10-06T02:17:54Z'
+  account_remaining_short_pct_at_initial_read: 99
+  account_remaining_weekly_pct_at_initial_read: 36
+  account_short_reset_epoch_seconds: 1791266864
+  account_weekly_reset_epoch_seconds: 1791598087
+  account_usage_is_not_task_precise_cost: true
+  h30b_account_remaining_short_pct_at_initial_read: 81
+  h30b_account_remaining_weekly_pct_at_initial_read: 33
+  observed_available_WSL_memory_mib: 18910
+  observed_total_WSL_memory_mib: 19669
+  observed_swap_used_mib: 0
+  observed_GPU_used_mib: 1508
+  observed_GPU_total_mib: 16303
+  latest_real_process_resource_checked_utc: '2026-10-06T02:17:54Z'
+  active_research_controller_child_auditor_analyzer_processes: 0
+  read_only_helper_failure: Python310_lacks_hashlib_file_digest_probe_replaced_by_compatible_sha256_without_input_changes
+  old_H29_service_and_Q_candidates_remain_closed: true
+h29:
+  authorization: human_requested_genuine_algorithm_redesign_not_more_failed_service_parameter_extensions
+  current_stage: h29e_read_only_review_closed_negative_evidence_preserved_no_confirmation_or_formal
+  design: experiments/h29-movement-competitive-ddqn/design_v1.md
+  literature: experiments/h29-movement-competitive-ddqn/literature_audit_v1.md
+  architecture_protocol: experiments/h29-movement-competitive-ddqn/protocol_architecture_v1.md
+  settings: experiments/h29-movement-competitive-ddqn/prototype_settings_v1.json
+  implementation_check: experiments/h29-movement-competitive-ddqn/implementation_check_v1.md
+  model: utils/traffic/movement_competition_q.py
+  tests: tests/test_h29_movement_competition.py
+  names: [APC-DDQN, BH-APC-DDQN]
+  backbone: small_shared_movement_competition_Q_with_future_PFRL_DoubleDQN_wrapper
+  traffic_dim: 10
+  optional_behavior_dim: 15
+  hidden_dim: 20
+  parameter_count_per_arm: 2222
+  same_initial_phase_values: true
+  test_count_passed: 19
+  synthetic_fixture_test_seconds: 2.140
+  prototype_test_is_not_traffic_result: true
+  real_runtime_mapping_audit_passed: true
+  mapping_scope: native_four_phase_topology_and_current_first_tls_intent_not_future_executed_movement
+  physical_movement_ground_truth_validated: false
+  live_feature_collector_implemented: true
+  common_reward_adapter_audited: true
+  common_reward_pointwise_algebra_audited: true
+  common_temporal_reward_adapter_audited: true
+  learner_wrapper_implemented: true
+  experiment_execution_protocol_frozen: true
+  runtime_smoke_protocol: experiments/h29-movement-competitive-ddqn/protocol_intended_movement_smoke_v1.md
+  runtime_smoke_settings: experiments/h29-movement-competitive-ddqn/intended_movement_smoke_settings_v1.json
+  runtime_smoke_runner: scripts/run_h29_movement_competition_smoke.py
+  runtime_smoke_independent_auditor: scripts/audit_h29_runtime_smoke.py
+  runtime_unit_tests_passed: 38
+  runtime_unit_test_seconds: 2.270
+  fresh_engineering_smoke_seeds: [1810, 1811]
+  engineering_smoke_seeds_not_for_performance_selection: true
+  h29b_original_engineering_failed_runs: 2
+  h29b_original_failure: current_lane_and_reported_next_tls_link_disagreed_before_first_replay_update
+  h29b_original_logs_retained: true
+  h29b_recovery1_completed_runs: 2
+  h29b_recovery1_audit_passed: false
+  h29b_recovery1_frozen_gate_failed: exact_physical_lane_attribution_below_95_pct
+  h29b_recovery1_exact_attribution_pct: [78.47127759757246, 81.75675675675676]
+  prior_source_snapshots_hash_verified_and_retained: true
+  read_only_attribution_semantics_audit: outputs/behavior_signal_summary/dbh_h29/attribution_semantics_v1.json
+  same_edge_disagreement_vehicle_snapshots_audited: 7652
+  h29c_completed_runs: 2
+  h29c_failed_runs: 0
+  h29c_independent_audit_checks_passed: 209
+  h29c_audit: outputs/behavior_signal_summary/dbh_h29/intended_movement_smoke_v1/independent_audit.json
+  h29c_optimizer_updates_per_arm: 27
+  h29c_training_transitions_per_arm: 480
+  h29c_evaluation_updates: 0
+  h29c_collisions: 0
+  h29c_teleports: 0
+  h29c_route_type_phase_errors: 0
+  h29c_observable_intent_coverage_pct: [100, 100]
+  h29c_shared_initial_tensors_Q_and_states_verified: true
+  h29c_wall_seconds_per_arm: [15.316817456, 15.316210763]
+  h29c_pointwise_reward_error: 0
+  h29c_temporal_reward_used_endpoint_not_native_twenty_tick_mean: true
+  h29c_not_authorized_as_comparative_performance_result: true
+  integration_summary: outputs/behavior_signal_summary/dbh_h29/runtime_integration_summary.md
+  next_harness_preflight_protocol: experiments/h29-movement-competitive-ddqn/protocol_matched_baseline_harness_v1.md
+  next_fresh_engineering_smoke_seed: 1812
+  temporal_reward_accumulator: utils/traffic/h29_common_interval.py
+  temporal_reward_software_tests_passed: 4
+  temporal_reward_live_harness_integrated: true
+  native_baseline_wrappers_implemented: true
+  h29d_software_tests_passed: 42
+  h29d_software_test_seconds: 4.687
+  h29d_fixture_PPO_rollout_samples: 1024
+  h29d_fixture_PPO_optimizer_steps_per_network: 64
+  h29d_fixture_is_not_traffic_result: true
+  h29d_settings: experiments/h29-movement-competitive-ddqn/matched_baseline_harness_settings_v1.json
+  h29d_runner: scripts/run_h29_matched_harness.py
+  h29d_auditor: scripts/audit_h29_matched_harness.py
+  h29d_registration: outputs/behavior_signal_summary/dbh_h29/matched_baseline_harness_v1/registration.json
+  h29d_registered_utc: '2026-10-04T19:29:57.235577Z'
+  h29d_expected_runs: 5
+  h29d_completed_runs: 5
+  h29d_failed_runs: 0
+  h29d_max_parallel: 2
+  h29d_simulation_authorized_only_for_registered_preflight: false
+  h29d_independent_checks_passed: 416
+  h29d_reward_and_temporal_mean_max_error: 0
+  h29d_metric_max_error: 2.78e-16
+  h29d_safety_route_type_phase_errors: 0
+  h29d_wall_seconds: [23.628472352, 11.810083742, 11.993794241, 16.392130531, 16.573960149]
+  h29d_summary: outputs/behavior_signal_summary/dbh_h29/h29d_preflight_summary.md
+  h29e_protocol: experiments/h29-movement-competitive-ddqn/protocol_bounded_screen_v1.md
+  h29e_settings: experiments/h29-movement-competitive-ddqn/bounded_screen_settings_v1.json
+  h29e_train_seeds: [1821, 1822, 1823]
+  h29e_endpoint_evaluation_seeds: [1921, 1922, 1923]
+  h29e_episodes: 50
+  h29e_episode_seconds: 1800
+  h29e_expected_runs: 15
+  h29e_runner: scripts/run_h29_bounded_screen.py
+  h29e_independent_auditor: scripts/audit_h29_bounded_screen.py
+  h29e_analyzer: scripts/analyze_h29_bounded_screen.py
+  h29e_pre_run_check: outputs/behavior_signal_summary/dbh_h29/h29e_pre_run_check.md
+  h29e_registration: outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/registration.json
+  h29e_registered_utc: '2026-10-04T19:58:58.819506Z'
+  h29e_software_tests_passed: 49
+  h29e_software_test_seconds: 7.042
+  h29e_source_input_hashes: 112
+  h29e_library_hashes: 2
+  h29e_launched_utc: '2026-10-04T20:01:26.067057Z'
+  h29e_launch_command: SUMO_HOME=/usr/share/sumo /home/lee/anaconda3/envs/tc_cu128/bin/python -u scripts/run_h29_bounded_screen.py --all --resume --max-parallel 2
+  h29e_controller_pid: null
+  h29e_windows_helper_pid: null
+  h29e_real_worker_pids: []
+  h29e_max_parallel: 2
+  h29e_last_observed_completed: 14
+  h29e_last_observed_running: 0
+  h29e_last_observed_pending: 0
+  h29e_last_observed_failed: 1
+  h29e_last_observed_running_arms: []
+  h29e_last_observed_running_train_seeds: []
+  h29e_last_observed_running_test_seeds: []
+  h29e_last_observed_episode: []
+  h29e_last_observed_running_sim_time: []
+  h29e_last_observed_bh_optimizer_steps: null
+  h29e_early_complete_training_episodes_at_2008UTC: [6, 7]
+  h29e_early_training_teleports_at_2008UTC: [224, 10]
+  h29e_early_ppo_node_rollout_updates_at_2008UTC: 16
+  h29e_early_apc_optimizer_steps_at_2008UTC: 1288
+  h29e_last_monitor_utc: '2026-10-05T02:03:48Z'
+  h29e_last_observed_stale_running: 0
+  h29e_last_observed_duplicate_controller_or_worker: false
+  h29e_last_observed_all_registered_hashes_match: true
+  h29e_current_independent_audit_artifact_exists: true
+  h29e_current_screen_decision_artifact_exists: false
+  h29e_partial_endpoint_teleports:
+    ppo_test1921: 157
+    apc_ddqn_test1921: 3
+    bh_apc_ddqn_test1921: 10
+    maxpressure_test1921: 4
+    neutral_nmpc_test1921: 0
+    ppo_test1922: 168
+    apc_ddqn_test1922: 3
+    maxpressure_test1922: 0
+    neutral_nmpc_test1922: 0
+    bh_apc_ddqn_test1922: 3
+    ppo_test1923: 137
+    apc_ddqn_test1923: 0
+    bh_apc_ddqn_test1923: MISSING_NOT_EVALUATED
+    maxpressure_test1923: 1
+    neutral_nmpc_test1923: 0
+  h29e_completed_learned_wall_seconds: [2772.337837643, 2482.834847961, 2494.630125548, 2830.3749591549995, 2470.0998359490004]
+  h29e_completed_stateless_wall_seconds: [46.2356426919996, 64.42650876500011, 45.99461466199955, 64.46613413100022]
+  h29e_raw_batch_remaining_estimate_minutes: null
+  h29e_remaining_estimate_excludes_independent_audit: true
+  h29e_training_teleports_are_safety_evidence_not_engineering_exception: true
+  h29e_last_observed_harmful_log_hits: 1
+  h29e_last_observed_collisions: 0
+  h29e_current_no_endpoint_performance_conclusion: false
+  h29e_endpoint_scope: descriptive_short_screen_only_BH_two_observed_three_planned_no_formal_acceptance
+  h29e_controller_end_utc: '2026-10-04T23:23:11.810091Z'
+  h29e_controller_status: STOPPED_AFTER_FAILURE
+  h29e_failed_run: h29e_bh_apc_ddqn_train1823_test1923
+  h29e_failure_class: engineering_status_atomic_replace_permission_error_external_cause_unknown
+  h29e_failed_last_printed_training_episode: 37
+  h29e_failed_last_printed_optimizer_steps: 6657
+  h29e_failed_wall_seconds: 1732.463657136
+  h29e_failed_third_behavior_endpoint_missing: true
+  h29e_original_failure_status_and_logs_retained: true
+  h29e_failure_review_protocol: experiments/h29-movement-competitive-ddqn/protocol_failure_review_v1.md
+  h29e_failure_review_runner: scripts/audit_h29_failure_review_v1.py
+  h29e_failure_review_tests: tests/test_h29_failure_review.py
+  h29e_failure_review_software_tests_passed: 8
+  h29e_failure_review_output: outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/failure_review_v1
+  h29e_failure_review_launched_utc: '2026-10-05T00:22:29Z'
+  h29e_failure_review_command: /home/lee/anaconda3/envs/tc_cu128/bin/python -u scripts/audit_h29_failure_review_v1.py --run
+  h29e_failure_review_windows_helper_pid: null
+  h29e_failure_review_pid: null
+  h29e_original_streaming_auditor_pid: null
+  h29e_failure_review_last_observed_elapsed_seconds: 3789
+  h29e_original_auditor_last_observed_elapsed_seconds: 3782
+  h29e_original_auditor_last_observed_cpu_pct: 20.9
+  h29e_original_auditor_last_observed_rss_kib: 347136
+  h29e_original_auditor_current_raw_run: null
+  h29e_original_auditor_current_fd_compressed_position_bytes: null
+  h29e_original_auditor_stderr_bytes: 0
+  h29e_review_and_original_auditor_unique: true
+  h29e_failure_review_running: false
+  h29e_failure_review_no_new_simulation_or_updates: true
+  h29e_failure_review_finished_utc: '2026-10-05T01:41:57.744986Z'
+  h29e_failure_review_wall_seconds: 4760.106263393
+  h29e_original_full_batch_engineering_audit_passed: false
+  h29e_original_streaming_checks_total: 1255
+  h29e_original_streaming_checks_passed: 1251
+  h29e_original_expected_incompleteness_failures: 4
+  h29e_original_unexpected_audit_failures: 0
+  h29e_completed_raw_record_audited_runs: 14
+  h29e_partial_raw_record_audit_passed: true
+  h29e_partial_raw_record_checks_passed: 51
+  h29e_partial_full_training_episodes: 37
+  h29e_partial_last_training_episode_one_based: 38
+  h29e_partial_last_episode_decisions: 1
+  h29e_partial_total_ticks: 133220
+  h29e_partial_total_decisions: 6661
+  h29e_partial_observed_optimizer_steps: 6658
+  h29e_partial_training_teleports: 122
+  h29e_failed_runtime_checkpoint_or_endpoint_not_invented: true
+  h29e_original_pair1823_check_false_due_skipped_failed_runtime_not_initial_Q_disagreement: true
+  h29e_partial_pair1823_initial_Q_and_physical_state_verified: true
+  h29e_closure_verifier: scripts/verify_h29_failure_review_outputs_v1.py
+  h29e_closure_verifier_tests: tests/test_h29_closure_verification.py
+  h29e_closure_verifier_new_tests_passed: 6
+  h29e_read_only_review_combined_unit_tests_passed: 14
+  h29e_closure_independent_checks_passed: 7461
+  h29e_closure_independent_checks_failed: 0
+  h29e_closure_independent_seconds: 8.498904363
+  h29e_closure_verification_finished_utc: '2026-10-05T02:01:57.018972Z'
+  h29e_closure_verification: outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/failure_review_v1/closure_verification_v1.json
+  h29e_total_raw_ticks_independently_audited: 1623620
+  h29e_fifteen_slots_and_240_paired_slots_retained: true
+  h29e_candidate_direction_closed: true
+  h29e_method_safety_gate_failed_for_both_Q_arms: true
+  h29e_only_safety_qualified_external_in_this_screen: neutral_nmpc
+  h29e_safety_qualification_not_global_baseline_supremacy: true
+  h29e_APC_vs_neutral_NMPC_paired_queue_mean_pct: 11.889489080838931
+  h29e_APC_vs_neutral_NMPC_paired_delay_mean_pct: -10.662193823168366
+  h29e_APC_vs_neutral_NMPC_paired_queue_sample_std_pct: 3.654386388185773
+  h29e_APC_vs_neutral_NMPC_paired_delay_sample_std_pct: 4.230918285559684
+  h29e_BH_vs_APC_observed_queue_paired_pct: [-10.505934577968077, -0.10414876430757619, null]
+  h29e_BH_vs_APC_observed_delay_paired_pct: [-1.4642670875953072, 5.723806568309923, null]
+  h29e_BH_queue_observed_wins: 0
+  h29e_BH_queue_max_possible_wins_in_registered_three: 1
+  h29e_BH_increment_positive_two_seed_condition_cannot_be_met: true
+  h29e_BH_three_seed_mean_or_performance_gate_not_computed: true
+  h29e_no_local_training_retry_of_disqualified_candidate: true
+  h29e_negative_evidence_report: outputs/behavior_signal_summary/dbh_h29/h29e_closure_report.md
+  h29e_monitor: outputs/behavior_signal_summary/dbh_h29/h29e_monitor_latest.md
+  h29e_implementation_and_hash_preflight_pending: false
+  next_harness_fixtures_and_source_hash_preflight_required: false
+  smoke_only_simulation_and_updates_authorized: false
+  new_simulation_authorized: false
+  policy_training_authorized: false
+  current_training_authorization_scope: none_read_only_failure_review_only
+  h29d_smoke_authorization_requires_baseline_fixtures_and_actual_config_hash_freeze: true
+  screen_training_authorized: false
+  fitting_authorized: false
+  formal_evaluation_authorized: false
+  no_service_profile_fit: true
+  old_h24_h28_and_b24_b28_branches_closed: true
+  reserved_formal_seeds_unread: [1701, 1702, 1703, 1704, 1705]
+  current_experiment_processes: 0
+  latest_wsl_available_mib: 18903
+  latest_swap_used_mib: 0
+  latest_gpu_used_mib: 1584
+  latest_gpu_total_mib: 16303
+  entry_shared_short_remaining_pct: 38
+  entry_shared_weekly_remaining_pct: 58
+  latest_shared_short_remaining_pct: 75
+  latest_shared_weekly_remaining_pct: 37
+  latest_shared_quota_checked_utc: '2026-10-05T02:03:48Z'
+  latest_short_reset_utc: '2026-10-05T05:04:33Z'
+  latest_weekly_reset_utc: '2026-10-10T02:08:07Z'
+  quota_is_account_shared_not_task_cost: true
+  continuation_automation_id: dbh
+  continuation_automation_status: PAUSED
+  continuation_check_interval_minutes: 30
+  next: bounded_candidate_closed_no_new_simulation_or_blind_sweep_preserve_negative_report_await_new_independent_evidence_and_prospective_protocol
+  control_benefit_established: false
+  strongest_baseline_confirmed: false
+  dual_ten_percent_control_acceptance_met: false
+  algorithm_optimality_established: false
+h27:
+  authorization: human_requested_startup_service_rate_semantics_before_minimal_correction
+  protocol: experiments/h27-service-clock-identifiability/protocol_v1.md
+  current_stage: completed_independently_audited_style_intercept_not_identified
+  settings: experiments/h27-service-clock-identifiability/settings_v1.json
+  runner: scripts/run_h27_service_clock_collection.py
+  collector: utils/traffic/service_clock_diagnostics.py
+  collector_unit_tests_passed: 32
+  prefreeze_engineering_failure: python310_starred_subscript_syntax_fixed_before_simulation
+  source_audit: outputs/behavior_signal_summary/dbh_h27/source_semantics_audit_recovery1.json
+  report: outputs/behavior_signal_summary/dbh_h27/startup_service_semantics_report.md
+  unit_tests_passed: 25
+  source_audit_checks_passed: 7
+  fresh_simulations_launched: true
+  smoke_completed: 1
+  smoke_failed: 0
+  smoke_passed: true
+  smoke_wall_seconds: 24.887134277
+  smoke_independent_analysis_checks_passed: 196227
+  smoke_first_discharges: 236
+  smoke_six_sequences: 0
+  collection_command: python -u scripts/run_h27_service_clock_collection.py --stage collection --all --max-parallel 2
+  collection_completed: 2
+  collection_failed: 0
+  collection_engineering_passed: true
+  collection_wall_seconds: [123.61143180399998, 123.60835142900001]
+  independent_raw_audit_checks_passed: 5732454
+  independent_analysis_audit_checks_passed: 5781039
+  completed_measurement_yellow_spans: 4099
+  confirmed_crossings: 31566
+  green_episodes: 8262
+  frontmost_first_discharges: 5985
+  actual_first_latency_median_seconds_by_style: [1.0, 1.0, 1.0]
+  old_observer_lag_median_seconds: 0.5
+  six_initial_prefix_sequences: 322
+  same_style_six_sequences_by_style: [5, 0, 2]
+  negative_rank_intercepts_preserved: 100
+  rank_intercepts_total: 966
+  identification_coverage_passed: false
+  identification_decision: INSUFFICIENT_SERVICE_INTERCEPT_IDENTIFICATION
+  summary_report: outputs/behavior_signal_summary/dbh_h27/h27_service_clock_identifiability_report.md
+  completion_manifest: outputs/behavior_signal_summary/dbh_h27/h27_completion_manifest.json
+  failure_audit: outputs/behavior_signal_summary/dbh_h27/h27_failure_and_boundary_audit.md
+  h27_v1_new_simulation_authorized: false
+  parameter_fit_count: 0
+  smoke_seed: 1640
+  measurement_seeds: [1641, 1642]
+  max_parallel: 2
+  post_command_green_seconds_fixture: 3.0
+  pre_command_green_seconds_fixture: 3.5
+  observed_clock_lag_seconds_fixture: 0.5
+  first_complete_mass_time_formula: startup_loss_plus_headway
+  first_crossing_latency_is_not_fluid_startup_loss: true
+  source_characterization_is_not_traffic_result: true
+  behavior_correction_authorized: false
+  training_authorized: false
+  reason_deferred: null
+  entry_shared_short_remaining_pct: 13
+  entry_shared_weekly_remaining_pct: 68
+  latest_shared_short_remaining_pct: 66
+  latest_shared_weekly_remaining_pct: 62
+  continuation_automation_id: dbh
+  continuation_automation_kind: heartbeat
+  continuation_automation_status: ACTIVE
+  continuation_check_interval_minutes: 30
+  latest_short_reset_utc: '2026-10-04T17:11:01Z'
+  latest_weekly_reset_utc: '2026-10-10T02:08:07Z'
+  short_reset_utc: '2026-10-04T11:57:33Z'
+  real_wsl_experiment_processes: 0
+  real_wsl_available_mib: 18854
+  postrun_gpu_memory_used_mib: 4748
+  postrun_gpu_memory_total_mib: 16303
+  swap_used_mib: 0
+  next: implement_test_fresh_h28_shared_latency_one_vs_three_headways_readonly_count_gate
+h28:
+  authorization: human_autonomous_minimal_behavior_parameter_research
+  protocol: experiments/h28-shared-startup-prefix-count/protocol_v1.md
+  current_stage: completed_independently_audited_prediction_transfer_failed_closed
+  settings: experiments/h28-shared-startup-prefix-count/settings_v1.json
+  runner: scripts/run_h28_prefix_count_validation.py
+  predictor: utils/traffic/shared_startup_prefix_count.py
+  analyzer: scripts/analyze_h28_prefix_count.py
+  independent_auditor: scripts/audit_h28_prefix_count_independent.py
+  regression_tests_passed: 56
+  new_unit_tests_passed: 24
+  prefreeze_unit_fixture_failure: missing_mock_departed_and_collision_queries_corrected_before_data
+  latest_shared_short_remaining_pct: 42
+  latest_shared_weekly_remaining_pct: 58
+  entry_shared_short_remaining_pct: 64
+  entry_shared_weekly_remaining_pct: 62
+  account_capacity_changes_are_shared_not_task_cost: true
+  short_reset_utc: '2026-10-04T17:11:01Z'
+  weekly_reset_utc: '2026-10-10T02:08:07Z'
+  entry_wsl_available_mib: 18865
+  entry_swap_used_mib: 0
+  entry_gpu_used_mib: 4521
+  entry_gpu_total_mib: 16303
+  smoke_seed: 1670
+  calibration_seeds: [1671, 1672]
+  holdout_seeds: [1673, 1674]
+  smoke_seconds: 300
+  trajectory_seconds: 1800
+  max_parallel: 2
+  candidates: [shared_latency_pooled_headway, shared_latency_three_follower_style_headways]
+  parameter_counts: [2, 4]
+  fixed_target: initial_stopped_prefix_crossings_before_next_known_decision
+  primary_gate_mae_reduction_pct: 5
+  per_seed_gain_must_be_positive: true
+  parameter_fit_count: 1
+  calibration_completed: 2
+  calibration_failed: 0
+  calibration_wall_seconds: [134.129316729, 134.1277983]
+  calibration_engineering_passed: true
+  calibration_causal_audit_checks: 133270
+  fit_independent_audit_checks: 66
+  calibration_first_events: 6030
+  calibration_follower_headway_events: 912
+  calibration_follower_events_by_style: [325, 224, 363]
+  shared_first_latency_seconds: 1.0
+  pooled_follower_headway_seconds: 2.0
+  style_follower_headways_seconds: [2.0, 2.0, 1.5]
+  frozen_profile: outputs/behavior_signal_summary/dbh_h28/calibration_v1/fit/profile.json
+  frozen_profile_sha256: 6ce8708bafa8a1903f3458bb24afa87499b2afa9be0d96d4c4f2c914fbf28248
+  fresh_simulations_launched: true
+  smoke_completed: 1
+  smoke_failed: 0
+  smoke_passed: true
+  smoke_wall_seconds: 22.093230358
+  holdout_completed: 2
+  holdout_failed_engineering_runs: 0
+  holdout_engineering_passed: true
+  holdout_wall_seconds: [141.556716725, 141.554157566]
+  all_fresh_runs_completed: 5
+  raw_audit_checks_all_stages: 11677663
+  causal_audit_checks_all_stages: 276542
+  gate_independent_audit_checks: 67
+  method_gate_passed: false
+  method_gate_decision: FAIL_SHARED_STARTUP_STYLE_HEADWAY_TRANSFER
+  failed_gates: [gain_at_least5pct, each_seed_positive_gain]
+  holdout_available_windows: 2183
+  holdout_windows_by_seed: [1082, 1101]
+  holdout_nodes_each_seed: 16
+  holdout_label_availability_ratio: 1.0
+  holdout_pooled_count_mae: 0.6536875858909758
+  holdout_behavior_count_mae: 0.673843334860284
+  holdout_count_mae_gain_pct: -3.0833917309039913
+  holdout_count_gain_by_seed_pct: [-3.813559322033913, -2.364394993045898]
+  overprediction_rate_penalty_pp: 0.0
+  changed_prediction_windows: 44
+  behavior_better_prediction_windows: 0
+  behavior_worse_prediction_windows: 44
+  retired_holdout_seeds_for_selection: [1673, 1674]
+  formal1701_1705_read: false
+  new_h28_v1_simulation_authorized: false
+  report: outputs/behavior_signal_summary/dbh_h28/h28_summary_report.md
+  failure_audit: outputs/behavior_signal_summary/dbh_h28/h28_failure_audit.md
+  stop_report: outputs/behavior_signal_summary/dbh_h28/h28_negative_evidence_stop_report.md
+  completion_manifest: outputs/behavior_signal_summary/dbh_h28/h28_completion_manifest.json
+  real_wsl_research_processes_after_completion: 0
+  postrun_wsl_available_mib: 18881
+  postrun_swap_used_mib: 0
+  postrun_gpu_used_mib: 4660
+  postrun_gpu_total_mib: 16303
+  continuation_automation_id: dbh
+  continuation_automation_status: PAUSED
+  behavior_correction_authorized: false
+  training_authorized: false
+  next: bounded_stop_no_registered_executable_hypothesis_preserve_negative_evidence
+h26:
+  authorization: human_requested_parameter_applicability_before_behavior_correction
+  protocol: experiments/h26-service-parameter-applicability/protocol_v1.md
+  settings: experiments/h26-service-parameter-applicability/settings_v1.json
+  current_stage: completed_independently_audited_no_correction_authorized
+  unit_tests_passed: 22
+  smoke_completed: 1
+  smoke_failed: 0
+  smoke_passed: true
+  smoke_wall_seconds: 18.218563376
+  smoke_yellow_spans_verified: 291
+  smoke_yellow_duration_seconds: 3
+  collection_command: python -u scripts/run_h26_service_parameter_collection.py --stage collection --all --max-parallel 2
+  collection_completed: 4
+  collection_failed: 0
+  collection_wall_seconds: [82.476092039, 82.517418986, 81.297862287, 79.881068946]
+  calibration_passed: true
+  deterministic_fit_count: 2
+  calibrated_headway_by_style_seconds: [3.5, 3.0, 2.5]
+  calibrated_start_latency_by_style_seconds: [0.5, 0.5, 0.5]
+  calibrated_pooled_headway_seconds: 3.0
+  calibrated_pooled_start_latency_seconds: 0.5
+  profile_hash: 409c653376bd3f1005bc2657a8e6a5f92c22e59f8c7160b0b464b96cdb07f4bd
+  parameter_gate_passed: false
+  parameter_gate_decision: FAIL_H26_PARAMETER_TRANSFER
+  heldout_service_lane_intervals: 1890
+  heldout_nonempty_queue_samples: 17507
+  heldout_headway_events: 5584
+  heldout_startup_events: 6002
+  heldout_headway_mae_gain_pct: 7.559991505627527
+  heldout_count_mae_gain_pct: 1.6045977675412386
+  heldout_count_mae_gain_by_seed_pct: [1.1680356790018496, 2.0618495742667724]
+  heldout_count_mae_pooled: 0.8723985890652558
+  heldout_count_mae_behavior: 0.8584001007810534
+  heldout_count_mae_original: 0.7434520417853753
+  heldout_physical_queue_mae_pooled: 0.5754460120713617
+  heldout_physical_queue_mae_behavior: 0.5750619480099121
+  heldout_physical_queue_mae_original: 0.5524385483901677
+  failed_condition: next10s_count_mae_gain_ge_5pct
+  independent_audit_passed: true
+  independent_audit_checks: 798
+  postrun_measurement_audit_passed: true
+  postrun_measurement_audit_checks: 125
+  all_completed_yellow_spans_three_seconds: 8523
+  startup_latency_not_identified_as_fluid_model_lost_time: true
+  new_correction_design_authorized: false
+  new_h26_v1_simulation_authorized: false
+  holdout_seeds_retired_from_selection: [1633, 1634]
+  summary_report: outputs/behavior_signal_summary/dbh_h26/h26_summary_report.md
+  failure_audit: outputs/behavior_signal_summary/dbh_h26/h26_failure_audit.md
+  next_step_record: outputs/behavior_signal_summary/dbh_h26/h26_next_step.md
+  next: separately_register_phase_application_clock_and_service_parameter_semantics
+  postrun_experiment_processes: 0
+  latest_wsl_available_mib: 18945
+  latest_wsl_swap_used_mib: 0
+  latest_gpu_memory_used_mib: 3016
+  latest_account_remaining_short_pct: 18
+  latest_account_remaining_weekly_pct: 69
+  account_usage_is_shared_not_task_cost: true
+  smoke_seed: 1630
+  calibration_seeds: [1631, 1632]
+  holdout_seeds: [1633, 1634]
+  acting_controller: unchanged_original_neutral_network_predictive_control
+  calibrated_profiles_drive_simulation: false
+  parameterizations: [same_data_pooled_medians, same_data_per_style_medians]
+  budget: one_deterministic_fit_pass_no_search
+  physical_step_seconds: 0.5
+  only_signal_control: true
+  fixed_OD_departures_routes_vtypes_reward_actions: true
+  max_parallel: 2
+  output_root: outputs/behavior_signal_summary/dbh_h26
+  policy_training_authorized: false
+  control_screen_authorized: false
+  new_behavior_correction_requires_parameter_and_independent_gates: true
+  h25_heldout_not_used: true
+  formal_reserve_unread: [1701, 1702, 1703, 1704, 1705]
+  control_benefit_established: false
+  dual_ten_percent_control_acceptance_met: false
+h25:
+  authorized_date: '2026-10-04'
+  authorization: human_requested_redesign_behavior_module_on_improved_neutral_backbone
+  protocol: experiments/h25-prefix-behavior-service/protocol_v1.md
+  rationale: experiments/h25-prefix-behavior-service/design_rationale.md
+  settings: experiments/h25-prefix-behavior-service/settings_v1.json
+  name: prefix_behavior_network_predictive_control
+  changed_mechanism: ordered_queue_prefix_service_and_typed_current_arrivals
+  unchanged: [objective, action, reward, OD, departures, route_path, network, movement_splits, planner_budget]
+  smoke_seed: 1610
+  prediction_seeds: [1611, 1612]
+  conditional_screen_seeds: [1621, 1622, 1623]
+  model_fitting_authorized: false
+  policy_training_authorized: false
+  formal_validation_authorized: false
+  new_control_screen_requires_prediction_and_independent_gates: true
+  max_parallel: 2
+  queue_definition: current_incoming_stopped_count_speed_lt_0p1_per_intersection
+  delay_definition: unchanged_dimensionless_speed_loss
+  physical_service_profiles: controlled_synthetic_H22_mechanism_medians_not_field_calibrated
+  reserved_independent_seeds_unread: [1701, 1702, 1703, 1704, 1705]
+  output_root: outputs/behavior_signal_summary/dbh_h25
+  current_stage: shadow_prediction_completed_independently_audited_gate_failed
+  unit_tests_passed: 29
+  smoke_completed: 2
+  smoke_failed: 0
+  smoke_passed: true
+  smoke_output: outputs/behavior_signal_summary/dbh_h25/smoke_v1
+  prediction_output: outputs/behavior_signal_summary/dbh_h25/prediction_v1
+  experiments_launched: true
+  prediction_completed: 2
+  prediction_failed_runs: 0
+  prediction_engineering_passed: true
+  prediction_gate_decision: FAIL_H25_CLOSE_V1
+  prediction_service_mae_neutral: 0.6808031263707788
+  prediction_service_mae_prefix: 0.7482384256490009
+  prediction_service_mae_gain_pct: -9.90525699223883
+  prediction_physical_queue_mae_neutral: 0.5464336609389776
+  prediction_physical_queue_mae_prefix: 0.5574131426319048
+  eligible_service_lane_intervals: 1929
+  initial_nonempty_queue_lane_intervals: 17759
+  independent_audit_passed: true
+  independent_audit_checks: 1867
+  postrun_label_audit_passed: true
+  postrun_label_audit_checks: 41
+  selection_seeds_retired: [1611, 1612]
+  control_screen_launched: false
+  control_screen_authorized: false
+  new_h25_v1_simulation_authorized: false
+  method_failure_not_engineering_failure: true
+  summary_report: outputs/behavior_signal_summary/dbh_h25/h25_summary_report.md
+  failure_audit: outputs/behavior_signal_summary/dbh_h25/h25_failure_audit.md
+  next_step_record: outputs/behavior_signal_summary/dbh_h25/h25_next_step.md
+  postrun_experiment_processes: 0
+  next: separately_register_service_identifiability_and_physical_metric_strong_baseline_audit
+  control_benefit_established: false
+  dual_ten_percent_control_acceptance_met: false
+  algorithm_optimality_established: false
+h24:
+  authorized_date: '2026-10-04'
+  authorization: user_requested_new_literature_driven_algorithm_beyond_ppo
+  protocol: experiments/h24-literature-driven-network-control/protocol_v1.md
+  literature: experiments/h24-literature-driven-network-control/literature_review.md
+  settings: experiments/h24-literature-driven-network-control/settings_v1.json
+  recovery_settings: experiments/h24-literature-driven-network-control/settings_recovery1.json
+  engineering_recovery: experiments/h24-literature-driven-network-control/engineering_recovery_v1.md
+  name: behavior_conditioned_network_model_predictive_control
+  methods: [maxpressure, neutral_nmpc, behavior_nmpc]
+  smoke_seed: 1600
+  screen_seeds: [1601, 1602, 1603]
+  reserved_independent_seeds: [1701, 1702, 1703, 1704, 1705]
+  current_stage: screen_completed_independently_audited_behavior_gate_failed
+  original_smoke: outputs/behavior_signal_summary/dbh_h24/smoke_v1
+  original_smoke_status: FAILED_REWARD_OBSERVATION_ALGEBRA_ADAPTER
+  recovered_smoke: outputs/behavior_signal_summary/dbh_h24/smoke_v1_recovery1
+  recovered_smoke_passed: true
+  unit_tests_passed: 26
+  analysis_tests_passed: 4
+  screen_output: outputs/behavior_signal_summary/dbh_h24/screen_v1_recovery1
+  screen_completed: 9
+  screen_failed_runs: 0
+  screen_running: 0
+  independent_audit_passed: true
+  independent_audit_checks: 310
+  gate_decision: FAIL_H24_CLOSE_V1
+  behavior_vs_neutral_queue_proxy_gain_pct: -0.22943372104969523
+  behavior_vs_neutral_dimensionless_delay_gain_pct: -0.4994510454298751
+  behavior_vs_neutral_dual_seed_wins: 1
+  neutral_vs_mp_queue_proxy_gain_pct: 9.402372309951506
+  neutral_vs_mp_dimensionless_delay_gain_pct: 13.274147083914537
+  neutral_vs_mp_dual_seed_wins: 3
+  actual_stopped_queue_certified: false
+  metric_definition_caveat: legacy_lane_waiting_count_is_detected_waiting_history_not_strict_stopped_queue
+  new_h24_v1_simulation_authorized: false
+  summary_report: outputs/behavior_signal_summary/dbh_h24/h24_summary_report.md
+  failure_audit: outputs/behavior_signal_summary/dbh_h24/h24_failure_audit.md
+  next_step_record: outputs/behavior_signal_summary/dbh_h24/h24_next_step.md
+  model_fitting_authorized: false
+  policy_training_authorized: false
+  formal_validation_authorized: false
+  max_parallel: 2
+  next: register_distinct_physical_queue_metric_and_strong_baseline_audit_before_new_screen
+  dual_ten_percent_control_acceptance_met: false
+  algorithm_optimality_established: false
+bounded_stop:
+  date: '2026-09-22'
+  decision: BOUNDED_STOP_NO_BEHAVIOR_CONTROL_CANDIDATE_AUTHORIZED
+  report: outputs/behavior_signal_summary/bounded_research_stop_20260922.md
+  active_experiment_processes: 0
+  new_simulation_authorized: false
+  new_model_fit_authorized: false
+  new_policy_training_authorized: false
+  monitor_automation_status: DELETED_AFTER_BOUNDED_STOP
+  dual_ten_percent_control_acceptance_met: false
+  algorithm_optimality_established: false
+  reason: >-
+    H22 resolved the measurement limitation and independently replicated a physical
+    service-time mechanism, but H23 found that the frozen coefficient-free
+    required-green-time fusion worsened both primary outcomes, failed safety and
+    action-coverage gates, and provided no dual-metric seed win.
+  reopening_condition: >-
+    A genuinely new research question or external evidence must connect behavior
+    composition to controllable network-level phase value before another controller
+    design or training stage is registered.
+  reopening_condition_met_by_h22: true
+  current_scope_authorized: h24_new_literature_question_only_prior_directions_remain_closed
+  ppo_training_authorized: false
+  h23_stop_report: outputs/behavior_signal_summary/dbh_h23/h23_bounded_stop_report.md
+h22:
+  name: high_resolution_within_movement_service_measurement
+  protocol: experiments/h22-high-resolution-service-measurement/protocol_v1.md
+  engineering_failure_1: windows_shell_did_not_enter_wsl_no_artifact
+  engineering_failure_2: phase_discovery_tick_horizon_exposed_two_of_four_actions
+  engineering_failure_2_output: outputs/behavior_signal_summary/dbh_h22/high_res_service_smoke_v1
+  engineering_recovery_1: experiments/h22-high-resolution-service-measurement/engineering_recovery_v1.md
+  engineering_recovery_smoke: outputs/behavior_signal_summary/dbh_h22/high_res_service_smoke_recovery_v1
+  engineering_recovery_smoke_passed: true
+  engineering_failure_3: direct_script_import_path_failed_before_seed_staging
+  engineering_failure_3_output: outputs/behavior_signal_summary/dbh_h22/high_res_service_v1
+  engineering_recovery_2: experiments/h22-high-resolution-service-measurement/engineering_recovery_v2.md
+  mechanism_output: outputs/behavior_signal_summary/dbh_h22/high_res_service_v1_recovery1
+  mechanism_seeds: [1401, 1402]
+  mechanism_runs_completed: 2
+  mechanism_runs_failed: 0
+  step_length_seconds: 0.1
+  physical_seconds_each: 1800
+  action_interval_seconds: 20
+  intersections: 16
+  mechanism_event_rows: 9307
+  seed1401_startup_medians_seconds: {calm: 1.0, neutral: 0.9, aggressive: 0.8}
+  seed1402_startup_medians_seconds: {calm: 1.0, neutral: 0.9, aggressive: 0.8}
+  seed1401_headway_medians_seconds: {calm: 3.0, neutral: 2.6, aggressive: 2.4}
+  seed1402_headway_medians_seconds: {calm: 3.0, neutral: 2.6, aggressive: 2.4}
+  mechanism_decision: PASS_AUTHORIZE_UNTOUCHED_SEED_1403_REPLICATION
+  mechanism_independent_audit: PASS_INDEPENDENT_AUDIT
+  replication_output: outputs/behavior_signal_summary/dbh_h22/high_res_service_replication_1403_v1
+  replication_seed: 1403
+  replication_event_rows: 4686
+  replication_startup_medians_seconds: {calm: 1.0, neutral: 0.9, aggressive: 0.8}
+  replication_headway_medians_seconds: {calm: 2.9, neutral: 2.6, aggressive: 2.4}
+  replication_decision: PASS_H22_UNTOUCHED_REPLICATION
+  replication_independent_audit: PASS_INDEPENDENT_REPLICATION_AUDIT
+  simulations: 3
+  model_fits: 0
+  policy_updates: 0
+  synthetic_profiles_field_calibrated: false
+  control_benefit_verified: false
+  dual_ten_percent_control_acceptance_met: false
+  controller_training_authorized: false
+  next: completed_h23_failed_bounded_stop
+h23:
+  name: behavior_dependent_required_green_time_action_relevance
+  protocol: experiments/h23-required-green-time-action-relevance/protocol_v1.md
+  hypothesis: equal_rank_fusion_of_ppo_and_behavior_required_green_time_improves_queue_and_delay
+  checkpoint_seeds: [1121, 1122, 1123]
+  engineering_smoke_seed: 1499
+  evaluation_seeds: [1501, 1502, 1503]
+  evaluation_seeds_retired: true
+  decision_times_seconds: [600, 900, 1200, 1500, 1800]
+  horizon_seconds: 120
+  branch_runs: 30
+  completed: 30
+  failed: 0
+  pairs: 15
+  pair_integrity_passed: true
+  safety_passed: false
+  safety_failure: candidate_added_one_teleport_start_on_seed1501_time1800
+  changed_pairs: 9
+  median_changed_intersections: 1
+  queue_improvement_percent: -0.09084719799157202
+  dimensionless_delay_improvement_percent: -0.36647321779060354
+  paired_median_queue_improvement_percent: 0.0
+  paired_median_delay_improvement_percent: 0.0
+  dual_metric_seed_wins: 0_of_3
+  dual_ten_percent_control_acceptance_met: false
+  scientific_decision: FAIL_H23_CLOSE_REQUIRED_GREEN_TIME_FUSION
+  independent_audit: PASS_INDEPENDENT_H23_AUDIT
+  output: outputs/behavior_signal_summary/dbh_h23/required_green_time_action_relevance_v1
+  policy_updates: 0
+  ppo_training_authorized: false
+  behavior_neutral_ablation_authorized: false
+  next: bounded_stop_require_new_external_evidence_or_research_question
+b22:
+  protocol: experiments/b22-baseline-selection/protocol_v1.md
+  methods: [fixedtime, maxpressure, sotl, dqn, presslight, ppo, ppo_lc, shared_ppo_lc]
+  phase: independent_200ep_confirmation_v1_complete
+  output: outputs/behavior_signal_summary/b22_baselines/shared_confirmation_v1
+  seed: 1101
+  max_parallel: 3
+  strongest_baseline_confirmed: false
+  next: stop_shared_rescue_and_report_failed_confirmation
+  smoke_original_runs: 8
+  sotl_local_recovery_runs: 1
+  learned_smoke_safety_pass: false
+  cross_algorithm_native_delay_comparable: false
+  automation_current_status: DELETED_AFTER_CONFIRMATION_COMPLETION
+  common_evaluation_protocol: experiments/b22-baseline-selection/protocol_common_evaluation_v1.md
+  common_evaluation_result: outputs/behavior_signal_summary/b22_baselines/common_evaluation_v1/decision.json
+  common_evaluation_passed: true
+  common_evaluation_methods_passed: 8
+  common_evaluation_unit_tests_passed: 6
+  screen_protocol: experiments/b22-baseline-selection/protocol_screen_v1.md
+  screen_output: outputs/behavior_signal_summary/b22_baselines/screen_v1
+  screen_runs: 24
+  screen_seeds: [1111, 1112, 1113]
+  screen_original_controller_parallel: 2
+  screen_max_actual_parallel: 9
+  screen_parallelism_amendment: experiments/b22-baseline-selection/protocol_screen_v1_parallelism_amendment.md
+  screen_sidecar_target: b22_shared_ppo_lc_screen_s1113
+  screen_sidecar_started: true
+  screen_parallelism_amendment_2: experiments/b22-baseline-selection/protocol_screen_v1_parallelism_amendment_2.md
+  screen_additional_sidecar_targets: [b22_shared_ppo_lc_screen_s1112, b22_shared_ppo_lc_screen_s1111, b22_ppo_lc_screen_s1113]
+  screen_additional_sidecars_started: 3
+  screen_parallelism_amendment_3: experiments/b22-baseline-selection/protocol_screen_v1_parallelism_amendment_3.md
+  screen_third_sidecar_targets: [b22_ppo_lc_screen_s1112, b22_ppo_lc_screen_s1111, b22_ppo_screen_s1113]
+  screen_third_sidecars_started: 3
+  screen_started: true
+  screen_completed: 24
+  screen_failed: 0
+  screen_analysis_protocol: experiments/b22-baseline-selection/protocol_screen_analysis_v1.md
+  screen_analysis: outputs/behavior_signal_summary/b22_baselines/screen_v1/analysis_v1/decision.json
+  screen_integrity: PASS
+  screen_eligible_learned_methods: []
+  screen_efficacy_lead: shared_ppo_lc
+  screen_shared_queue_improvement_vs_ppo_percent: 20.5478858178
+  screen_shared_delay_improvement_vs_ppo_percent: 8.8525268165
+  screen_shared_safety_passed_seeds: 0
+  safety_congestion_audit: outputs/behavior_signal_summary/b22_baselines/screen_v1/safety_congestion_audit_v1/decision.json
+  safety_congestion_audit_event_starts: 2032
+  safety_congestion_audit_shared_event_starts: 14
+  checkpoint_diagnostic_replay: outputs/behavior_signal_summary/b22_baselines/checkpoint_diagnostic_replay_v1/decision.json
+  checkpoint_diagnostic_replay_runs: 12
+  checkpoint_diagnostic_replay_valid: true
+  checkpoint_diagnostic_replay_warnings_parsed: 125
+  teleport_cause_analysis: outputs/behavior_signal_summary/b22_baselines/checkpoint_diagnostic_replay_v1/cause_analysis_v1/decision.json
+  teleport_cause_interpretation: REPRODUCIBLE_LEFT_TURN_YIELD_TIMEOUT_ASSOCIATED_WITH_CONTROL_SEQUENCE
+  confirmation_protocol: experiments/b22-baseline-selection/protocol_shared_confirmation_v1.md
+  confirmation_output: outputs/behavior_signal_summary/b22_baselines/shared_confirmation_v1
+  confirmation_methods: [ppo, shared_ppo_lc]
+  confirmation_seeds: [1121, 1122, 1123]
+  confirmation_episodes: 200
+  confirmation_runs: 6
+  confirmation_completed: 6
+  confirmation_running: 0
+  confirmation_pending: 0
+  confirmation_failed: 0
+  confirmation_started_at: '2026-09-15 15:32:01 +08:00'
+  confirmation_controller_wsl_pid: 333
+  confirmation_active_child_wsl_pids: [422, 423, 424]
+  confirmation_pre_run_check: PASS
+  confirmation_harmful_log_hits_at_start: 0
+  confirmation_available_memory_mb_at_start: 15489
+  confirmation_swap_used_mb_at_start: 0
+  confirmation_result: NO_SAFETY_CONFIRMED_STRONGEST_LEARNED_BASELINE
+  confirmation_integrity: PASS
+  confirmation_analysis: outputs/behavior_signal_summary/b22_baselines/shared_confirmation_v1/analysis_v1/decision.json
+  confirmation_queue_improvement_vs_ppo_percent: -0.3300643657
+  confirmation_delay_improvement_vs_ppo_percent: -0.3469884205
+  confirmation_travel_time_degradation_vs_ppo_percent: -0.0252923374
+  confirmation_throughput_loss_vs_ppo_percent: -0.0037787183
+  confirmation_paired_queue_wins: 1
+  confirmation_paired_delay_wins: 1
+  confirmation_shared_safety_seeds: 1
+  confirmation_dual_ten_percent_target: false
+  confirmation_strongest_baseline_confirmed: false
+  confirmation_recovery_count: 1
+  confirmation_recovery_audit: outputs/behavior_signal_summary/b22_baselines/shared_confirmation_v1/recovery_audit_20260915_1950.md
+  confirmation_recovery_backup: outputs/behavior_signal_summary/b22_baselines/shared_confirmation_v1/recovery_backup_20260915_1950
+  confirmation_recovery_reason: STALE_CONTROLLER_NO_PROCESS_NO_TRACEBACK
+  confirmation_recovery_controller_wsl_pid: 438
+  confirmation_recovery_child_wsl_pids: [447, 448, 449]
+  confirmation_completed_runs: [b22_confirm_ppo_s1121, b22_confirm_ppo_s1122, b22_confirm_ppo_s1123, b22_confirm_shared_ppo_lc_s1121, b22_confirm_shared_ppo_lc_s1122, b22_confirm_shared_ppo_lc_s1123]
+  confirmation_recovery_running_runs: [b22_confirm_ppo_s1121, b22_confirm_ppo_s1123, b22_confirm_shared_ppo_lc_s1121]
+  confirmation_parallel_increase_requested: true
+  confirmation_parallel_increase_applied: false
+  confirmation_parallel_decision: KEEP_FROZEN_MAX3_TO_AVOID_PROTOCOL_DRIFT_AND_DUPLICATE_CLAIMS
+  confirmation_latest_episodes: {ppo_s1121: 200, ppo_s1122: 200, ppo_s1123: 200, shared_s1121: 200, shared_s1122: 200, shared_s1123: 200}
+  screen_automation_id: b22-strongest-baseline-screen
+  screen_automation_interval_hours: 2
+  screen_confirmation_required: true
+  deferred_candidates: [frap, mplight, sac, colight]
+  deferred_candidate_audit: experiments/b22-baseline-selection/baseline_candidate_compatibility_audit.md
+  historical_results_reusable_for_ranking: false
+  comparison_scope: native_algorithm_packages_in_repaired_S4_synthetic_scenario
+  behavior_module_research: SUSPENDED_BY_USER
+b23:
+  phase: expanded_linked_baseline_screen_v1_complete
+  compatibility_protocol: experiments/b23-expanded-baselines/protocol_compatibility_smoke_v1.md
+  compatibility_result: outputs/behavior_signal_summary/b23_expanded_baselines/smoke_v1/analysis_v1/decision.json
+  compatibility_result_label: ENGINEERING_COMPATIBLE_SAFETY_GATE_FAILED
+  compatibility_checker_issue_corrected_without_rerun: true
+  trained_safety_protocol: experiments/b23-expanded-baselines/protocol_trained_safety_diagnostic_v1.md
+  trained_safety_output: outputs/behavior_signal_summary/b23_expanded_baselines/trained_safety_v1
+  trained_safety_completed: 4
+  trained_safety_passed: 0
+  trained_safety_calibrator_failed: true
+  trained_safety_final_test_teleports: {ppo: 359, mappo: 341, ma2c: 401, maddpg: 390}
+  alias_postmortem: generated_model_alias_prevented_multi_agent_linking
+  linked_smoke_protocol: experiments/b23-expanded-baselines/protocol_linked_smoke_v2.md
+  linked_smoke_output: outputs/behavior_signal_summary/b23_expanded_baselines/smoke_v2_linked
+  linked_smoke_passed_methods: [mappo, ma2c, maddpg]
+  linked_smoke_link_calls_each: 16
+  screen_protocol: experiments/b23-expanded-baselines/protocol_screen_v1.md
+  screen_output: outputs/behavior_signal_summary/b23_expanded_baselines/screen_v1
+  screen_methods: [ppo, mappo, ma2c, maddpg]
+  screen_seeds: [1211, 1212, 1213]
+  screen_runs: 12
+  screen_episodes: 50
+  screen_world_steps_per_episode: 7200
+  screen_test_world_steps: 7200
+  screen_max_parallel: 6
+  screen_pre_run_check: PASS
+  screen_started: true
+  screen_started_at: '2026-09-16 08:35:04 +08:00'
+  screen_windows_controller_pid: 41092
+  screen_wsl_controller_pid: 333
+  screen_initial_child_pids: [430, 431, 432, 433, 434, 435]
+  screen_initial_running: 6
+  screen_initial_pending: 6
+  screen_initial_completed: 0
+  screen_initial_failed: 0
+  screen_available_memory_mb_after_launch: 12178
+  screen_swap_used_mb_after_launch: 0
+  screen_gpu_memory_mb_after_launch: 3201
+  screen_harmful_log_hits_after_launch: 0
+  screen_analysis_protocol: experiments/b23-expanded-baselines/protocol_screen_analysis_v1.md
+  screen_analysis_script: scripts/analyze_b23_expanded_baseline_screen.py
+  screen_analysis_tests_passed: 5
+  screen_related_tests_passed_after_launch: 9
+  screen_completed: 12
+  screen_running: 0
+  screen_pending: 0
+  screen_failed: 0
+  screen_integrity: PASS
+  screen_analysis: outputs/behavior_signal_summary/b23_expanded_baselines/screen_v1/analysis_v1/decision.json
+  screen_pareto_non_dominated_methods: [ppo]
+  screen_advanced_candidates: []
+  screen_ppo_queue_mean: 12.5845486111
+  screen_ppo_delay_mean: 0.3388877184
+  screen_mappo_queue_improvement_vs_ppo_percent: -145.5157476513
+  screen_mappo_delay_improvement_vs_ppo_percent: -16.9765729815
+  screen_ma2c_queue_improvement_vs_ppo_percent: -563.9940035225
+  screen_ma2c_delay_improvement_vs_ppo_percent: -48.6588940248
+  screen_maddpg_queue_improvement_vs_ppo_percent: -563.0765976428
+  screen_maddpg_delay_improvement_vs_ppo_percent: -48.1680794737
+  screen_result: NO_CANDIDATE_ADVANCED
+  current_reproduced_comparator: ppo
+  strongest_baseline_global_claim: false
+  next: freeze_minimal_phase_aligned_behavior_residual_on_ppo
+  trained_safety_postmortem: outputs/behavior_signal_summary/b23_expanded_baselines/trained_safety_v1/postmortem.md
+  behavior_module_research: SUSPENDED_BY_USER
+b24:
+  phase: paired_50ep_screen_v1_complete
+  hypothesis: phase_aligned_behavior_residual_can_improve_ppo_action_selection_without_changing_critic_reward_or_action_space
+  algorithm: Phase-aligned Behavior Residual PPO
+  comparator: ppo
+  protocol: experiments/b24-ppo-phase-behavior-residual/protocol_v1.md
+  model: agent/phase_behavior_residual_ppo.py
+  smoke_output: outputs/behavior_signal_summary/b24_phase_behavior_residual/smoke_v1
+  smoke_passed: true
+  smoke_methods: [ppo, pbr_ppo]
+  smoke_seed: 1230
+  smoke_world_steps_per_episode: 1200
+  smoke_optimizer_steps_each: 128
+  smoke_candidate_ranks_diagnosed: 16
+  smoke_candidate_residual_nonzero_ranks: 16
+  smoke_candidate_reconciliation_failures: 0
+  smoke_candidate_unknown_vehicle_types: 0
+  focused_tests_passed: 7
+  screen_output: outputs/behavior_signal_summary/b24_phase_behavior_residual/screen_v1
+  screen_script: scripts/run_b24_phase_behavior_screen.py
+  analysis_script: scripts/analyze_b24_phase_behavior_screen.py
+  screen_methods: [ppo, pbr_ppo]
+  screen_seeds: [1231, 1232, 1233]
+  screen_runs: 6
+  screen_episodes: 50
+  screen_world_steps_per_episode: 7200
+  screen_test_world_steps: 7200
+  screen_max_parallel: 6
+  screen_pre_run_check: PASS
+  screen_hashes_registered_before_launch: true
+  screen_started: true
+  screen_windows_controller_pid: 35804
+  screen_wsl_controller_pid: 336
+  screen_initial_child_pids: [433, 434, 435, 436, 437, 438]
+  screen_initial_running: 6
+  screen_initial_pending: 0
+  screen_initial_completed: 0
+  screen_initial_failed: 0
+  screen_available_memory_mb_after_launch: 11785
+  screen_swap_used_mb_after_launch: 0
+  screen_harmful_log_hits_after_launch: 0
+  fixed_od: true
+  fixed_departure_times: true
+  fixed_route_paths: true
+  only_signal_control: true
+  action_changed: false
+  reward_changed: false
+  critic_behavior_input: false
+  candidate_zero_initialized_to_ppo: true
+  controlled_oracle_behavior_profile: true
+  screen_completed: 6
+  screen_running: 0
+  screen_pending: 0
+  screen_failed: 0
+  screen_integrity: PASS
+  screen_analysis: outputs/behavior_signal_summary/b24_phase_behavior_residual/screen_v1/analysis_v1/decision.json
+  analyzer_first_invocation_failure: direct_script_import_path_missing_repo_root
+  analyzer_recovery: executed_unchanged_frozen_analyzer_as_python_module
+  screen_ppo_queue_mean: 12.3695601852
+  screen_ppo_delay_mean: 0.3389775583
+  screen_candidate_queue_mean: 14.2572916667
+  screen_candidate_delay_mean: 0.3422456163
+  screen_queue_improvement_vs_ppo_percent: -15.2611043014
+  screen_delay_improvement_vs_ppo_percent: -0.9640927277
+  screen_travel_time_degradation_percent: 0.5972252677
+  screen_throughput_loss_percent: 2.7038332826
+  screen_candidate_final_test_teleports: 159
+  screen_ppo_final_test_teleports: 106
+  screen_paired_queue_wins: 2
+  screen_paired_delay_wins: 1
+  screen_mechanism_gate: PASS
+  dual_ten_percent_target: false
+  screen_result: STOP_B24_CANDIDATE
+  efficacy_interpretation_available: true
+  formal_200ep_authorized: false
+  next: outer_loop_review_minimal_behavior_information_control_value_before_new_training
+b25:
+  phase: exploratory_zero_simulation_action_value_audit_complete
+  hypothesis: exact_phase_level_vtype_composition_changes_action_value_ranking_beyond_traffic_state
+  protocol: experiments/b25-phase-vtype-action-value-audit/protocol_v1.md
+  script: scripts/audit_b25_phase_vtype_action_value.py
+  output: outputs/behavior_signal_summary/b25_phase_vtype_action_value/audit_v1
+  source: outputs/behavior_signal_summary/dbh_h20_action_value/pilot_v2
+  train_simulator_seeds: [831, 832, 833]
+  reused_evaluation_seeds: [841, 842, 843]
+  interpretation_scope: EXPLORATORY_REUSED_EVALUATION_SEEDS
+  new_simulations: 0
+  policy_updates: 0
+  action_outcomes: 96
+  integrity: PASS
+  traffic_heldout_mae: 1.8928943292
+  phase_vtype_heldout_mae: 1.8270543441
+  mae_relative_improvement_percent: 3.4782705072
+  action_choices_changed: 0
+  regret_better_seeds: 0
+  regret_equal_seeds: 3
+  decision: STOP_PHASE_VTYPE_ACTION_VALUE_BRANCH
+  fresh_counterfactual_validation_authorized: false
+  ppo_training_authorized: false
+  next: freeze_head_of_queue_behavior_service_potential_audit_before_any_new_training
+b26:
+  phase: exploratory_zero_simulation_head_queue_service_audit_complete
+  hypothesis: queued_leader_behavior_parameters_add_phase_startup_and_service_value_beyond_current_traffic_state
+  protocol: experiments/b26-head-queue-service-value-audit/protocol_v1.md
+  script: scripts/audit_b26_head_queue_service_value.py
+  output: outputs/behavior_signal_summary/b26_head_queue_service_value/audit_v1
+  source: outputs/behavior_signal_summary/dbh_h20_action_value/pilot_v2
+  train_simulator_seeds: [831, 832, 833]
+  reused_evaluation_seeds: [841, 842, 843]
+  interpretation_scope: EXPLORATORY_REUSED_EVALUATION_SEEDS
+  new_simulations: 0
+  policy_updates: 0
+  action_outcomes: 96
+  integrity: PASS
+  nonempty_service_rows: 41
+  traffic_heldout_mae: 1.8928943292
+  head_queue_service_heldout_mae: 1.7127307436
+  mae_relative_improvement_percent: 9.5178892384
+  action_choices_changed: 1
+  regret_better_seeds: 1
+  regret_equal_seeds: 2
+  decision: STOP_HEAD_QUEUE_SERVICE_VALUE_BRANCH
+  fresh_counterfactual_validation_authorized: false
+  ppo_training_authorized: false
+  next: run_one_final_incremental_audit_above_traffic_history_then_stop_reusing_touched_evaluation_seeds
+b27:
+  phase: final_exploratory_reuse_complete
+  hypothesis: head_queue_service_features_add_action_value_above_identical_causal_acceleration_history
+  protocol: experiments/b27-incremental-service-over-history-audit/protocol_v1.md
+  script: scripts/audit_b27_incremental_service_over_history.py
+  output: outputs/behavior_signal_summary/b27_incremental_service_over_history/audit_v1
+  outer_loop_assessment: outputs/behavior_signal_summary/b27_incremental_service_over_history/audit_v1/outer_loop_pivot_assessment.md
+  train_simulator_seeds: [831, 832, 833]
+  reused_evaluation_seeds: [841, 842, 843]
+  evaluation_seeds_retired: true
+  interpretation_scope: EXPLORATORY_FINAL_REUSE_OF_TOUCHED_EVALUATION_SEEDS
+  new_simulations: 0
+  policy_updates: 0
+  integrity: PASS
+  history_control_heldout_mae: 1.7966976042
+  history_plus_service_heldout_mae: 1.5818117596
+  mae_relative_improvement_percent: 11.9600451451
+  regret_better_seeds: 1
+  regret_worse_seeds: 2
+  no_large_regret_degradation: false
+  independent_arithmetic_audit: PASS
+  protocol_and_script_hash_match: true
+  decision: RETIRE_H20_FEATURE_PROPOSAL_DATASET_AND_PIVOT
+  fresh_counterfactual_validation_authorized: false
+  ppo_training_authorized: false
+  next: b28_fresh_network_coordinated_behavior_prior_after_resource_reset
+b28:
+  phase: fresh_network_counterfactual_complete_direction_closed
+  hypothesis: fixed_behavior_adjusted_service_pressure_prior_improves_fresh_all_intersection_ppo_joint_actions
+  protocol: experiments/b28-network-coordinated-behavior-prior/protocol_v1.md
+  fresh_simulator_seeds: [1311, 1312, 1313]
+  intersections: 16
+  policy_updates: 0
+  planned_branch_runs: 30
+  implementation_started: true
+  simulation_started: true
+  static_compatibility_audit: PASS_B28_STATIC_COMPATIBILITY
+  compatibility_output: outputs/behavior_signal_summary/b28_network_coordinated_behavior_prior/compatibility_v1
+  compatibility_checks_passed: 7
+  registered_hashes_matched: 15
+  checkpoints_strictly_loaded: 48
+  checkpoint_input_dim: 16
+  checkpoint_action_dim: 4
+  repaired_s4_signalized_intersections: 16
+  route_equivalence: PASS
+  historical_checkpoint_warning: seed1121_had_one_final_test_teleport_retain_and_recheck_in_b28
+  focused_tests_passed: 8
+  immutable_output_rerun_check: PASS
+  usage_capacity_status: UNKNOWN_TOOL_UNAVAILABLE
+  resource_hold_reason: cleared_by_explicit_user_continue_instruction
+  weekly_reset_at_local: '2026-09-21 08:53:51 +08:00'
+  wsl_available_memory_mb: 18858
+  wsl_swap_used_mb: 0
+  gpu_memory_used_mb: 1020
+  active_experiment_processes: 0
+  counterfactual_output: outputs/behavior_signal_summary/b28_network_coordinated_behavior_prior/counterfactual_v1
+  branch_runs_completed: 30
+  branch_runs_failed: 0
+  paired_checkpoints: 15
+  integrity: PASS
+  safety_guardrail: PASS
+  independent_arithmetic_audit: PASS
+  changed_action_pairs: 5
+  unchanged_pairs_retained: 10
+  seed_dual_metric_wins: 1
+  queue_baseline_mean: 95.4538888889
+  queue_candidate_mean: 95.1622222222
+  queue_improvement_percent: 0.3055576573
+  delay_baseline_mean: 0.2546473590
+  delay_candidate_mean: 0.2545740246
+  delay_improvement_percent: 0.0287984252
+  queue_paired_median_improvement_percent: 0.0
+  delay_paired_median_improvement_percent: 0.0
+  dual_ten_percent_target: false
+  decision: FAIL_B28_CLOSE_FIXED_BEHAVIOR_PRIOR_DIRECTION
+  ppo_smoke_authorized: false
+  ppo_training_authorized: false
+  evaluation_seeds_retired: true
+  stop_report: outputs/behavior_signal_summary/b28_network_coordinated_behavior_prior/counterfactual_v1/bounded_stop_report.md
+  next: require_new_separately_preregistered_hypothesis_and_fresh_untouched_evaluation_seeds
+h21:
+  algorithm: Behavior-Service Network Predictive Control
+  design: experiments/h21-network-service-control/design.md
+  protocol: experiments/h21-network-service-control/protocol_engineering_v1.md
+  engineering_tests_passed: 5
+  engineering_seeds: [901, 902]
+  simulation_runs: 5
+  control_benefit_verified: false
+  next: require_new_finer_grained_service_instrumentation_and_fresh_preregistered_evidence
+  residual_protocol: experiments/h21-network-service-control/protocol_residual_v1.md
+  residual_result: outputs/behavior_signal_summary/dbh_h21/residual_prediction_v1/decision.json
+  residual_trace_seeds: [907, 908, 909]
+  residual_training_seeds: [907, 908]
+  residual_evaluation_seed_do_not_retune: 909
+  residual_gate: DO_NOT_PROMOTE
+  residual_model_fits: 2
+  cumulative_h21_model_fits: 4
+  residual_independent_audit_checks_passed: 11
+  realized_prediction_protocol: experiments/h21-network-service-control/protocol_realized_prediction_v1.md
+  realized_prediction_result: outputs/behavior_signal_summary/dbh_h21/realized_prediction_v1/decision.json
+  realized_model_fits: 2
+  realized_model_epochs_each: 5
+  realized_prediction_gate: DO_NOT_PROMOTE
+  realized_dataset_rows_per_seed: 100224
+  realized_dataset_movements: 192
+  independent_arithmetic_checks_passed: 11
+  transition_audit: outputs/behavior_signal_summary/dbh_h21/transition_audit_v1/decision.json
+  transition_gate: FAIL_INITIAL_SCOPE
+  confirmed_crossings_reconciled: 7387
+  same_edge_lane_changes_reconciled: 11383
+  unresolved_transitions: 0
+  target_revision: realized_movement_discharge_not_latent_saturation_capacity
+  live_trace_protocol: experiments/h21-network-service-control/protocol_live_trace_v1.md
+  live_trace_result: outputs/behavior_signal_summary/dbh_h21/live_trace_v1/decision.json
+  live_trace_seeds: [904, 905]
+  live_trace_passed: 2
+  live_base_reward_checks: 38368
+  live_base_reward_max_abs_error: 0.0
+  saturation_labels_authorized: false
+  adapter_protocol: experiments/h21-network-service-control/protocol_adapter_v1.md
+  adapter_report: experiments/h21-network-service-control/adapter_audit_v1.md
+  reward_fixture_checks: 128
+  combined_unit_tests_passed: 9
+  quota_short_remaining_percent: 66
+  quota_weekly_remaining_percent: 79
+  quota_short_resets_at: 1789388036
+  quota_weekly_resets_at: 1789952031
+  automation_status: DELETED_AFTER_BOUNDED_STOP
+  automation_interval_minutes: 30
+  acceptance: independent_matched_budget_queue_and_dimensionless_delay_each_improve_at_least_10_percent
+  historical_protocol_note: older top-level and H20 protocols retained as history, not H21 acceptance
+  service_event_protocol: experiments/h21-network-service-control/protocol_service_event_availability_v1.md
+  service_event_output: outputs/behavior_signal_summary/dbh_h21/service_event_availability_v1
+  service_event_seeds: [907, 908]
+  service_event_evaluation_seed_909_read: false
+  service_event_simulations: 0
+  service_event_model_fits: 0
+  service_event_policy_updates: 0
+  service_event_rows: 2548
+  service_event_intersections_each_seed: 16
+  service_event_seed907_startup_counts: {calm: 309, neutral: 182, aggressive: 334}
+  service_event_seed908_startup_counts: {calm: 273, neutral: 204, aggressive: 326}
+  service_event_seed907_headway_counts: {calm: 123, neutral: 134, aggressive: 209}
+  service_event_seed908_headway_counts: {calm: 146, neutral: 114, aggressive: 194}
+  startup_median_seconds_all_types_both_seeds: 0.5
+  headway_median_seconds_both_seeds: {calm: 3.5, neutral: 3.0, aggressive: 3.0}
+  headway_eligible_strata: {seed907: 6, seed908: 9, required_each: 16}
+  independent_service_event_audit: PASS
+  service_event_decision: FAIL_CLOSE_H21_OBSERVATION_HISTORY_SERVICE_EVENT_FAMILY
+  service_controller_authorized: false
+  h21_closed: true
+  family_closure_report: outputs/behavior_signal_summary/dbh_h21/service_event_availability_v1/family_closure_report.md
+objective: >-
+  Find a reproducible signal-control algorithm that improves the strongest frozen
+  PPO baseline without changing OD, route paths, action space, or evaluation metrics.
+target:
+  primary_metric: average_queue_length
+  aspirational_relative_improvement_percent: 10.0
+  constraints:
+    - throughput has less than one percent physical headroom in the current scenario
+    - ten percent is a research target, not a result requirement
+    - all negative runs are retained
+protocol:
+  screening_episodes: 50
+  screening_seeds: [51, 52, 53]
+  confirmation_episodes: 200
+  confirmation_seeds: [61, 62, 63]
+  train_steps: 3600
+  test_steps: 3600
+  interface: libsumo
+  device: cuda
+  fixed_od: true
+  fixed_route_paths: true
+  only_signal_control: true
+  primary_success_rule: >-
+    Mean queue reduction of at least 10 percent against the newly reproduced PPO
+    baseline, with no more than 1 percent degradation in travel time or delay and
+    no material throughput loss.
+  candidate_gate: >-
+    Advance only candidates that beat PPO on queue in at least two of three
+    screening seeds and do not show a harmful-error pattern.
+current_phase: b22_baseline_selection_smoke
+h20_redesign:
+  date: '2026-09-08'
+  user_request: summarize_prior_failures_and_redesign_using_transportation_journal_methods
+  status: PREDICTIVE_GATES_PASSED_CONTROL_UNTESTED
+  method: BSD-PPO
+  report_directory: outputs/behavior_signal_summary/dbh_redesign_h20_design_20260908
+  implementation_plan: outputs/behavior_signal_summary/dbh_redesign_h20_design_20260908/implementation_plan.yaml
+  protocol_frozen: false
+  simulations_executed: 153
+  effectiveness: UNTESTED
+  next_action: new_bounded_research_design_required_no_further_linear_candidate_sweep
+  branch_closure_report: outputs/behavior_signal_summary/dbh_h20_action_value/branch_closure_report.md
+  phase_relative_protocol: experiments/h20-service-dynamics/protocol_phase_relative_v1.md
+  phase_relative_schema_tests: 2_passed
+  phase_relative_fits_completed: 6
+  phase_relative_decision: STOP_PHASE_RELATIVE_CANDIDATE
+  phase_relative_mae_improvement_percent: 6.260582635670567
+  phase_relative_regret_improved_folds: 1_of_3
+  phase_relative_arithmetic_audit: 6_of_6_passed
+  phase_membership_audit: outputs/behavior_signal_summary/dbh_h20_action_value/phase_membership_audit_v3.json
+  phase_membership_audit_status: PASS_STATIC_UNIQUE_COMPLETION_AND_48_COUNT_MATCHES
+  phase_membership_joined_states: 12
+  phase_membership_count_matches: 48
+  phase_membership_count_mismatches: 0
+  training_design_review: outputs/behavior_signal_summary/dbh_h20_action_value/training_design_review.md
+  training_design_states: 12
+  training_design_columns: 120
+  training_design_rank: 48
+  phase_specific_history_in_current_features: false
+  action_value_protocol: experiments/h20-service-dynamics/protocol_action_value_dataset_v1.md
+  action_value_feature_schema: utils/behavior/action_value_features.py
+  action_value_feature_tests: 4_passed
+  action_value_collection_launched: true
+  action_value_collection_output: outputs/behavior_signal_summary/dbh_h20_action_value/pilot_v2
+  action_value_collection_controller_pid: null
+  action_value_collection_status: COMPLETED_PASS
+  action_value_collection_completed_files_last_check: 78
+  action_value_collection_fully_audited_seeds: [831, 832, 833, 841, 842, 843]
+  action_value_collection_active_seeds: []
+  action_value_fit_count: 14
+  anchored_contrast_status: STOP_ANCHORED_CANDIDATE
+  anchored_contrast_output: outputs/behavior_signal_summary/dbh_h20_action_value/anchored_cv_v1
+  anchored_contrast_cv_fits: 6
+  anchored_contrast_cv_history_better_folds: 1_of_3
+  anchored_contrast_cv_degradation_gate: FAIL_SEED831
+  action_value_fit_decision: DO_NOT_PROMOTE
+  action_value_mae_improvement_percent: 5.081991294024462
+  action_value_regret_improved_seeds: 1_of_3
+  action_value_fit_output: outputs/behavior_signal_summary/dbh_h20_action_value/ridge_v2
+  anchored_contrast_protocol: experiments/h20-service-dynamics/protocol_anchored_action_value_v1.md
+  action_value_collection_planned_runs: 78
+  action_value_collection_max_parallel: 2
+  action_value_collection_train_seeds: [831, 832, 833]
+  action_value_collection_holdout_seeds: [841, 842, 843]
+  action_value_feature_smoke: PASS_2_OF_2_SEED830
+  action_value_feature_audit: outputs/behavior_signal_summary/dbh_h20_action_value/feature_smoke_v1/feature_audit.json
+  action_value_amendment: experiments/h20-service-dynamics/protocol_action_value_amendment_v2.md
+  action_value_interaction_tests: 7_passed_including_4_schema_tests
+  action_value_structural_issue: additive_ridge_state_terms_cancel_in_action_differences
+  latest_account_shared_quota_remaining_percent: {short: 98, weekly: 100}
+  latest_account_reset_epoch_seconds: {short: 1789365231, weekly: 1789952031}
+  action_collection_smoke_protocol: experiments/h20-service-dynamics/protocol_action_collection_smoke_v1.md
+  action_collection_smoke_output: outputs/behavior_signal_summary/dbh_h20_action_value/collection_smoke_v1
+  action_collection_smoke_controller_pid: null
+  action_collection_smoke_status: COMPLETED_EXISTING_GATES_PASS
+  action_collection_smoke_last_observed_mode: all_completed
+  action_collection_smoke_last_observed_child_pid: null
+  action_collection_smoke_completed_at_last_check: 13
+  action_collection_executed_phase_aliasing_audit: PASS_DISTINCT_EXECUTED_PHASES_12_OF_12
+  new_high_cost_rounds_deferred: false
+  action_collection_smoke_seed: 834
+  action_collection_smoke_planned_runs: 13
+  action_collection_tests_passed: 17
+  last_wsl_available_memory_mb: 15276
+  last_wsl_swap_used_mb: 0
+  automation_check_minutes: 120
+  collection_smoke_child_seconds_sum: 266.919406929
+  collection_smoke_child_seconds_range: [18.956712733, 24.779903971]
+  quota_usage_is_task_specific: false
+  closed_loop_protocol: experiments/h20-service-dynamics/protocol_closed_loop_probe_v1.md
+  closed_loop_launched: true
+  closed_loop_completed_runs: 6
+  closed_loop_gate_passed: true
+  closed_loop_output: outputs/behavior_signal_summary/dbh_h20_closed_loop/v1
+  closed_loop_policy_action_mode: deterministic_argmax_test_true
+  movement_service_audit: outputs/behavior_signal_summary/dbh_h20_multi_actions/v1/movement_service_audit.json
+  movement_starvation_observed: true
+  open_loop_counterfactual_limitation: FROZEN_TAPE_DOES_NOT_RESPOND_TO_INTERVENTION_STATE
+  teleport_trace_audit: outputs/behavior_signal_summary/dbh_h20_multi_actions/v1/teleport_vehicle_trace_audit.json
+  teleport_trace_max_stop_seconds: 300.0
+  teleport_control_max_stop_seconds: 25.5
+  teleport_reason_code: UNAVAILABLE_IN_LOG
+  configuration_freeze_tests: 5_passed
+  recovery_v2_status: FAILED_BEFORE_SIMULATION_RETURN_CONTRACT
+  recovery_v3_status: PASS
+  recovery_v3_output: outputs/behavior_signal_summary/dbh_h20_single_phase_probe/recovery_v3
+  recovery_v3_yellow_segments: 2117
+  recovery_v3_yellow_durations_seconds: [3.0]
+  multi_intersection_protocol: experiments/h20-service-dynamics/protocol_multi_intersection_actions_v1.md
+  multi_intersection_launched: true
+  multi_intersection_output: outputs/behavior_signal_summary/dbh_h20_multi_actions/v1
+  multi_intersection_max_parallel: 2
+  multi_intersection_unit_tests: 2_passed
+  multi_intersection_runs_completed: 18
+  multi_intersection_gate_passed: false
+  multi_intersection_valid_pairs: 11
+  multi_intersection_total_pairs: 12
+  multi_intersection_failure: SEED821_RANK5_TELEPORT_AT_578_SECONDS
+  action_replay_protocol: experiments/h20-service-dynamics/protocol_action_replay_feasibility_v1.md
+  action_replay_launched: true
+  action_replay_status: COMPLETED_PASS
+  action_replay_verified_steps: 1200
+  action_replay_checkpoint_hashes_checked: 32
+  action_replay_audit: outputs/behavior_signal_summary/dbh_h20_action_replay/v1/post_run_audit.md
+  action_intervention_protocol: experiments/h20-service-dynamics/protocol_single_phase_probe_v1.md
+  action_intervention_launched: true
+  action_intervention_output: outputs/behavior_signal_summary/dbh_h20_single_phase_probe/v1
+  action_intervention_seed: 811
+  action_intervention_policy_training: false
+  action_intervention_runs_completed: 3
+  action_intervention_gate_passed: false
+  action_intervention_failure: CONFIG_SEED_SERIALIZATION_DRIFT
+  action_intervention_exact_replay: PASS
+  action_intervention_prefix_match: PASS
+  action_intervention_physical_events_clean: true
+  action_intervention_control_queue_vehicle_seconds: 2347.5
+  action_intervention_changed_queue_vehicle_seconds: 2415.0
+  action_replay_comparator: utils/behavior/replay_state.py
+  action_replay_comparator_tests: 7_passed
+  discharge_independent_arithmetic_audit: PASS
+  discharge_independent_label_audit: PASS
+  discharge_checkpoint_replay_audit: PASS
+  discharge_checkpoint_replay_scores: 36
+  discharge_checkpoint_replay_max_error: 0.0
+  discharge_prediction_output: outputs/behavior_signal_summary/dbh_h20_discharge/predictive_v1
+  discharge_prediction_completed_trajectories: 6
+  discharge_prediction_completed_fits: 12
+  discharge_prediction_oracle_gate: true
+  discharge_prediction_history_gate: true
+  discharge_prediction_protocol: experiments/h20-service-dynamics/protocol_discharge_prediction_v1.md
+  discharge_prediction_train_seeds: [681, 682, 683]
+  discharge_prediction_test_seeds: [691, 692, 693]
+  discharge_prediction_model_seeds: [781, 782, 783]
+  discharge_prediction_launched: true
+  discharge_prediction_feature_module: utils/behavior/discharge_features.py
+  discharge_prediction_feature_tests: 4_passed
+  discharge_duration_label_tests: 5_passed
+  discharge_duration_available: 4530
+  discharge_duration_completed: 3698
+  discharge_duration_censored: 832
+  discharge_duration_audit: outputs/behavior_signal_summary/dbh_h20_discharge/measurement_v1/duration_availability_audit.json
+  discharge_conditional_audit: outputs/behavior_signal_summary/dbh_h20_discharge/measurement_v1/conditional_selection_audit.json
+  discharge_eligible_deficit_cohorts: 106
+  discharge_total_multi_vehicle: 4530
+  discharge_output: outputs/behavior_signal_summary/dbh_h20_discharge/measurement_v1
+  discharge_measurement_gate_pass: true
+  discharge_eligible_multi_vehicle: 3804
+  discharge_elapsed_seconds: 193.200675466
+  discharge_protocol: experiments/h20-service-dynamics/protocol_discharge_measurement_v1.md
+  discharge_tracker: utils/behavior/discharge_cohort.py
+  discharge_unit_tests: 9_passed
+  discharge_simulation_executed: true
+  exact_onset_independent_audit: PASS
+  exact_onset_label_intervals: {zero_to_half_second: 59, half_to_one_second: 7315}
+  startup_followup_disposition: DEFERRED_LOW_LABEL_VARIATION_NOT_PROVEN_BEHAVIOR_INEFFECTIVE
+  exact_onset_probe_output: outputs/behavior_signal_summary/dbh_h20_startup/exact_onset_probe_v1
+  exact_onset_probe_elapsed_seconds: 184.947233123
+  exact_onset_probe_positive_lower_events: 7315
+  exact_onset_probe_queued_events: 7374
+  exact_onset_probe_noninterference: true
+  exact_onset_module: utils/behavior/exact_startup.py
+  exact_onset_unit_tests: 5_passed
+  exact_onset_simulation_verified: true
+  startup_prediction_decision: INCONCLUSIVE_INTERVAL_RESOLUTION
+  startup_prediction_arithmetic_audit: PASS
+  startup_prediction_resolution_audit: outputs/behavior_signal_summary/dbh_h20_startup/predictive_v1/resolution_audit.json
+  startup_prediction_completed_trajectories: 6
+  startup_prediction_completed_fits: 12
+  startup_prediction_original_oracle_gate: false
+  startup_prediction_original_history_gate: false
+  startup_prediction_output: outputs/behavior_signal_summary/dbh_h20_startup/predictive_v1
+  startup_prediction_launcher: scripts/run_h20_startup_prediction.py
+  startup_prediction_protocol: experiments/h20-service-dynamics/protocol_startup_prediction_v1.md
+  startup_prediction_loss: utils/behavior/startup_likelihood.py
+  startup_prediction_collector: utils/behavior/startup_prediction_collector.py
+  startup_prediction_loss_tests: 5_passed
+  startup_prediction_train_seeds: [651, 652, 653]
+  startup_prediction_test_seeds: [661, 662, 663]
+  startup_prediction_model_seeds: [761, 762, 763]
+  startup_prediction_execution_registered: true
+  startup_tracker_tests: 6_passed
+  startup_adapter_status: FULL_HORIZON_SMOKE_PASS
+  startup_smoke_output: outputs/behavior_signal_summary/dbh_h20_startup/smoke_v1
+  startup_smoke_records: 9302
+  startup_smoke_crossing_events: 8229
+  startup_smoke_label_audit: PASS
+  startup_smoke_noninterference: true
+  startup_tracker: utils/behavior/startup_events.py
+  startup_adapter: utils/behavior/startup_collector.py
+  startup_readiness: NEW_PROSPECTIVE_COLLECTION_REQUIRED
+  startup_readiness_audit: outputs/behavior_signal_summary/dbh_h20_startup/readiness_v1/audit.json
+  startup_contract: experiments/h20-service-dynamics/startup_collection_contract.md
+  last_heartbeat_utc: '2026-09-12T12:55:19Z'
+  last_quota_remaining_percent: {short_window: 88, weekly: 98}
+  quota_pacing:
+    state: RESET_VERIFIED_NORMAL_CADENCE_RESTORED
+    short_window_reset_epoch: 1789235825
+    temporary_heartbeat_interval_minutes: 30
+    next_instruction: implement_registered_single_phase_intervention_engineering_gate
+  measurement_protocol: experiments/h20-service-dynamics/protocol_measurement_v1.md
+  measurement_output: outputs/behavior_signal_summary/dbh_h20_measurement/v1
+  focused_tests: 13_passed
+  measurement_pass: true
+  measurement_crossings: 34541
+  predictive_protocol: experiments/h20-service-dynamics/protocol_predictive_v1.md
+  predictive_output: outputs/behavior_signal_summary/dbh_h20_predictive/v1
+  predictive_train_seeds: [601, 602, 603]
+  predictive_heldout_seeds: [611, 612, 613]
+  predictive_model_seeds: [701, 702, 703]
+  predictive_v1_decision: PASS
+  predictive_v1_independent_audit: PASS
+  predictive_v1_oracle_vs_traffic_nll_gain_percent: 1.6513141232963724
+  predictive_v1_oracle_vs_shuffle_nll_gain_percent: 1.5475914498951246
+  rich_protocol: experiments/h20-service-dynamics/protocol_predictive_rich_v2.md
+  rich_output: outputs/behavior_signal_summary/dbh_h20_predictive/rich_v2
+  rich_train_seeds: [621, 622, 623]
+  rich_heldout_seeds: [631, 632, 633]
+  rich_model_seeds: [721, 722, 723]
+  rich_max_parallel: 2
+  rich_oracle_gate_pass: true
+  rich_history_gate_pass: true
+  rich_independent_audit: PASS
+  rich_oracle_vs_traffic_nll_gain_percent: 1.6320309739843957
+  rich_oracle_vs_shuffle_nll_gain_percent: 1.4126917818584612
+  rich_history_vs_traffic_nll_gain_percent: 2.321600982355989
+  prediction_model_fits_completed: 45
+  new_policy_training_runs: 0
+  final_delay_and_queue_target_met: false
+  prospective_final_rule:
+    co_primary_metrics: [final_test_average_queue_length, final_test_average_delay]
+    minimum_improvement_percent_each: 10.0
+    independent_matched_baseline_required: true
+    guaranteed_outcome: false
+    historical_thresholds_preserved: true
+  screening_enabled: false
+  confirmation_enabled: false
+  h19_disposition: DEFERRED_UNVALIDATED_PROTOTYPE
+  h19_default_agent_import_removed: true
+  s5_disposition: DEFERRED_PRIOR_PROTOCOL_PRESERVED
+hypotheses:
+  H1:
+    name: advanced_traffic_state
+    status: rejected_after_50ep_screening
+  H2:
+    name: reliability_aware_film
+    status: rejected_after_50ep_screening
+  H3:
+    name: behavior_conditioned_residual_experts
+    status: rejected_after_50ep_screening
+  H4:
+    name: parameter_sharing
+    status: rejected_under_frozen_10pct_rule_modest_3of3_queue_gain_retained
+    screening_seeds: [91, 92, 93]
+    confirmation_seeds: [101, 102, 103]
+  H5:
+    name: reliability_aware_film_on_frozen_ppo_state
+    status: rejected_after_independent_confirmation
+    screening_seeds: [71, 72, 73]
+    confirmation_seeds: [81, 82, 83]
+  H6:
+    name: behavior_conditioned_parameter_sharing
+    status: rejected_under_frozen_10pct_rule_3of3_directional_gain_retained
+    screening_seeds: [111, 112, 113]
+    confirmation_seeds: [121, 122, 123]
+  H7:
+    name: behavior_conditioned_logit_residual
+    status: rejected_after_50ep_screening
+    screening_seeds: [131, 132, 133]
+    confirmation_seeds: [141, 142, 143]
+  H8:
+    name: critic_only_behavior_conditioning
+    status: rejected_after_50ep_screening
+    screening_seeds: [151, 152, 153]
+    confirmation_seeds: [161, 162, 163]
+    confirmation_authorized: false
+  H9:
+    name: synchronized_online_behavior_support
+    status: rejected_after_50ep_screening
+    screening_seeds: [171, 172, 173]
+    confirmation_seeds: [181, 182, 183]
+    confirmation_authorized: false
+  H10:
+    name: phase_structured_pressure_residual
+    status: rejected_after_50ep_screening
+    screening_seeds: [191, 192, 193]
+    confirmation_seeds: [201, 202, 203]
+    screening_authorized: true
+    confirmation_authorized: false
+  H11:
+    name: causal_temporal_delta_state
+    status: rejected_after_50ep_screening
+    screening_seeds: [211, 212, 213]
+    confirmation_seeds: [221, 222, 223]
+    screening_authorized: true
+    confirmation_authorized: false
+  H12:
+    name: centralized_critic_global_context
+    status: rejected_after_independent_confirmation
+    screening_seeds: [231, 232, 233]
+    confirmation_seeds: [241, 242, 243]
+    screening_authorized: true
+    confirmation_authorized: true
+  H13:
+    name: topology_local_neighborhood_context
+    status: rejected_after_50ep_screening
+    screening_seeds: [251, 252, 253]
+    confirmation_seeds: [261, 262, 263]
+    screening_authorized: true
+    confirmation_authorized: false
+  H14:
+    name: causal_recurrent_memory
+    status: rejected_after_50ep_screening
+    screening_seeds: [271, 272, 273]
+    confirmation_seeds: [281, 282, 283]
+    screening_authorized: true
+    confirmation_authorized: false
+  H15:
+    name: partial_parameter_sharing
+    status: rejected_after_50ep_screening
+    screening_seeds: [291, 292, 293]
+    confirmation_seeds: [301, 302, 303]
+    screening_authorized: true
+    confirmation_authorized: false
+  H16:
+    name: intersection_specific_critic_heads
+    status: rejected_after_independent_confirmation
+    screening_seeds: [311, 312, 313]
+    confirmation_seeds: [321, 322, 323]
+    screening_authorized: true
+    confirmation_authorized: true
+  H17:
+    name: phase_conditioned_behavior_service
+    status: deferred_untested_beyond_smoke_not_rejected
+    screening_launched: false
+    screening_authorized: false
+    note: User requested a new model; retain frozen H17 artifacts and prior entry evidence.
+  H18:
+    name: behavior_conditioned_actionwise_queue_dynamics
+    candidate: BAQD-PPO
+    status: predictive_entry_gate_failed_with_physical_validity_warning
+    predictive_gate_decision: FAIL
+    predictive_aligned_vs_count_mse_gain_percent: 0.6009886750903971
+    predictive_aligned_vs_shuffled_mse_gain_percent: -0.8054121379219324
+    traffic_control_effectiveness_tested: false
+    controls: [Shared-PPO-LC, AQD-PPO, BAQD-PPO-shuffled]
+    screening_seeds: [351, 352, 353]
+    confirmation_seeds: [361, 362, 363]
+    smoke_completed: 4
+    smoke_failed: 0
+    screening_authorized: false
+    confirmation_authorized: false
+forbidden:
+  - seed_selection_after_results
+  - route_guidance
+  - rerouting
+  - dynamic_assignment
+  - deleting_failed_runs
+  - changing_metric_direction
+  - treating_reward_as_cross_algorithm_ranking
+latest_completed_batch:
+  name: dbh_redesign_h16_confirmation_200ep
+  runs: 6
+  completed: 6
+  failed: 0
+  seeds: [321, 322, 323]
+  episodes: 200
+  steps: 3600
+  queue_seed_wins: 2
+  queue_improvement_mean_percent: 0.22957106785533477
+  travel_time_improvement_mean_percent: -0.03948370203296941
+  delay_improvement_mean_percent: 0.462190444519345
+  throughput_improvement_mean_percent: 0.056591843956145006
+  guardrails_pass: true
+  mechanism_diagnostics_pass: true
+  baseline_isolation_pass: true
+  runtime_boundary_pass: true
+  harmful_error_count: 0
+  confirmation_gate_pass: false
+  aspirational_10pct_queue_target_met: false
+  decision: reject_h16_retain_negative_runs
+evidence_registry:
+  generated_at: 2026-09-02T07:27:27+08:00
+  path: outputs/behavior_signal_summary/dbh_redesign_evidence_registry/candidate_evidence_ledger.csv
+  hypotheses: 17
+  confirmed_success_candidates: 0
+  strongest_confirmed_directional_candidate: Shared-DBH-FiLM-PPO
+  strongest_confirmed_directional_queue_improvement_percent: 1.5239414358576706
+  pending_confirmation_candidate: NONE
+  selected_preimplementation_candidate: Shared-PhaseBehaviorResidual-PPO
+  screening_results_excluded_from_validated_ranking: true
+deferred_h17_batch:
+  name: dbh_redesign_h17_screening_50ep
+  total_runs: 6
+  completed: 0
+  running: 0
+  pending: 6
+  failed: 0
+  baseline: Shared-PPO-LC
+  candidate: Shared-PhaseBehaviorResidual-PPO
+  screening_seeds: [331, 332, 333]
+  confirmation_seeds: [341, 342, 343]
+  screening_episodes: 50
+  confirmation_episodes: 200
+  steps: 3600
+  test_steps: 3600
+  max_parallel: 2
+  launched: false
+  implemented: true
+  protocol_frozen: true
+  screening_authorized: false
+  confirmation_authorized: false
+  decision: deferred_after_user_redesign_request_preserve_prior_smoke_evidence
+last_status_review:
+  date: '2026-09-05'
+  request: user_progress_and_publication_readiness_review
+  report: outputs/behavior_signal_summary/dbh_redesign_progress_review_20260905/progress_and_publication_review.md
+  wsl_distribution_state: Stopped
+  native_experiment_processes_observed: 0
+  h17_screening_status_file_exists: false
+  h17_screening_launch_verified: false
+  completed_screening_runs_h1_to_h16: 90
+  completed_independent_confirmation_runs: 30
+  independent_confirmation_final_metric_matches: 30
+  confirmed_full_success_candidates: 0
+  publication_ready: false
+  global_optimality_supported: false
+  metric_provenance_alert: seven_f_uses_final_training_episode_not_final_test
+  seven_e_original_logs_checked: 18
+  seven_f_summary_tuples_differing_from_final_test: 18
+  affected_reuse_chain: seven_f_to_seven_g_d_real_observed_and_manuscript
+  historical_results_preserved: true
+  training_started_during_review: false
+  recommended_priority: versioned_final_test_metric_repair_before_publication_claims
+deferred_h17:
+  id: H17
+  name: phase_conditioned_behavior_service
+  baseline: Shared-PPO-LC
+  candidate: Shared-PhaseBehaviorResidual-PPO
+  protocol_path: experiments/h17-phase-conditioned-behavior-service/protocol.md
+  selection_path: outputs/behavior_signal_summary/dbh_redesign_h17_pre_run/hypothesis_selection.md
+  literature_path: literature/h17_phase_conditioned_behavior_service.md
+  screening_seeds: [331, 332, 333]
+  confirmation_seeds: [341, 342, 343]
+  screening_episodes: 50
+  confirmation_episodes: 200
+  steps: 3600
+  test_steps: 3600
+  max_parallel: 2
+  protocol_frozen: true
+  protocol_sha256: BBD0CEE7F8085AAA952563A1DDFE6E6B81EC1CC59F799BD985464E68B6610811
+  selection_sha256: 12607E58A8FDCD5869D9EE8F64E00C91E9277D263CAA7332BF5CEF921D3FC6F4
+  literature_sha256: C09DDB14E530BCDCB8ACB88CA40BABE244715EDEF702D8CC3E2A0484322D2BF9
+  roadnet_path: data/raw_data/changsha4x4/changsha4x4.net.xml
+  roadnet_sha256: 77846F0413F05A3DFC78F0BEC381082FD9F193578854DDEBA4D1EA53527BF5C7
+  route_path: data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml
+  route_sha256: EC3BC9015AC769E71612870B9C28E7C3BB86C1AA3655D5557ECC842DA76126C3
+  vtype_sha256: B33731F3E6595391CF238C8EBABCEAB38ADD75AE5DBC6BCF15576E4B34B107F0
+  profile_sha256: A22485E52E0DD2273290AF6BC11E7D1429E2BD099E1377B33B5D6066DB8F3BB4
+  mechanism: current_step_phase_aligned_vtype_counts_with_shared_zero_initialized_actor_logit_residual
+  behavior_input_enabled: true
+  behavior_source: controlled_current_vtype_labels
+  controlled_upper_bound: true
+  actor_base_exact_h4: true
+  critic_exact_h4_control_only: true
+  implemented: true
+  entry_audit_passed: true
+  mechanism_probe_passed: true
+  paired_smoke_passed: true
+  analyzer_frozen_before_launch: true
+  analyzer_sha256: B850CF512AD370F51E668D5BD7D20AF967801B10B8C3A533667F8AB9332CB46F
+  implementation_manifest_sha256: 96B1951D2A4F7948ED40F6DF25FCA50356E18635417DE9E36C53B0909FE3A008
+  static_audit_checks_passed: 220
+  regression_tests_passed: 182
+  smoke_authorized: true
+  screening_authorized: false
+  confirmation_authorized: false
+  launched: false
+  deferral_date: '2026-09-05'
+  previous_screening_entry_gate_passed: true
+  effect_tested: false
+h18_smoke_archive:
+  name: dbh_redesign_h18_smoke
+  total_runs: 4
+  completed: 4
+  running: 0
+  pending: 0
+  failed: 0
+  seeds: [351]
+  episodes: 1
+  steps: 300
+  test_steps: 300
+  max_parallel: 1
+  launched: true
+  effectiveness_evaluated: false
+  screening_authorized: false
+  confirmation_authorized: false
+  artifact_audit: outputs/behavior_signal_summary/dbh_redesign_h18_smoke/smoke_audit.json
+  report: outputs/behavior_signal_summary/dbh_redesign_h18_smoke/redesign_report_cn.md
+  source_logs_retained: true
+  metadata_backup: outputs/behavior_signal_summary/dbh_redesign_h18_smoke/metadata_backup_20260905
+next_hypothesis:
+  id: H18
+  name: behavior_conditioned_actionwise_queue_dynamics
+  candidate: BAQD-PPO
+  baseline: Shared-PPO-LC
+  controls: [AQD-PPO, BAQD-PPO-shuffled]
+  protocol_path: experiments/h18-behavior-queue-dynamics/protocol.md
+  literature_path: literature/h18_behavior_queue_dynamics.md
+  implemented: true
+  smoke_passed: true
+  focused_tests_passed: 26
+  regression_tests_passed: 257
+  safety_characterization_tests_passed: 4
+  h17_frozen_files_unchanged: 23
+  screening_seeds: [351, 352, 353]
+  confirmation_seeds: [361, 362, 363]
+  screening_episodes: 50
+  confirmation_episodes: 200
+  steps: 3600
+  test_steps: 3600
+  max_parallel: 2
+  screening_authorized: false
+  confirmation_authorized: false
+  launched: false
+  analyzer_frozen_before_launch: false
+  common_heldout_predictive_gate_implemented: true
+  predictive_collector_tests_passed: 22
+  predictive_gate_protocol: experiments/h18-behavior-queue-dynamics/predictive_gate_protocol_v1.md
+  predictive_gate_protocol_sha256: 2D8312AC46A1F28B5583A4E25512024D3048ADB915E2BA09247ABE9270E1BF39
+  predictive_dataset_collected: true
+  predictive_gate_completed: true
+  predictive_gate_decision: FAIL
+  predictive_checkpoint_replays_verified: 27
+  result_claim: INCREMENTAL_PREDICTIVE_GATE_FAILED_CONTROL_BENEFIT_UNTESTED
+  controlled_upper_bound: true
+  fixed_od: true
+  fixed_route_paths: true
+  action_changed: false
+  reward_changed: false
+  required_next_actions:
+    - register_isolated_signal_execution_safety_audit_before_any_new_control_training
+    - investigate_yellow_preparation_bypass_and_tau_below_simulation_step
+    - do_not_resume_h18_long_training_after_failed_predictive_gate
+    - audit_three_repeated_7g_d_executions_and_checkpoint_provenance
+    - audit_external_baseline_endpoints_and_propagate_repaired_manuscript_claims
+    - freeze_complete_batch_final_test_analyzer_before_screening
+metric_endpoint_repair:
+  date: '2026-09-06'
+  version: v1
+  status: REPAIRED_WITH_EXECUTION_PROVENANCE_CAVEAT
+  directory: outputs/behavior_signal_summary/final_test_endpoint_repair/v1
+  seven_f_rows_reextracted: 18
+  seven_f_metric_tuples_changed: 18
+  seven_g_d_rows_reextracted: 45
+  seven_g_d_metric_tuples_changed: 9
+  seven_g_d_synthetic_metric_tuples_changed: 0
+  repeated_identical_completed_execution_logs: 3
+  repeated_execution_checkpoint_provenance: REVIEW_REQUIRED
+  source_files_hashed_and_unchanged: 57
+  new_training_runs: 0
+  manuscript_propagation_complete: false
+  external_baseline_endpoints_audited: false
+  former_real_observed_advantage_supported: false
+  dbh_vs_ppo_real_observed_queue_improvement_percent: -0.10101366801671847
+  dbh_vs_ppo_aggressive_queue_improvement_percent: 0.36344731870984087
+  extraction_regression_tests_passed: 7
+current_batch:
+  name: dbh_redesign_h18_predictive_gate_v1
+  experiment_type: common_heldout_supervised_prediction_not_ppo_training
+  total_runs: 6
+  completed: 6
+  running: 0
+  pending: 0
+  failed: 0
+  train_simulator_and_action_seeds: [401, 402, 403]
+  heldout_simulator_and_action_seeds: [411, 412, 413]
+  model_initialization_seeds: [501, 502, 503]
+  model_fits_planned: 9
+  model_fits_completed: 9
+  predictor_epochs: 4
+  steps_per_trajectory: 3600
+  decision_interval: 10
+  max_parallel: 1
+  launched: true
+  status: COMPLETED
+  predictive_gate_decision: FAIL
+  data_structure_audit: PASS
+  independent_checkpoint_verification: PASS
+  physical_validity: SERIOUS_SAFETY_WARNING
+  train_transitions: 17280
+  heldout_transitions: 17280
+  status_file: outputs/behavior_signal_summary/dbh_redesign_h18_predictive_gate/v1/run_status.json
+  output_dir: outputs/behavior_signal_summary/dbh_redesign_h18_predictive_gate/v1
+  control_screening_authorized: false
+  confirmation_authorized: false
+  traffic_control_effectiveness_evaluated: false
+  post_run_experiment_processes: 0
+  post_run_available_memory_mb: 18820
+  post_run_swap_used_mb: 0
+  post_run_gpu_memory_used_mb: 939
+simulation_safety_review:
+  status: REQUIRED_BEFORE_NEW_CONTROL_TRAINING
+  detected_on: '2026-09-06'
+  report: outputs/behavior_signal_summary/dbh_redesign_h18_predictive_gate/v1/execution_summary_cn.md
+  audit: outputs/behavior_signal_summary/dbh_redesign_h18_predictive_gate/v1/signal_execution_safety_audit.json
+  yellow_preparation_bypass_reproduced: true
+  original_world_code_modified: false
+  aggressive_tau_seconds: 0.8
+  simulator_step_seconds: 1.0
+  teleport_starts_per_trajectory_min: 5033
+  teleport_starts_per_trajectory_max: 5208
+  summed_collision_vehicle_involvements_min: 10066
+  summed_collision_vehicle_involvements_max: 10414
+  counts_are_unique_vehicles_or_independent_crashes: false
+  collision_causation_proven: false
+  priority: S1-Signal-Execution-and-Simulation-Safety-Audit
+  paired_old_new_environment_rankings_allowed: false
+  next_step_preregistered: true
+  protocol: experiments/s1-signal-execution-safety/protocol_v1.md
+  protocol_sha256: F16EFCBAFE3F91DB1A542B9F615F5EACF90279C14CDF57C4DC46375B1AC6344E
+  protocol_status: REGISTERED_BEFORE_IMPLEMENTATION_AND_RUNS
+  next_step_launched: false
+safety_repair_progress:
+  environment_version: strict_yellow_step0p5_v1
+  fixed_od: true
+  fixed_route_paths: true
+  only_signal_control: true
+  action_changed: false
+  reward_changed: false
+  s1:
+    protocol: experiments/s1-signal-execution-safety/protocol_v1.md
+    status: INCONCLUSIVE_PROTOCOL_DEVIATION_NO_GENERATED_YELLOW
+    reason: strict branch used all-red preparation rather than a generated yellow state
+  s2:
+    protocol: experiments/s2-generated-yellow-safety/protocol_v1.md
+    status: PASS
+    runs_completed: 3
+    collision_events_all_seeds: 0
+    direct_green_transition_violations_all_seeds: 0
+    exact_yellow_seconds: 3.0
+  s3:
+    protocol: experiments/s3-matched-ppo-safety-smoke/protocol_v1.md
+    status: FAIL_TELEPORT_GATE_UNTRAINED_POLICY_WITH_CONFIG_SERIALIZATION_DRIFT
+    runs_completed: 3
+    collision_events_all_seeds: 0
+    teleport_fraction_min: 0.09648620808057685
+    teleport_fraction_max: 0.2318840579710145
+    policy_update_observed: false
+    long_training_authorized: false
+    independent_review: outputs/behavior_signal_summary/dbh_safety_s3/independent_review_v2/independent_verification.json
+  s4:
+    protocol: experiments/s4-trained-policy-safety-transfer/protocol_v1.md
+    protocol_sha256: 5D3D3F5D6F3CCC3C467A8850DF722085C504B92FC24B96B7F8BAC5A5E2EA6099
+    status: PASS
+    runs_completed: 3
+    source: H16_Shared-PPO-LC_epoch_200
+    seeds: [321, 322, 323]
+    collision_events_all_seeds: 0
+    teleport_fraction_min: 0.0
+    teleport_fraction_max: 0.00021482277121374866
+    exact_yellow_seconds: 3.0
+    checkpoints_verified: 48
+    historical_metric_comparison_authorized: false
+    long_training_authorized: false
+    matched_short_screen_preregistration_authorized: true
+    result: outputs/behavior_signal_summary/dbh_safety_s4/v1/decision.json
+    independent_review: outputs/behavior_signal_summary/dbh_safety_s4/independent_review_v1/independent_verification.json
+  required_next_actions:
+    - preregister_matched_repaired_environment_short_retraining_screen
+    - reproduce_baseline_and_behavior_candidate_under_identical_repaired_environment
+    - keep_all_legacy_effectiveness_metrics_separate
+    - do_not_authorize_200ep_until_short_screen_and_safety_gate_pass

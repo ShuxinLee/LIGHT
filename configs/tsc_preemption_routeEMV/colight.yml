@@ -1,0 +1,31 @@
+includes:
+  - configs/tsc_preemption_routeEMV/base.yml
+
+
+model:
+  name: colight
+  train_model: False
+  test_model: True
+#  load_model: True
+  graphic: True
+  vehicle_max: 1
+  epsilon: 1.0
+  epsilon_decay: 0.99995
+  epsilon_min: 0.05
+  NEIGHBOR_NUM: 4
+  NEIGHBOR_EDGE_NUM: 4
+  N_LAYERS: 1
+  INPUT_DIM: [128, 128]
+  OUTPUT_DIM: [128, 128]
+  NODE_EMB_DIM: [128, 128]
+  NUM_HEADS: [5, 5]
+  NODE_LAYER_DIMS_EACH_HEAD: [16, 16]
+  OUTPUT_LAYERS: []
+
+  one_hot: True
+  phase: True
+
+
+trainer:
+  learning_start: 2000
+#  episodes: 5

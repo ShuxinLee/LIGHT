@@ -1,0 +1,8 @@
+includes:
+  - configs/tsc/exp_changsha_gpu_formal_main_1_fixedtime_signal_only.yml
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 0
+  test_when_train: false

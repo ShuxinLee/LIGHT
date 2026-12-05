@@ -1,0 +1,62 @@
+session: 2026-10-04_005
+recorded_as: post_task_epilogue
+user_intent:
+  provenance: user
+  request: Execute frozen minimal H28 with fresh splits and stop bounded direction on unsupported transfer;do not addcomplexity orforce10percent.
+actions:
+  - provenance: ai-executed
+    action: Implement shadowdiscrete count predictor andcausal measurement,runner,analyzer,independentauditor and24newtests.
+  - provenance: ai-executed
+    action: Preserve prefreeze mockquery testfailure,fixfixture,before allH28data;56jointtestsPASS.
+  - provenance: ai-executed
+    action: Smoke1670 thencalibration1671/1672,onefit andprofilefreeze,thenholdout1673/1674,max2workers.
+  - provenance: ai-executed
+    action: Independently reconstruct rawclocks,initialqueues,crossings,countlabels,fitmedians,hashes andheldoutgates.
+    raw_checks: 11677663
+    causal_checks: 276542
+    fit_checks: 66
+    gate_checks: 67
+outcome:
+  provenance: ai-executed
+  completed_runs: 5
+  failed_engineering_runs: 0
+  fit_count: 1
+  shared_tau_seconds: 1.0
+  pooled_headway_seconds: 2.0
+  style_headways_seconds: [2.0, 2.0, 1.5]
+  heldout_windows: 2183
+  pooled_mae: 0.6536875858909758
+  behavior_mae: 0.673843334860284
+  gain_pct: -3.0833917309039913
+  seed_gains_pct: [-3.813559322033913, -2.364394993045898]
+  changed_prediction_windows: 44
+  better_prediction_windows: 0
+  worse_prediction_windows: 44
+  decision: FAIL_SHARED_STARTUP_STYLE_HEADWAY_TRANSFER
+  coverage_safety_passed: true
+  control_authorized: false
+  training_authorized: false
+stop:
+  provenance: ai-executed
+  authorization: user_frozen_failure_stop_rule
+  retired_heldouts: [1673, 1674]
+  new_registered_executable_hypothesis: null
+  automation_id: dbh
+  automation_status: PAUSED
+evidence:
+  - outputs/behavior_signal_summary/dbh_h28/h28_summary_report.md
+  - outputs/behavior_signal_summary/dbh_h28/h28_completion_manifest.json
+  - outputs/behavior_signal_summary/dbh_h28/h28_negative_evidence_stop_report.md
+  - outputs/behavior_signal_summary/dbh_h28/holdout_v1/gate/independent_audit.json
+constraints:
+  unchanged: [OD, departure_schedule, route_paths, vehicle_types, reward, actions, neutral_controller]
+  all_intersections: 16
+  collisions: 0
+  teleports: 0
+  formal1701_1705_read: false
+  word_generated: false
+  final_dual_ten_percent_control_success: false
+limitations:
+  provenance: ai-suggested
+  interpretation: Followergap medians areconditional,not automatically countcapacity;negativeprediction doesnot prove absentbehaviorphysics.
+  scope: twoheldoutseeds,onecontrolledscenario,initialstoppedprefixes,halfsecondclock

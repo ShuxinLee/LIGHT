@@ -1,0 +1,66 @@
+% Conclusions
+\section{Conclusions}
+\label{sec:conclusions}
+
+We built and tested BH-MTCRL, a behaviour-aware multi-timescale cooperative
+reinforcement learning framework, on a 16-intersection sub-network of Changsha with
+9{,}310 fixed-OD trips composed of calm, neutral and aggressive human drivers plus
+automated vehicles. The evidence base is 105 main evaluations, 204 scenario
+evaluations and 24 training runs. We separate what reproduced from what did not.
+
+\paragraph{What reproduced.}
+(i) Behaviour heterogeneity acts on emissions mainly through the speed--acceleration
+profile, not through capacity: the aggressive class is 22.0\,\% more
+emission-intensive than the calm class (261 versus 214\,g/km) while the calibrated
+saturation-flow correction $\kappa=0.054$ accounts for only 1--2\,\%. (ii) The emission
+effect of automation is strongly controller-dependent: raising $p_{av}$ from 0 to 1.0
+lowers CO$_2$ by 20.2\,\% under fixed time, 36.7\,\% under max pressure with
+eco-routing and only 11.0\,\% under BH-MTCRL, so penetration is not a sufficient
+statistic. (iii) Route guidance and signal control pull in opposite directions on
+emissions: on the better training seed, route guidance saves 2.70\,\% of CO$_2$ at a
+cost of 2.03\,\% travel time, signal control saves 7.11\,\% of travel time at a cost of
+2.81\,\% CO$_2$, and the interaction term is $+0.67\,\%$, i.e.\ sub-additive rather than
+synergistic. (iv) The physical source of the savings is distance, not smoothness:
+eco-routing cuts VKT by 4.05\,\% while raising emission intensity by 2.67\,\%. (v) The
+empirical efficiency--emission frontier is spanned by two rule-based policies; under a
+2\,\% travel-time budget the only admissible and effective option is max pressure with
+eco-routing. (vi) Network totals hide substantial spatial redistribution: route
+guidance moves emissions with edge ratios from 0.89 to 1.10 while the total changes by
+0.6\,\%.
+
+\paragraph{What did not hold.}
+(vii) BH-MTCRL did not outperform the baselines: averaged over three training seeds it
+is 9.75\,\% above fixed time and 11.4\,\% above max pressure with eco-routing on the
+full-demand horizon, and 3.04\,\% above fixed time on the training horizon. (viii) The
+variance across training seeds (17\,\% range) exceeds the differences between methods,
+and the sign of the route component flips across seeds ($+2.70\%$ versus $-10.17\%$).
+(ix) Counterfactual credit assignment is not validated: the joint critic is insensitive
+to the route action ($Q_{11}\equiv Q_{01}$) and the sign agreement of the interaction
+term is zero; the ablation shows only that the module changes training dynamics.
+(x) Under a compressed (high-intensity) departure profile the learned controller fails
+to clear the network, stranding 184 vehicles against zero for fixed time.
+
+\paragraph{Methodological contribution.}
+The transferable contribution is not a better controller but three pieces of method.
+First, heterogeneity is represented as a structural factor acting simultaneously on
+emission intensity, saturation flow and state transition, with a reproducible
+calibration path (single-lane, 0.1\,s-step discharge experiment; $R^2=0.995$,
+leave-one-out MAE $=0.060$\,s) whose small effect size is reported rather than
+inflated. Second, counterfactual credit assignment is turned into a falsifiable
+question through a same-prefix four-branch protocol with deterministic replay, and the
+answer here is negative. Third, the paper contributes an honest negative evidence set
+showing that, in a network whose fixed-time plan already matches its OD, multi-timescale
+cooperative reinforcement learning has no measurable emission advantage over a tuned
+rule-based eco-routing baseline at the training budget that a CPU-only study can afford.
+
+\paragraph{Limitations.}
+All conclusions are conditional on the Changsha $4\times4$ network, this OD, and the
+PHEMlight PC\_EU4\_G single powertrain. The $6\times6$ network, a second real city
+network, communication delay, partial observability, capacity drops, emission-parameter
+uncertainty and the $\lambda$ sweep were not executed; they are listed as planned work,
+not as results. The per-vehicle attribution runs perturb the numerical trajectory by
+about 1\,\% for rule-based and 6\,\% for learned controllers, which is why class-level
+numbers are used within runs only. Finally, the negative ranking should not be read as
+a statement about multi-timescale cooperative control in general: it is a statement
+about what this implementation achieves with the training budget, the state
+representation and the credit-assignment mechanism reported here.

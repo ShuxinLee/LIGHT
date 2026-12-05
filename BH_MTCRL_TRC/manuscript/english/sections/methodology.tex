@@ -1,0 +1,257 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Problem formulation}
+\label{sec:problem}
+
+Consider a signalised network $\mathcal{G}=(\mathcal{N},\mathcal{E})$ with
+$|\mathcal{T}|$ signalised intersections. The fleet is partitioned into four
+behavioural classes $k\in\mathcal{K}=\{c,n,g,av\}$: calm, neutral and aggressive
+human-driven vehicles (HDVs) and automated vehicles (AVs). Let
+$B_e(t)=[p_c,p_n,p_g,p_{av}]$ be the class composition on link $e$ at time $t$,
+with $\sum_k p_k=1$. Three distinct penetration concepts are kept apart:
+the AV penetration $p_{av}$, the share of AVs that can be routed by the
+controller (controllable share) and the share of vehicles whose state is
+observable (connected share). Only the first is varied in the experiments of
+\cref{sec:exp}; the other two are fixed at one and the distinction is maintained
+in the code so that partial controllability can be studied without changing the
+fleet composition.
+
+The decision problem couples two levers that act on different objects.
+Route guidance redistributes demand in space by assigning the controllable AVs of
+a group to candidate paths; signal control redistributes capacity in time by
+choosing stages at each intersection. Both act on the same store-and-forward
+dynamics, which is why they cannot be optimised independently:
+\begin{equation}
+n(e,k,t+1)=n(e,k,t)+f^{in}(e,k,t)-f^{out}(e,k,t),
+\label{eq:conservation}
+\end{equation}
+subject to link storage, downstream receiving capacity and the discharging
+capability of the downstream intersection. The control objective is
+\begin{equation}
+\min_{\pi_r,\pi_s}\ \mathbb{E}\Big[\sum_{t}\sum_{i\in\mathcal{V}(t)}
+e_i\big(v_i(t),a_i(t),\text{type}_i\big)\Delta t\Big]
+\quad \text{s.t.}\quad
+\mathrm{TTT}\le(1+\varepsilon)\,\mathrm{TTT}_{\mathrm{ref}},
+\label{eq:objective}
+\end{equation}
+where $e_i(\cdot)$ is the instantaneous emission rate of vehicle $i$ and
+$\mathrm{TTT}$ is total vehicle travel time. Equation~\eqref{eq:objective} is a
+constrained problem, not a weighted sum: the efficiency level is a constraint
+whose tightness $\varepsilon$ is varied, and the emission minimum is reported for
+each $\varepsilon$.
+
+\subsection{Behaviour heterogeneity modelling}
+\label{sec:behaviour}
+
+The class shares are taken from a trip-level classification of 4{,}524{,}420
+private-car trips in which 72.54\,\% of trips were labelled calm, 6.21\,\%
+neutral and 21.25\,\% aggressive. Because no AV appears in that data set, the
+empirical distribution describes the HDV fleet only. For a fleet with AV
+penetration $p_{av}$ and an aggressive share $\alpha$ \emph{within the HDV
+fleet}, the four shares are
+\begin{equation}
+p_{av}=p_{av},\qquad
+p_{g}=(1-p_{av})\alpha,\qquad
+p_{c}=(1-p_{av})(1-\alpha)\frac{s_c}{s_c+s_n},\qquad
+p_{n}=(1-p_{av})(1-\alpha)\frac{s_n}{s_c+s_n},
+\label{eq:shares}
+\end{equation}
+with $s_c=0.7254$ and $s_n=0.0621$. Equation~\eqref{eq:shares} is the reason the
+distinction between ``share of the whole fleet'' and ``share inside the HDV
+fleet'' matters: writing $p_c=(1-p_{av})s_c$ and $p_g=(1-p_{av})\alpha$
+simultaneously makes the shares sum to more than one as soon as
+$s_c+\alpha>1$, and silently pushes the excess into one class. We report this
+because an earlier version of our own code contained exactly that error
+(\cref{sec:exp:implementation}).
+
+Vehicle parameters are set per class (Table~\ref{tab:params}). AVs are not a copy
+of the calm class: they have zero speed imperfection ($\sigma=0$), a shorter
+desired headway, a higher admissible deceleration and a cooperative lane-change
+model, which is the behaviour of a well-tuned ACC/CACC controller rather than
+that of a cautious human. The parameters are taken from documented ranges for
+microscopic car-following; they are \emph{not} estimated from trajectory data,
+because the raw trajectory records were not accessible in this study
+(\cref{sec:exp:data}). We therefore never claim to have identified the reaction
+time or the desired headway of real drivers.
+
+\subsection{Behaviour-aware discharge capacity}
+\label{sec:capacity}
+
+A fixed saturation headway cannot represent a fleet whose composition changes in
+space and time. We replace it by
+\begin{equation}
+\bar h_e(t)=\sum_k p_k(t)h_k,\qquad
+s_e(t)=\frac{3600\,n^{lane}_e}{\bar h_e(t)\big(1+\kappa\,\mathrm{Gini}(B_e(t))\big)},
+\qquad \mathrm{Gini}(B)=1-\sum_k p_k^2 ,
+\label{eq:capacity}
+\end{equation}
+where $h_k$ is the saturation headway of class $k$ and $\kappa$ absorbs the
+deviation of a mixed stream from the composition-weighted mean. The sign and
+magnitude of $\kappa$ are estimated, not assumed: if the headway in mixed traffic
+is governed by the capability of the following vehicle, a mixture can discharge
+faster than the weighted mean and $\kappa<0$; if heterogeneity disrupts platoon
+alignment, $\kappa>0$.
+
+Both $h_k$ and $\kappa$ are measured with a dedicated experiment: a single-lane
+approach discharges 430 vehicles released at 0.55\,s intervals (well above
+capacity) through a permanently green signal, and the bumper-to-bumper headways
+are recorded at the stop line with a 0.1\,s simulation step. Four pure-class runs
+and three mixed compositions are used, each with three random seeds. The measured
+headways are $h_c=2.088$\,s, $h_n=1.646$\,s, $h_g=1.439$\,s and $h_{av}=1.400$\,s,
+i.e.\ 1{,}724, 2{,}187, 2{,}502 and 2{,}571\,veh\,h$^{-1}$ per lane. Back-solving
+\eqref{eq:capacity} on the three mixtures gives $\kappa=0.014$, $0.053$ and
+$0.095$; the pooled value $\kappa=0.054$ reproduces the measured mixture headways
+with $R^2=0.995$ and MAE $=0.0089$\,s, and leave-one-out cross-validation over the
+seven compositions gives MAE $=0.060$\,s. The small value of $\kappa$ is itself a
+result: within the composition range studied here, heterogeneity lowers the
+modelled saturation flow by only 1--2\,\% relative to the linear interpolation, so
+it cannot be the main driver of network-level differences. Its role in the
+controller is to make the state representation and the pressure signal move with
+the composition, not to manufacture a large behavioural effect.
+
+Two further clarifications matter for interpretation. First, $s_e(t)$ is a
+\emph{model-based estimate} used in the observation and in the pressure signal;
+the realised capacity emerges from the car-following model and is never imposed.
+Second, $s_e(t)$ is an effective discharge rate per lane and is kept
+dimensionally consistent with the arrival rates it is compared against.
+
+\subsection{State representation}
+\label{sec:state}
+
+Each intersection agent observes a 36-dimensional vector: queues on the four
+approaches (4), occupancy (4), speed ratio (4), class composition (4), one-hot
+current stage (4), elapsed green (1), residual feasible time per stage (4),
+arrival intensity per turning movement induced by route guidance (4), predicted
+short-term emission rate (1), behaviour-aware saturation flow per approach (4) and
+a two-dimensional time encoding. The joint state stacks the 16 agents into a
+576-dimensional vector used only by the centralised critic.
+
+The route policy observes groups rather than vehicles. A group is the set of
+controllable AVs that share the current link, the destination, the current path
+and a compatible arrival window. Its features are the group size, queue, speed
+ratio and occupancy at the origin, queue and occupancy at the destination (6),
+seven attributes for each of the $K$ candidate paths and the previous allocation
+ratio ($K$), giving $38$ inputs for $K=4$.
+
+\subsection{Group-based route guidance}
+\label{sec:route}
+
+For each group, $K=4$ loop-free candidates are generated with Yen's algorithm
+under a detour bound of 1.8. The action is an allocation ratio on the simplex,
+$a^g_r\in\Delta^{K-1}$. The policy outputs logits, applies a feasibility mask and
+a masked softmax, and then draws integer allocations
+$c^g\sim\mathrm{Multinomial}(n_g,p^g)$ so that the executed ratio is $c^g/n_g$
+and vehicle conservation holds exactly. The log-probability is normalised by the
+group size,
+\begin{equation}
+\log\pi(a^g_r\mid s)=\frac{1}{n_g}\sum_{k}c^g_k\log p^g_k,
+\label{eq:routelogp}
+\end{equation}
+so that large and small groups carry comparable weight in the loss. Masking
+enforces connectivity, a minimum of two feasible candidates, a 120\,s minimum
+re-planning interval, no re-planning where a turn is physically impossible, and no
+cyclic path. Because the sampled integers are reused when the action is applied
+and when its probability is recomputed, sampling and training distributions agree.
+
+Human-driven vehicles are not routed by the controller. They follow the
+shortest-path assignment of the demand file, which is the behaviour of drivers
+without route guidance; we do not assume that aggressive drivers prefer
+minimum-time paths, because no evidence for that assumption is available in the
+data.
+
+\subsection{Behaviour-aware multi-agent signal control}
+\label{sec:signal}
+
+Each intersection is an agent in a centralised-training/decentralised-execution
+scheme. The action space is the set of legal stages, with a minimum green of
+15\,s, a maximum green of 60\,s, a 3\,s yellow interval, conflict checking and a
+starvation guard of 90\,s. Downstream blocking is a \emph{soft} constraint: a
+stage is masked only when an unblocked alternative exists and never when it is the
+current stage, because a hard version can freeze an intersection and deadlock the
+network.
+
+The pressure signal generalises max pressure to heterogeneous traffic,
+\begin{equation}
+P(i,\varphi,t)=\sum_{(l,m)\in\varphi} s_{lm}(t)\big[q_l(t)-\beta\,q_m(t)\big],
+\label{eq:pressure}
+\end{equation}
+where $s_{lm}(t)$ is the behaviour-aware service rate from \eqref{eq:capacity},
+$q_l$ and $q_m$ are the upstream and downstream queues per lane, and $\beta$ is
+the downstream weight. We do not claim the stability guarantee of the original
+max-pressure controller: \eqref{eq:pressure} uses a composition-dependent service
+rate that changes with the state, and no Lyapunov argument is offered here.
+Equation~\eqref{eq:pressure} enters the observation after normalisation, together
+with the predicted emission change of each candidate stage over the next window.
+
+\subsection{Multi-timescale cooperative decision making}
+\label{sec:multiscale}
+
+Signals decide every 5\,s and routes every 60\,s, so a route decision spans
+$m=12$ signal steps. Treating the two policies as if they shared a one-step reward
+would attribute a 60\,s consequence to a 5\,s action. Route guidance is therefore
+formulated as a semi-Markov decision process: for the $j$-th route epoch starting
+at $t_0$ and ending at $t_1$,
+\begin{equation}
+R_j=\sum_{t=t_0}^{t_1-1}\gamma^{\,t-t_0}r_t,\qquad
+\hat V(s_{t_0})=\mathbb{E}\Big[\sum_{t=t_0}^{t_1-1}\gamma^{\,t-t_0}r_t
++\gamma^{\,m}\hat V(s_{t_1})\Big],
+\label{eq:smdp}
+\end{equation}
+and generalised advantage estimation is applied at the epoch level with the same
+$\gamma$ and the bootstrap factor $\gamma^m$. The signal policy keeps its 5\,s
+GAE. Both policies are optimised with PPO (clipped surrogate, four epochs, batch
+256, $\gamma=0.99$, $\lambda=0.95$), and the sampling policies are frozen while
+the experience of the corresponding timescale is being collected.
+
+\subsection{Cross-policy counterfactual credit assignment}
+\label{sec:cf}
+
+When two policies act on the same reward, the return alone does not say which
+policy caused it. We introduce a joint action-value critic
+$Q_\phi(S,e_r,e_s)$ that takes the global state and the two action embeddings,
+and define counterfactual contributions with respect to reference policies,
+\begin{equation}
+A_r=Q_\phi(S,a_r,a_s)-Q_\phi(S,a_r^{\mathrm{ref}},a_s),\qquad
+A_s=Q_\phi(S,a_r,a_s)-Q_\phi(S,a_r,a_s^{\mathrm{ref}}),
+\label{eq:cf}
+\end{equation}
+where $a_s^{\mathrm{ref}}$ is the max-pressure stage and $a_r^{\mathrm{ref}}$ the
+eco-routing allocation. Because \eqref{eq:cf} ignores the interaction of the two
+policies, we also evaluate the Shapley-style split
+\begin{equation}
+C_r=\tfrac12\big[(Q_{11}-Q_{00})+(Q_{10}-Q_{01})\big],\qquad
+C_s=\tfrac12\big[(Q_{01}-Q_{00})+(Q_{11}-Q_{10})\big],
+\label{eq:shapley}
+\end{equation}
+which satisfies $C_r+C_s=Q_{11}-Q_{00}$ by construction. Neither \eqref{eq:cf} nor
+\eqref{eq:shapley} is treated as an unbiased advantage estimate: \cref{sec:cfval}
+tests both against paired simulation branches, and the outcome of that test
+determines how the module is used.
+
+\subsection{Carbon-constrained optimisation and training}
+\label{sec:training}
+
+The Lagrangian form of \eqref{eq:objective} is
+\begin{equation}
+r_t=-\tilde E_t-\lambda\,\tilde C^{time}_t-\mu\,\tilde C^{queue}_t,
+\label{eq:lagrangian}
+\end{equation}
+where $\tilde E$, $\tilde C^{time}$ and $\tilde C^{queue}$ are normalised
+emission, efficiency-violation and queue-overflow terms, and $\lambda,\mu$ are
+multipliers updated on the episode level. Equation~\eqref{eq:lagrangian} is a soft
+constraint during training; the hard constraints (minimum green, yellow, conflict
+and starvation) are enforced by the action mask at execution time and are never
+learned. We consequently do not claim that every episode satisfies
+$\mathrm{TTT}\le(1+\varepsilon)\mathrm{TTT}_{\mathrm{ref}}$; the realised
+constraint violation is reported.
+
+Training proceeds in three stages. Stage A pre-trains the route and signal
+policies separately. Stage B trains them jointly with a shared reward to obtain a
+stable baseline. Stage C activates behaviour-aware observations, the
+multi-timescale return of \eqref{eq:smdp} and the counterfactual term, which is
+mixed into the advantage with weight $\beta_{cf}$ after a warm-up of
+$w_{cf}$ episodes. The mixing weight is a stability parameter, not a free
+tuning knob for performance: \cref{sec:exp:cf} reports that
+$\beta_{cf}=0.5$ destabilised training and that the reported configuration uses
+$\beta_{cf}=0.25$.

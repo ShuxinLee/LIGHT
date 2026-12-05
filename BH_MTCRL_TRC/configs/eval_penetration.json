@@ -1,0 +1,177 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": false,
+ "test_seeds": [
+  0,
+  1,
+  2
+ ],
+ "out_dir": "results/eval/penetration",
+ "methods": [
+  {
+   "label": "BH_p000",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.0
+   }
+  },
+  {
+   "label": "MPEco_p000",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.0
+   }
+  },
+  {
+   "label": "Fixed_p000",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.0
+   }
+  },
+  {
+   "label": "BH_p010",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p010",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.1
+   }
+  },
+  {
+   "label": "Fixed_p010",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.1
+   }
+  },
+  {
+   "label": "BH_p020",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.2
+   }
+  },
+  {
+   "label": "MPEco_p020",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.2
+   }
+  },
+  {
+   "label": "Fixed_p020",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.2
+   }
+  },
+  {
+   "label": "BH_p030",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p030",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.3
+   }
+  },
+  {
+   "label": "Fixed_p030",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.3
+   }
+  },
+  {
+   "label": "BH_p050",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p050",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.5
+   }
+  },
+  {
+   "label": "Fixed_p050",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.5
+   }
+  },
+  {
+   "label": "BH_p070",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.7
+   }
+  },
+  {
+   "label": "MPEco_p070",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.7
+   }
+  },
+  {
+   "label": "Fixed_p070",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 0.7
+   }
+  },
+  {
+   "label": "BH_p100",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 1.0
+   }
+  },
+  {
+   "label": "MPEco_p100",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 1.0
+   }
+  },
+  {
+   "label": "Fixed_p100",
+   "algo": "fixed_time",
+   "overrides": {
+    "p_av": 1.0
+   }
+  }
+ ]
+}

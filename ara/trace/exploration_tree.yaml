@@ -1,0 +1,1263 @@
+tree:
+  - id: N01
+    type: question
+    title: Redesign the behavior-aware model after modest control benefits
+    provenance: user
+    timestamp: '2026-09-05'
+    description: Continue model redesign without manufacturing the requested ten-percent improvement.
+    children:
+      - id: N02
+        type: decision
+        title: H18 behavior-conditioned action-wise queue prediction
+        provenance: ai-suggested
+        timestamp: '2026-09-05'
+        choice: Separate supervised net-queue prediction from PPO gradients and add bounded phase bias.
+        alternatives:
+          - Continue the unexecuted H17 phase-behavior residual screen
+          - Retune old latent concatenation or gating
+        evidence: Existing findings and user request; architecture choice has not been explicitly user-confirmed.
+        children:
+          - id: N03
+            type: experiment
+            title: Four bounded smoke runs and implementation regression
+            provenance: ai-executed
+            timestamp: '2026-09-05'
+            result: 4 smoke runs completed; 26 H18 and 224 selected total tests pass; effectiveness untested.
+            evidence: [C02, 'evidence/README.md']
+          - id: N04
+            type: decision
+            title: Keep formal training locked pending predictive and metric gates
+            provenance: ai-suggested
+            timestamp: '2026-09-05'
+            choice: Repair historical endpoint provenance and freeze held-out prediction checks before screening.
+            alternatives: [Launch a new long batch immediately]
+            evidence: C01 is untested; old 7F extraction remains a blocker; smoke is not effectiveness evidence.
+            children:
+              - id: N05
+                type: experiment
+                title: Versioned final-test source repair
+                provenance: ai-executed
+                timestamp: '2026-09-06'
+                result: 18 7F and 45 7G-D rows re-read; 18 and nine changed; three repeated-execution caveats; 57 original hashes unchanged.
+                evidence: [C03, 'evidence/README.md']
+              - id: N06
+                type: decision
+                title: Register a common held-out prediction gate before data collection
+                provenance: ai-suggested
+                timestamp: '2026-09-06'
+                choice: Trace-level held-out scoring with fixed data/model seeds and matched count/aligned/shuffled predictors.
+                alternatives: [Compare errors on each controller's different on-policy data]
+                evidence: C01 needs incremental predictive evidence; the collector and evaluator are not implemented yet.
+                children:
+                  - id: N07
+                    type: experiment
+                    title: Execute and independently replay the common predictive gate
+                    provenance: ai-executed
+                    timestamp: '2026-09-06'
+                    result: Six traces and nine fits complete; aligned-vs-count MSE gain 0.600989 percent and vs-shuffled -0.805412 percent; frozen gate FAIL.
+                    evidence: [C04, 'evidence/README.md']
+                    children:
+                      - id: N08
+                        type: experiment
+                        title: Inspect physical events and characterize the existing phase executor
+                        provenance: ai-executed
+                        timestamp: '2026-09-06'
+                        result: High collision-related/teleport counts in every trace; unchanged-method characterization reproduces yellow preparation bypass. No new simulator run for this characterization.
+                        evidence: [C05, 'evidence/README.md']
+                        children:
+                          - id: N09
+                            type: pivot
+                            title: Prioritize isolated simulator safety before new algorithm screening
+                            provenance: ai-suggested
+                            timestamp: '2026-09-06'
+                            from: H18 predictive gate to possible PPO screening
+                            to: S1 signal execution and simulation safety audit, not yet preregistered or launched
+                            trigger: Numerical gate failure and separate physical-validity defect; no long training or environment edits this session.
+
+  - id: N10
+    type: question
+    title: Redesign the behavior module on the improved neutral predictive backbone
+    provenance: user
+    timestamp: '2026-10-04'
+    description: >-
+      User notes neutral improvement over MaxPressure and worse behavior results.
+      Attachment error is a user hypothesis,not an established causal conclusion.
+      Operational H24 evidence remains in research-state/findings/research-log.
+    children:
+      - id: N11
+        type: decision
+        title: H25 ordered queue-prefix service with typed current arrivals
+        provenance: ai-suggested
+        timestamp: '2026-10-04'
+        choice: >-
+          Freeze FIFO style-mass service and shadow prediction before candidate
+          control. Preserve neutral planner/actions/reward/routes and all16 nodes.
+        alternatives: [Run the old failed behavioral controller longer, Increase feature or architecture complexity]
+        evidence: experiments/h25-prefix-behavior-service/protocol_v1.md
+        children:
+          - id: N12
+            type: experiment
+            title: H25 engineering and fresh shadow prediction
+            provenance: ai-executed
+            timestamp: '2026-10-04'
+            result: >-
+              29 tests and2 smoke runs PASS. Two fresh neutral-acting trajectories
+              retain1929 eligible service intervals. Prefix service MAE0.748238
+              vs neutral0.680803,worse9.905257%;physical queue MAE also worse.
+              Independent audit1867 checks plus41 post-run checks PASS.
+            evidence: [C06, C07, 'outputs/behavior_signal_summary/dbh_h25/h25_summary_report.md']
+            children:
+              - id: N13
+                type: dead_end
+                title: Close Prefix-BH-NMPC v1 at its frozen prediction gate
+                provenance: ai-executed
+                timestamp: '2026-10-04'
+                hypothesis: Ordered composition improves next10s predictive adequacy.
+                failure_mode: Both heldout seeds had worse service and queue prediction despite correct engineering.
+                lesson: >-
+                  Predictive parameter applicability must be demonstrated before
+                  control screening;do not confuse correct wiring with benefit.
+                  Retire1611/1612 and do not run conditional1621-1623 for this v1.
+                children:
+                  - id: N14
+                    type: question
+                    title: Validate service parameter applicability before a new correction
+                    provenance: user
+                    timestamp: '2026-10-04'
+                    description: Do not substitute increasing module complexity for parameter evidence.
+                    children:
+                      - id: N15
+                        type: experiment
+                        title: H26 calibration and independent parameter-transfer validation
+                        provenance: ai-executed
+                        timestamp: '2026-10-04'
+                        result: >-
+                          Smoke1630 and four fresh neutral-acting trajectories completed.
+                          Calibrate1631/1632 once;holdout1633/1634 headway MAE gain
+                          7.559992%,servedcount MAE gain1.604598%,below frozen5%.
+                          Independent798 and postrun125 checks PASS;22tests PASS.
+                        evidence: [C08, C09, 'outputs/behavior_signal_summary/dbh_h26/h26_summary_report.md']
+                        children:
+                          - id: N16
+                            type: dead_end
+                            title: Close direct median-table transfer H26 v1
+                            provenance: ai-executed
+                            timestamp: '2026-10-04'
+                            hypothesis: Current calibrated style medians improve heldout discharge counts enough to design a correction.
+                            failure_mode: Event fit improves but next10s count gain misses gate;original table predicts counts better.
+                            lesson: Observed first-crossing latency is not automatically fluid startup loss;no correction or control authorization.
+                            children:
+                              - id: N17
+                                type: question
+                                title: Clarify startup clock and service rate before minimal correction
+                                provenance: user
+                                timestamp: '2026-10-04'
+                                description: User adopts measurement semantics first,not added complexity.
+                                children:
+                                  - id: N18
+                                    type: experiment
+                                    title: Characterize unchanged executor and fluid service algebra
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-04'
+                                    result: >-
+                                      Actual executor fixture applies green3.0s,old observer3.5s.
+                                      Actual fluid rollout gives time to mass1=ell+h,not ell.
+                                      25tests/7audit checks PASS;zero newtraffic simulations.
+                                    evidence: [C10, 'outputs/behavior_signal_summary/dbh_h27/source_semantics_audit_recovery1.json']
+                                  - id: N19
+                                    type: decision
+                                    title: Freeze read-only H27 measurement and defer below quota threshold
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-04'
+                                    choice: Fresh smoke1640 thenmeasurement1641/1642 await quota>=15%;current-thread heartbeatdbh resumes without batch confirmation.
+                                    evidence: experiments/h27-service-clock-identifiability/protocol_v1.md
+                                    children:
+                                      - id: N20
+                                        type: experiment
+                                        title: Actual command-clock front-queue measurement completed
+                                        provenance: ai-executed
+                                        timestamp: '2026-10-04'
+                                        also_depends_on: [N18]
+                                        result: >-
+                                          32tests,smoke1640 and two1800s measurements1641/1642PASS.
+                                          Independent5781039checksPASS,5985firstdischarges,
+                                          firstlatency median1.0s acrossstyles,oldobserverlag0.5s.
+                                          All16 neutral nodes unchanged,collision0,teleport0,fit0.
+                                        evidence: [C11, 'outputs/behavior_signal_summary/dbh_h27/h27_service_clock_identifiability_report.md']
+                                        children:
+                                          - id: N21
+                                            type: dead_end
+                                            title: Homogeneous-style fluid service intercept remains unidentified
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-04'
+                                            hypothesis: Frozen six-vehicle pure-style coverage can identify descriptive style intercepts.
+                                            failure_mode: Same-style prefixcounts5Calm/0Neutral/2Aggressive fail required10perstyle.
+                                            lesson: Keep negative diagnostics and insufficient coverage;do notfit a startuptriplet or rerunseeds.
+                                            evidence: [C12]
+                                            children:
+                                              - id: N22
+                                                type: question
+                                                title: Test common first latency plus minimal style headways on fresh data
+                                                provenance: ai-suggested
+                                                timestamp: '2026-10-04'
+                                                description: >-
+                                                  H28 prospectively registers shadow initial-prefix count,
+                                                  oneversusthree followerheadways,1671/1672fit and1673/1674holdout.
+                                                  No startup-style fit,complexarchitecture or livecontrolchange.
+                                                evidence: [C13, 'experiments/h28-shared-startup-prefix-count/protocol_v1.md']
+                                                children:
+                                                  - id: N23
+                                                    type: experiment
+                                                    title: H28 fresh one-fit causal prefix-count validation
+                                                    provenance: ai-executed
+                                                    timestamp: '2026-10-04'
+                                                    result: >-
+                                                      56testsPASS,fivefreshneutraltrajectoriescompleted.
+                                                      Sharedtau1.0,pooledh2.0,styleh2.0/2.0/1.5.
+                                                      HoldoutcountMAE0.653687586->0.673843335,
+                                                      gain-3.083392%,bothseedsworse,coverage/safetyPASS.
+                                                      Independentraw11677663/causal276542checksPASS.
+                                                    evidence: [C14, 'outputs/behavior_signal_summary/dbh_h28/h28_summary_report.md']
+                                                    children:
+                                                      - id: N24
+                                                        type: dead_end
+                                                        title: Close shared-startup style-headway transfer H28 v1
+                                                        provenance: ai-executed
+                                                        timestamp: '2026-10-04'
+                                                        hypothesis: Common latency andstyle headways improve count enough for further validation.
+                                                        failure_mode: Frozen5percent andpositive-both-seeds gatesfail despite adequate coverage;44changesallworse.
+                                                        lesson: Conditional faster followergap doesnot establish count/controlvalue;retire1673/1674,no newfit/module.
+                                                        evidence: [C14]
+                                                        children:
+                                                          - id: N25
+                                                            type: decision
+                                                            title: Stop bounded branch and pause existing heartbeat
+                                                            provenance: ai-executed
+                                                            timestamp: '2026-10-04'
+                                                            choice: Execute user-authorized failurestoprule;no evidenced nextregistered candidate,dbhPAUSED,no duplicateautomation.
+                                                            alternatives: [do_not_tune_failed_holdout, do_not_blind_sweep_modules, do_not_claim_final_success]
+                                                            evidence: outputs/behavior_signal_summary/dbh_h28/h28_negative_evidence_stop_report.md
+  - id: N26
+    type: question
+    title: Redesign algorithm rather than extend repeated service-transfer failures
+    provenance: user
+    timestamp: '2026-10-04'
+    also_depends_on: [N25]
+    description: Human requests a genuinely different algorithm direction;closed outcomes remain negative evidence.
+    children:
+      - id: N27
+        type: question
+        title: Shared movement-competitive Double-DQN with optional conditional behavior kinematics
+        provenance: ai-suggested
+        timestamp: '2026-10-04'
+        description: No fixed startup/headway calibration or PPO-logit prior;compare existing permitted phases using pooled pressure and moving demand.
+        evidence: [C16, 'experiments/h29-movement-competitive-ddqn/design_v1.md']
+        children:
+          - id: N28
+            type: experiment
+            title: H29 synthetic architecture tests, not traffic-control experiments
+            provenance: ai-executed
+            timestamp: '2026-10-04'
+            result: Nineteen tests PASS;eacharm2222parameters;initialneutrality,gradientisolation,phaseorder,padding;zero simulations.
+            evidence: [C15, 'experiments/h29-movement-competitive-ddqn/implementation_check_v1.md']
+            children:
+              - id: N29
+                type: decision
+                title: Defer real integration below quota threshold and resume same automation
+                provenance: ai-executed
+                timestamp: '2026-10-04'
+                choice: Sharedshort10pct;dbhACTIVE on newbounded engineering task every180min,sourceintegration and separately frozen smoke before training.
+                evidence: research-state.yaml
+                children:
+                  - id: N30
+                    type: experiment
+                    title: H29B actual updates expose physical-lane attribution gate failure
+                    provenance: ai-executed
+                    timestamp: '2026-10-04'
+                    result: >-
+                      Original1810 arms fail before replay; recovery1 completes27updates
+                      each but physical-lane coverage78.4713/81.7568pct fails frozen95pct.
+                      All7652 disagreement snapshots audit as same-edge native intention.
+                      Failed logs and source snapshots retained; no gate relabeling.
+                    evidence: [C17, 'outputs/behavior_signal_summary/dbh_h29/runtime_smoke_v1_recovery1/independent_audit.json']
+                    children:
+                      - id: N31
+                        type: question
+                        title: Prospectively represent observable current movement intention
+                        provenance: ai-suggested
+                        timestamp: '2026-10-04'
+                        description: >-
+                          Use only first current TLS pair on same incoming edge with
+                          physical kinematics retained; do not call it future turn truth.
+                          Fresh1811 protocol changes representation, not1810 gate.
+                        evidence: experiments/h29-movement-competitive-ddqn/protocol_intended_movement_smoke_v1.md
+                        children:
+                          - id: N32
+                            type: experiment
+                            title: H29C paired real update smoke passes independent engineering checks
+                            provenance: ai-executed
+                            timestamp: '2026-10-04'
+                            result: >-
+                              Two arms complete300s train/300s test with480transitions,
+                              27updates each, zeroevalupdates.209checksPASS, no safety,
+                              phase, route/type errors; identical initialization.
+                              No control-performance conclusion authorized.
+                            evidence: [C18, 'outputs/behavior_signal_summary/dbh_h29/intended_movement_smoke_v1/independent_audit.json']
+                            children:
+                              - id: N33
+                                type: question
+                                title: Establish temporal reward fairness and native baseline harness
+                                provenance: ai-suggested
+                                timestamp: '2026-10-04T18:40'
+                                description: >-
+                                  Native PPO uses20tickmean, smoke usedendpoint. Preserve
+                                  engineering outcome but do notpromote checkpoints.
+                                  Four accumulatorfixturesPASS; register fresh1812fivearm
+                                  preflight with native PPO1024rollout, actual config/hash
+                                  freeze before live execution. No50/200ep screen yet.
+                                evidence: [C19, 'experiments/h29-movement-competitive-ddqn/protocol_matched_baseline_harness_v1.md']
+                                children:
+                                  - id: N34
+                                    type: experiment
+                                    title: H29D five-arm native temporal baseline engineering passes
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-04T19:35'
+                                    result: >-
+                                      Five1812 runs complete,416rawchecksPASS,per-tickandmean
+                                      rewarderror0,metrics<=2.78e-16,no safety/route/typeerrors.
+                                      Native1024PPO softwarefixture64steps/network;realpreflight
+                                      PPO0updates expected. No comparative efficacy inferred.
+                                    evidence: [C20, 'outputs/behavior_signal_summary/dbh_h29/h29d_preflight_summary.md']
+                                    children:
+                                      - id: N35
+                                        type: question
+                                        title: Separate small DDQN backbone gains from conditional style increments
+                                        provenance: ai-suggested
+                                        timestamp: '2026-10-04T19:35'
+                                        description: >-
+                                          Prospectively register50ep pairedscreen1821-23,
+                                          endpoint1921-23,fivearms,max2,2pctexternal and1pct
+                                          matchedincrement gates,noheldoutrescueor200epyet.
+                                        evidence: [C21, 'experiments/h29-movement-competitive-ddqn/protocol_bounded_screen_v1.md']
+                                        children:
+                                          - id: N36
+                                            type: experiment
+                                            title: H29E frozen screen running with retained early safety failures
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-04T20:08'
+                                            result: >-
+                                              All49testsPASS,112source/inputand2libraryhashesfrozen;
+                                              15runs,2active/13pending,endpointnotyetavailable.
+                                              PPOfirstnative1024rolloutupdates16nodes,APC1288steps.
+                                              Completed6PPO/7APCepisodeslog224/10teleports,0collisions;
+                                              safetygateunchanged,nointerimperformancepromotion.
+                                            evidence: [C21, 'outputs/behavior_signal_summary/dbh_h29/h29e_monitor_latest.md']
+                                            children:
+                                              - id: N37
+                                                type: experiment
+                                                title: H29E read-only failure review and separate closure verification
+                                                provenance: ai-executed
+                                                timestamp: '2026-10-05T02:13'
+                                                result: >-
+                                                  Fourteen complete tasks and one failed BH task remain.
+                                                  Original audit1251PASS/four expected incompletenessFAIL;
+                                                  partial51PASS; secondary7461PASS; fourteen unitfixturesPASS.
+                                                  Frozen112inputs/twolibraries remain unchanged.
+                                                  Failedraw has37full episodes plus one10sdecision,
+                                                  133220ticks,6661decisions,6658updates; no test1923.
+                                                  Record integrity is not full-batch engineering or efficacy.
+                                                evidence: [C22, 'outputs/behavior_signal_summary/dbh_h29/h29e_closure_report.md']
+                                                children:
+                                                  - id: N38
+                                                    type: dead_end
+                                                    title: Registered H29E candidate fails necessary safety and behavior gates
+                                                    provenance: ai-executed
+                                                    timestamp: '2026-10-05T02:13'
+                                                    hypothesis: Matched movement-competition DDQN and style conditions pass frozen control gates.
+                                                    failure_mode: >-
+                                                      Both Q arms have nonzero teleports. APC against safe
+                                                      neutral N-MPC has queuegain11.889489pct but delaygain
+                                                      minus10.662194pct. Both observed BH queue gains are
+                                                      negative; missing third cannot rescue required two wins.
+                                                      BH engineering PermissionError has unknown external cause.
+                                                    lesson: >-
+                                                      Preserve unsafe and missing outcomes; skeleton gains
+                                                      are not behavior gains. Do not repair an already
+                                                      ineligible method by relaxing safety or scanning seeds.
+                                                      This closure is scoped, not a universal no-behavior-effect claim.
+                                                    evidence: [C16, C22]
+                                                    children:
+                                                      - id: N39
+                                                        type: decision
+                                                        title: Execute predefined bounded stop and pause existing dbh automation
+                                                        provenance: ai-executed
+                                                        timestamp: '2026-10-05T02:13'
+                                                        choice: Closed H29E v1; paused the same dbh automation; no new simulation.
+                                                        alternatives:
+                                                          - Rejected resuming missing third merely to complete an already disqualified candidate.
+                                                          - Rejected confirmation or formal training without a passing screen.
+                                                          - Rejected blind architecture scans without new independent mechanism evidence.
+                                                        evidence: [C22, 'research-state.yaml', 'outputs/behavior_signal_summary/dbh_h29/h29e_closure_report.md']
+
+  - id: N40
+    type: pivot
+    title: Human requests algorithm redesign after bounded H29 closure
+    provenance: user
+    timestamp: '2026-10-06'
+    also_depends_on: [N39]
+    from: Closed H29 direct movement-competition Q candidate.
+    to: New algorithm design under unchanged signal-only and evidence boundaries.
+    trigger: User explicitly requests algorithm redesign; this is not authorization to rerun closed batches.
+    children:
+      - id: N41
+        type: question
+        title: Can reference-relative joint response modeling isolate useful behavior increments
+        provenance: ai-suggested
+        timestamp: '2026-10-06T01:21'
+        description: >-
+          Design RPD-MPC/BH-RPD-MPC with a shared small ridge response model,
+          optional style residual and full-network queue/delay/native-cost
+          abstention. Neutral N-MPC is a reference candidate, not globally best.
+          Independent predictive and action-value gates precede any control claim.
+        evidence: [C23, 'experiments/h30-reference-pareto-dynamics/design_v1.md']
+        children:
+          - id: N42
+            type: experiment
+            title: H30A source-only algebra and preservation fixtures pass
+            provenance: ai-executed
+            timestamp: '2026-10-06T01:21'
+            result: >-
+              Forty-four new fixtures and seventy-seven selected regression
+              fixtures PASS. Sixteen H30 hashes and112 historical artifacts
+              plus two library hashes match. No SUMO or policy optimization.
+              Initial read-only hash helper failed under Python3.10; compatible
+              SHA256 helper then passed without changing experimental files.
+            evidence: [C24, 'outputs/behavior_signal_summary/dbh_h30/architecture_v1/decision.json']
+            children:
+              - id: N43
+                type: decision
+                title: Correct joint support prospectively and resume only new bounded H30 work
+                provenance: ai-executed
+                timestamp: '2026-10-06T01:27'
+                choice: >-
+                  Preserve frozen v1; add pre-data validation v2 requiring joint
+                  intervention cardinalities1/2/4/8/16 and context support.
+                  Bind unchanged node-sum queue and native delay algebra before
+                  live collection. Resume the same dbh monitor ACTIVE at30min
+                  for source replay work and separately registered fresh smoke.
+                alternatives:
+                  - Rejected extrapolating single-node labels to arbitrary joint plans.
+                  - Rejected claiming equal fitted capacity from equal allocated slots.
+                  - Rejected starting unregistered traffic or reopening H29.
+                evidence: [C23, C24, 'experiments/h30-reference-pareto-dynamics/validation_plan_v2.md', 'outputs/behavior_signal_summary/dbh_h30/h30a_architecture_report.md']
+                children:
+                  - id: N44
+                    type: experiment
+                    title: Fresh registered H30B causal features and exact identity-replay smoke
+                    provenance: ai-executed
+                    timestamp: '2026-10-06T02:09'
+                    result: >-
+                      Combined82softwarefixtures PASS before live run;31inputs
+                      and3native library hashes frozen. Fresh30100 source300s
+                      collected first, then two10sreference-only replay branches
+                      at30snapshots. No intervention, predictor fit or training.
+                      Actual732of1800ticks,36of90intervals; safety stop at36.0s
+                      replay_a, two colliding IDs and one teleport-start ID.
+                    evidence: [C25, 'outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/registration.json']
+                    children:
+                      - id: N45
+                        type: experiment
+                        title: Independently rebuild preserved failure without another simulator run
+                        provenance: ai-executed
+                        timestamp: '2026-10-06T02:17'
+                        result: >-
+                          Original audit18022PASS/598FAIL remains engineering
+                          incomplete. New seven fixtures and3247secondary checks
+                          PASS reproduce538pair component mismatches, zero
+                          original-source collision/teleport, native metrics,
+                          reward intervals and frozen input/output hashes.
+                          Specific internal serialization cause UNKNOWN.
+                          Negative evidence verification is not physical PASS.
+                        evidence: [C25, 'outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/failure_closure_v1/closure_verification.json']
+                        children:
+                          - id: N46
+                            type: dead_end
+                            title: Registered paired-label mechanism fails exact physical replay gate
+                            provenance: ai-executed
+                            timestamp: '2026-10-06T02:17'
+                            hypothesis: Saved engine RNG plus Python caches and clocks restore physically identical reference branches.
+                            failure_mode: >-
+                              Acceleration/speed divergence from window0tick1,
+                              rebuilt metric/cache differences and later replay
+                              collision/teleport. Original source was collected
+                              uninterrupted and remained recorded-safe.
+                            lesson: >-
+                              Snapshot presence and correct arithmetic do not
+                              imply counterfactual label validity. Close this
+                              mechanism, not infer that behavior effects are
+                              absent or a model has failed an efficacy test.
+                            evidence: [C25]
+                            children:
+                              - id: N47
+                                type: decision
+                                title: Execute registered H30B stop and pause same automation
+                                provenance: ai-executed
+                                timestamp: '2026-10-06T02:18'
+                                choice: >-
+                                  Preserve originals and secondary audit;
+                                  pause existing dbh with same thread/schedule.
+                                  No H30C or later stage, retry or new simulation.
+                                alternatives:
+                                  - Rejected quietly replacing failed paired labels with unpaired data.
+                                  - Rejected weakening safety or identity gates after seeing failure.
+                                  - Rejected inferring behavioral inefficacy or dual10pct control success.
+                                evidence: [C25, 'research-state.yaml', 'outputs/behavior_signal_summary/dbh_h30/h30b_closure_report.md']
+  - id: N48
+    type: pivot
+    title: Human requests another redesign after H30B engineering closure
+    provenance: user
+    timestamp: '2026-10-06'
+    also_depends_on: [N47]
+    from: Closed H30 snapshot-paired response collector.
+    to: New bounded algorithm design; old batches remain closed.
+    trigger: Human explicitly says to redesign algorithm, not rerun old failures.
+    children:
+      - id: N49
+        type: question
+        title: Can reference imitation and separate cost-constrained policy learning avoid metric trade-offs
+        provenance: ai-suggested
+        timestamp: '2026-10-06T05:03'
+        description: >-
+          Select small R-CVPO/BH-R-CVPO, borrowing discrete E-step/supervised
+          M-step structure from ICML2022 CVPO. Separate actor/critic trunks,
+          tiny optional style heads, unchanged native reward, queue/delay costs.
+          No snapshot oracle, service fit, DDQN maximum or PPO-logit residual.
+        evidence: [C26, 'experiments/h31-reference-constrained-variational/design_v1.md']
+        children:
+          - id: N50
+            type: experiment
+            title: Original software fixtures pass but independent numeric boundary example fails
+            provenance: ai-executed
+            timestamp: '2026-10-06T05:06'
+            result: >-
+              Thirty-seven source tests and164 protected checks pass; original
+              independent review231PASS/1FAIL preserves a target-existence
+              failure on numeric seed31001 fixture1. Dual premature convergence
+              correctly abstains, though independent primal optimum exists.
+            evidence: [C27, 'outputs/behavior_signal_summary/dbh_h31/architecture_review_v1/independent_review.json']
+            children:
+              - id: N51
+                type: experiment
+                title: Certified inactive-KL repair resolves eight originals but added duplicate case fails
+                provenance: ai-executed
+                timestamp: '2026-10-06T05:13'
+                result: >-
+                  Separate recovery1 reward-LP primal/dual certificate preserves
+                  cost/KL/gap gates. All original eight examples pass independent
+                  review, but46/47source tests pass; a duplicate-state extreme LP
+                  exceedsKL and correctly abstains. Review284/2 retains software
+                  accounting failure; original source/negative records untouched.
+                evidence: [C27, 'outputs/behavior_signal_summary/dbh_h31/numerical_recovery1/decision.json']
+                children:
+                  - id: N52
+                    type: experiment
+                    title: Exact identical-estimate ties pass final bounded software and independent review
+                    provenance: ai-executed
+                    timestamp: '2026-10-06T05:16'
+                    result: >-
+                      Recovery2 ties only exact anchor/reward/two-cost rows,
+                      sums weights and rebuilds expanded certificates. Jensen
+                      convexity preserves the objective without weaker gates.
+                      Same47assertions plus3tie assertions PASS50/50;345independent
+                      checks and216protected checks PASS. No traffic collected.
+                    evidence: [C27, 'outputs/behavior_signal_summary/dbh_h31/numerical_recovery2_review/independent_review.json']
+                    children:
+                      - id: N53
+                        type: decision
+                        title: Resume same automation for gated H31B actual integration only
+                        provenance: ai-executed
+                        timestamp: '2026-10-06'
+                        choice: >-
+                          Record prototype PASS and all failures; update same
+                          dbh/thread/30min schedule ACTIVE for causal live
+                          features, imitation, native reward and return-support
+                          harness. Require actual registration before traffic,
+                          not direct50/200ep or a claimed10percent solution.
+                        alternatives:
+                          - Rejected claiming algebra tests establish physical safety.
+                          - Rejected reopening H30 or using reserved/retired data.
+                          - Rejected attributing backbone gains to optional behavior.
+                        evidence: [C26, C27, 'research-state.yaml', 'outputs/behavior_signal_summary/dbh_h31/h31a_redesign_report.md']
+                        children:
+                          - id: N54
+                            type: experiment
+                            title: Fresh31100 reference-only current-feature and native-reward probe
+                            provenance: ai-executed
+                            timestamp: '2026-10-06T06:02'
+                            result: >-
+                              Single300s continuous all16 probe completed600ticks,
+                              30decisions;72source tests and174216raw independent
+                              checks PASS. Zero safety/route/type errors, intent
+                              coverage1.0, unchanged432-model weights,updates0.
+                              590negative local speed-loss delay observations;
+                              no teacher fit or learner/control efficacy result.
+                            evidence: [C28, 'outputs/behavior_signal_summary/dbh_h31/h31b1_current_feature_report.md']
+                            children:
+                              - id: N55
+                                type: decision
+                                title: Preserve signed delay rather than clip labels or modify metrics
+                                provenance: ai-suggested
+                                timestamp: '2026-10-06T06:13'
+                                choice: >-
+                                  Register linear signed-delay return head,
+                                  unchanged queue head and exact equal sampled
+                                  cost/bound translation; same432slots and all
+                                  cost/KL/gap gates. Validate software before fit.
+                                alternatives:
+                                  - Rejected silently clipping negative node delays.
+                                  - Rejected assuming positive network means justify nonnegative per-node targets.
+                                  - Rejected fitted physical speed bounds or shifted reward.
+                                evidence: [C28, 'experiments/h31-reference-constrained-variational/protocol_signed_returns_v1.md']
+                                children:
+                                  - id: N56
+                                    type: experiment
+                                    title: Signed interface27of30PASS with preserved dtype guard errors
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-06T06:15'
+                                    result: >-
+                                      Three double-vs-defaultfloat scalar checks
+                                      error before optimizer mutation; original
+                                      source/log/protocol frozen, no traffic.
+                                    evidence: [C29, 'outputs/behavior_signal_summary/dbh_h31/signed_returns_v1/decision.json']
+                                    children:
+                                      - id: N57
+                                        type: experiment
+                                        title: Versioned dtype fix cannot test due subprocess MKL import error
+                                        provenance: ai-executed
+                                        timestamp: '2026-10-06T06:18'
+                                        result: >-
+                                          New helper changes one scalar dtype;
+                                          fresh process aborts BEFORE fixtures
+                                          with MKL/libgomp error. Preserve failure,
+                                          not a traffic method failure or30PASS.
+                                        evidence: [C29, 'outputs/behavior_signal_summary/dbh_h31/signed_returns_recovery1/software_tests.log']
+                                        children:
+                                          - id: N58
+                                            type: experiment
+                                            title: Numpy-first entry passes same signed tests and independent primal audit
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-06T06:19'
+                                            result: >-
+                                              SAME30assertions,72regressions,
+                                              170independent signed primal/target/
+                                              nonemptyrollback checks PASS;
+                                              440protected hashes unchanged.
+                                              No numerical multistart/gate tuning,
+                                              dependency change or traffic fit.
+                                            evidence: [C29, 'outputs/behavior_signal_summary/dbh_h31/signed_returns_import_recovery2/independent_review.json']
+                                            children:
+                                              - id: N59
+                                                type: decision
+                                                title: Same monitor advances concrete teacher integration, not long training
+                                                provenance: ai-executed
+                                                timestamp: '2026-10-06T06:24'
+                                                choice: >-
+                                                  Keep dbh ACTIVE same30min/thread
+                                                  for fresh teacher31101/31102
+                                                  registration/collection/BC/
+                                                  return-support integration.
+                                                  No repeat31100, unsupported
+                                                  E-step or direct50/200ep.
+                                                alternatives:
+                                                  - Rejected treating softwarePASS as validated real critic.
+                                                  - Rejected reopening closed batches or retired data.
+                                                  - Rejected claiming reference probe demonstrates behavioral gain.
+                                                evidence: [C28, C29, 'research-state.yaml']
+                                                children:
+                                                  - id: N60
+                                                    type: experiment
+                                                    title: Freeze fresh teacher collection and passive warmstart before data
+                                                    provenance: ai-executed
+                                                    timestamp: '2026-10-06T06:47'
+                                                    result: >-
+                                                      116software fixtures PASS;141source/input hashes and487protected.
+                                                      Exactly31101/31102 each1800s/all16/max2; both raw safety gates must
+                                                      pass before a single passive neutral/behavior/permutation fit.
+                                                    evidence: [C30, 'experiments/h31-reference-constrained-variational/protocol_teacher_collection_v1.md']
+                                                    children:
+                                                      - id: N61
+                                                        type: experiment
+                                                        title: Both fresh references stop on their first native teleport
+                                                        provenance: ai-executed
+                                                        timestamp: '2026-10-06T06:49'
+                                                        result: >-
+                                                          31101vehicle4.169 teleports1719.5s,3439ticks/171intervals;
+                                                          31102vehicle12.85 teleports1653s,3306ticks/165intervals.
+                                                          Both collision0/route-type0/updates0. Preserve partials and
+                                                          two FAILED statuses; no passivefit/student or replacementseed.
+                                                        evidence: [C30, 'outputs/behavior_signal_summary/dbh_h31/teacher_collection_v1/controller_result.json']
+                                                        children:
+                                                          - id: N62
+                                                            type: experiment
+                                                            title: Original raw and small independent review confirm negative receipts
+                                                            provenance: ai-executed
+                                                            timestamp: '2026-10-06T06:56'
+                                                            result: >-
+                                                              7524779/7149964 rawchecks PASS, exactly5FAIL each from
+                                                              incompleteness/budget/zero-teleport. Tail/native/accounting/hash
+                                                              review1980PASS/0FAIL,487protected, nativeintervalerror0.
+                                                              This confirms FAILURE, not a methodPASS or efficacy test.
+                                                            evidence: [C30, 'outputs/behavior_signal_summary/dbh_h31/teacher_collection_v1/failure_review_v1/independent_review.json']
+                                                            children:
+                                                              - id: N63
+                                                                type: dead_end
+                                                                title: Close registered reference-teacher direction and pause same monitor
+                                                                provenance: ai-executed
+                                                                timestamp: '2026-10-06T07:00'
+                                                                failure_mode: >-
+                                                                  Necessary reference safety fails on both new seeds; no
+                                                                  evidenced already-registered safe successor. No fit, E-step,
+                                                                  student31103, comparison, confirmation or formal result.
+                                                                lesson: >-
+                                                                  Short reference safety and sampled software constraints
+                                                                  do not certify fresh longer all16 control. The untrained
+                                                                  H31 policy was not tested ineffective; teleport cause unknown.
+                                                                  Retain failures, do not tune gates/seeds or blind-swap anchors.
+                                                                evidence: [C30, 'outputs/behavior_signal_summary/dbh_h31/h31b3_teacher_negative_evidence_report.md']
+  - id: N64
+    type: pivot
+    title: Human explicitly requests a new algorithm after bounded reference closure
+    provenance: user
+    timestamp: '2026-10-08T13:19'
+    also_depends_on: [N63]
+    description: >-
+      New human redesign authorization does not reopen old failures or reserved
+      datasets and does not assert a guaranteed10percent result.
+    children:
+      - id: N65
+        type: decision
+        title: Choose two-cost PPO updating and a training-only asymmetric critic
+        provenance: ai-suggested
+        timestamp: '2026-10-08T13:27'
+        choice: >-
+          PA-PPO/BH-PA-PPO, native-sized behavior-blind local actors, three value
+          heads, zero-init12x3 style value block, one common-gradient Adam
+          transaction with actual-displacement and sampled-loss rollback.
+        alternatives:
+          - Rejected another actor-side concat or gate without mechanism evidence.
+          - Rejected inherited unsafe-teacher or simulator-oracle prerequisites.
+          - Rejected a policy population or architecture sweep.
+        evidence: [C31, 'experiments/h32-pareto-asymmetric-ppo/literature_audit_v1.md']
+        children:
+          - id: N66
+            type: experiment
+            title: Frozen source-only H32A fixtures and independent arithmetic pass
+            provenance: ai-executed
+            timestamp: '2026-10-08T13:35'
+            result: >-
+              39fixturesPASS,1033independent checksPASS/0FAIL,280protected SHA
+              unchanged.37291nominal parameters/node,596656/all16 perarm.
+              Explicit signed GAE, grid minimum, real accepted/rejected Adam
+              and nonempty full optimizer rollback verified.0traffic ticks.
+            evidence: [C32, 'outputs/behavior_signal_summary/dbh_h32/architecture_v1/independent_review.json']
+            children:
+              - id: N67
+                type: decision
+                title: Resume existing monitor only for gated new native-runtime integration
+                provenance: ai-executed
+                timestamp: '2026-10-08T13:38'
+                choice: >-
+                  SAMEdbh ACTIVE with existing name/thread/30min followup.
+                  Implement/source-test H32B actual native all16 adapter;
+                  separately register actual new traffic budgets before any
+                  smoke. No old teacher retry or direct50/200ep authorization.
+                evidence: [C31, C32, 'research-state.yaml']
+                children:
+                  - id: N68
+                    type: experiment
+                    title: Preserve import and source-fixture failures before bounded correction
+                    provenance: ai-executed
+                    timestamp: '2026-10-08T06:31:11Z'
+                    result: >-
+                      Original process exits before tests because SUMO_HOME is absent.
+                      Environment-only recovery reaches66PASS/3errors; wrong handwritten
+                      signed-delay value and bit-unequal bulk endpoint evaluations are
+                      source-fixture faults, not traffic failures. Preserve both outputs.
+                    evidence: [C33, 'outputs/behavior_signal_summary/dbh_h32/rollout_import_recovery1/software.log']
+                    children:
+                      - id: N69
+                        type: experiment
+                        title: Same source assertions and independent native optimizer arithmetic pass
+                        provenance: ai-executed
+                        timestamp: '2026-10-08T06:35:39Z'
+                        result: >-
+                          Fixture generators only change; SAME69tests and2277independent
+                          checks PASS.306protected hashes unchanged. Source1024rows,
+                          four shuffles and64global attempts/commits verified; original
+                          native optimizer64steps/parameter. No traffic training.
+                        evidence: [C33, 'outputs/behavior_signal_summary/dbh_h32/rollout_fixture_recovery2/independent_review.json']
+                        children:
+                          - id: N70
+                            type: experiment
+                            title: Registered fresh native evaluation confirms actual dimensions and metrics
+                            provenance: ai-executed
+                            timestamp: '2026-10-08T06:46:52Z'
+                            result: >-
+                              Fresh32101/300s/600ticks/30decisions passes9configuration
+                              tests and174341independent raw checks. Actual nativeD16
+                              gives38315slots/node,613040/all16. Collision/teleport/
+                              phaseclock/route-type errors0;470negative local delays
+                              retained;0training updates. Not a control comparison.
+                            evidence: [C34, 'outputs/behavior_signal_summary/dbh_h32/native_probe_v1/independent_audit.json']
+                            children:
+                              - id: N71
+                                type: decision
+                                title: Continue genuine-update integration through the same bounded monitor
+                                provenance: ai-executed
+                                timestamp: '2026-10-08T06:50:37Z'
+                                choice: >-
+                                  SAMEdbh ACTIVE/name/thread/30min. Implement and source
+                                  test native/PA/BH/permutation real-update harness, then
+                                  separately freeze actual H32B3 registration. Current
+                                  B3 document is PLAN ONLY;32102 and all screen/formal
+                                  seeds unread, no immediate training authorization.
+                                alternatives:
+                                  - Reject treating69source fixtures or600evaluation ticks as control benefit.
+                                  - Reject repeating completed probes or modifying frozen source assertions.
+                                  - Reject directly launching50/200ep before genuine-update and safety gates.
+                                evidence: [C31, C33, C34, 'experiments/h32-pareto-asymmetric-ppo/plan_genuine_update_probe_v1.md']
+                                children:
+                                  - id: N72
+                                    type: experiment
+                                    title: Preserve genuine-update recording source failure before traffic
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-08T07:17:47Z'
+                                    result: >-
+                                      Original19/21PASS with1ERROR/1FAIL; legal queue-value
+                                      fixture and independent NumPy scalar carry reset faults.
+                                      Original learner tensor GAE was not faulty. No traffic.
+                                    evidence: [C35, 'outputs/behavior_signal_summary/dbh_h32/genuine_update_source_v1/software_result.json']
+                                    children:
+                                      - id: N73
+                                        type: experiment
+                                        title: Versioned scalar audit and legal queue fixture recovery passes
+                                        provenance: ai-executed
+                                        timestamp: '2026-10-08T07:22:41Z'
+                                        result: >-
+                                          SAME21assertions plus1forward witness22PASS and616
+                                          independent checksPASS. Model/guards/original frozen
+                                          sources unchanged; software evidence only.
+                                        evidence: [C35, 'outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_source_recovery1/independent_review.json']
+                                        children:
+                                          - id: N74
+                                            type: experiment
+                                            title: Actual four-arm initialization probe fails native teleport before update
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-08T07:27:43Z'
+                                            result: >-
+                                              Fresh32102 actual registration07:23:00Z/max2.
+                                              Native/PA/BH/permutation each2066ticks/103complete
+                                              intervals, same vehicle1.89 teleport at1033s,
+                                              zero optimizer updates. All103complete all16
+                                              action vectors match across arms. Four FAILED.
+                                            evidence: [C36, 'outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_recovery1/controller_result.json']
+                                            children:
+                                              - id: N75
+                                                type: experiment
+                                                title: Independently verify exact negative receipts and partial censoring
+                                                provenance: ai-executed
+                                                timestamp: '2026-10-08T07:30:39Z'
+                                                result: >-
+                                                  Original3363070PASS/20necessaryFAIL retained.
+                                                  Bounded84raw-tailticks/action receipts and
+                                                  hash/count arithmetic review2802PASS/0FAIL.
+                                                  Each arm1477current unfinished IDs; completed
+                                                  trips/TT partial summaries unavailable.
+                                                evidence: [C36, 'outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_recovery1/negative_receipt_review_v1/independent_review.json']
+                                                children:
+                                                  - id: N76
+                                                    type: dead_end
+                                                    title: Close unsafe initialization direction and pause same bounded monitor
+                                                    provenance: ai-executed
+                                                    timestamp: '2026-10-08T07:36:11Z'
+                                                    hypothesis: >-
+                                                      The registered initialization probe
+                                                      can safely reach one1024update round.
+                                                    failure_mode: >-
+                                                      Necessary native zero-teleport gate
+                                                      fails before any optimizer update.
+                                                      No evidenced registered successor.
+                                                    lesson: >-
+                                                      Untrained initialization safety failure
+                                                      does not refute C31 learned control or
+                                                      behavior benefit. Preserve failures,
+                                                      do not rerun/replace32102; SAMEdbhPAUSED
+                                                      confirmed. No screen/formal authorized.
+                                                    evidence: [C36, 'outputs/behavior_signal_summary/dbh_h32/h32b3_negative_evidence_stop_report.md']
+  - id: N77
+    type: pivot
+    title: Human requests redesign informed by accumulated failure mechanisms
+    provenance: user
+    timestamp: '2026-10-08'
+    from: Closed H32 preupdate initialization direction
+    to: New bounded algorithm design rather than an old batch retry
+    trigger: Human explicitly asks to redesign based on previous failures; exact message minute not recorded.
+    also_depends_on: [N76]
+    children:
+      - id: N78
+        type: decision
+        title: SD-PPO and minimal current queued-label urgency behavior ablation
+        provenance: ai-suggested
+        timestamp: '2026-10-08T15:53:53Z'
+        choice: >-
+          Shared physical service-deficit/receiving governor before sampling,
+          one native SchemeA PPO reward, zero-init current stopped-label
+          urgency actor input and common critic. No service table, oracle,
+          teacher or Pareto optimizer. Masked executed probabilities frozen.
+        alternatives:
+          - Do not retry H32 unsafe untrained trajectories or infer learned behavior failure.
+          - Do not add attention, a larger model or a pressure-logit/service prior without evidence.
+          - Do not credit common governor gains to the behavior module.
+        evidence: [C36, C37, 'experiments/h33-service-deficit-ppo/design_v1.md']
+        children:
+          - id: N79
+            type: experiment
+            title: Source-only probability and static topology tests pass
+            provenance: ai-executed
+            timestamp: '2026-10-08T15:54:08Z'
+            result: >-
+              33fixturesPASS and1674independent checksPASS/0FAIL,90protected,
+              9source and2library-file hashes unchanged.42629nominal/node,
+              682064all16.192static connections,64without protected-G.
+              No live simulation or traffic updates; source evidence only.
+            evidence: [C38, 'outputs/behavior_signal_summary/dbh_h33/architecture_v1/source_summary.json', 'outputs/behavior_signal_summary/dbh_h33/architecture_v1/independent_review.json']
+            children:
+              - id: N80
+                type: decision
+                title: Continue new causal interface implementation under the same bounded monitor
+                provenance: ai-executed
+                timestamp: '2026-10-08T15:58:05Z'
+                choice: >-
+                  SAMEdbh ACTIVE/name/thread/30min quiet checks confirmed.
+                  Source PASS allows causal telemetry implementation and a
+                  separate actual live registration only, not automatic
+                  simulation/training. Old batches/heldouts remain closed.
+                alternatives:
+                  - Reject treating a mask or source tests as physical safety or dual10percent.
+                  - Reject skipping infeasible permissive-only/blocked movements or dropping queue metrics.
+                  - Reject direct50/200ep before fresh live safety and genuine-update gates.
+                evidence: [C37, C38, 'outputs/behavior_signal_summary/dbh_h33/h33a_redesign_report.md']
+                children:
+                  - id: N81
+                    type: experiment
+                    title: Implement frozen causal source and independently verify its explicit arithmetic
+                    provenance: ai-executed
+                    timestamp: '2026-10-08T16:39:12Z'
+                    result: >-
+                      16fixtures/889independent checksPASS,101protected+6newsource
+                      hashes unchanged,10.170585903s total.0trafficupdates/ticks;
+                      native movement intent, actual via discharge, clocks and
+                      percentage occupancy semantics source-tested only.
+                    evidence: [C39, 'outputs/behavior_signal_summary/dbh_h33/causal_source_v1/source_result.json']
+                    children:
+                      - id: N82
+                        type: experiment
+                        title: Registered full-horizon untrained gate stops on permissive-only overdue movement
+                        provenance: ai-executed
+                        timestamp: '2026-10-08T17:02:40Z'
+                        result: >-
+                          Actual33101/all16/1800s registered before traffic,
+                          8configuration fixturesPASS.1820ticks/910s/91intervals
+                          then J7:9queue8/no-discharge136.5s/s-s-s-s no protectedG
+                          causes required infeasible stop.0updates,0native
+                          collision/teleport,4592actualvia events. Frozen
+                          streaming arithmetic/hash16298456scalar checksPASS,
+                          necessary initialization FAIL, not control efficacy.
+                        evidence: [C39, C40, 'outputs/behavior_signal_summary/dbh_h33/full_horizon_gate_v1/independent_audit.json']
+                        children:
+                          - id: N83
+                            type: dead_end
+                            title: Verify negative receipts, close protection-only governor and pause same monitor
+                            provenance: ai-executed
+                            timestamp: '2026-10-08T17:12:36Z'
+                            hypothesis: >-
+                              Registered native-action service governor can
+                              satisfy the full1800s initialization prerequisite.
+                            failure_mode: >-
+                              Protection-only overdue support is infeasible
+                              for the oldest queued permissive-only movement.
+                              Cumulative no-discharge independently910-773.5;
+                              259closure checksPASS.1451unfinished retained,
+                              no trained policy or BHincrement measured.
+                            lesson: >-
+                              Software/mask arithmetic is not native-domain
+                              feasibility. Do not skip queues, change gates,
+                              rerun33101 or infer all behavior effects absent.
+                              No registered evidenced successor; SAMEdbhPAUSED
+                              confirmed, reserved updates/screen/formal unread.
+                            evidence: [C40, 'outputs/behavior_signal_summary/dbh_h33/full_horizon_gate_v1/post_completion_review_v1.json', 'outputs/behavior_signal_summary/dbh_h33/h33b_negative_evidence_stop_report.md']
+                            children:
+                              - id: N84
+                                type: decision
+                                title: Human requests continuation after the bounded H33 stop
+                                provenance: user
+                                timestamp: '2026-10-09'
+                                timestamp_precision: session_date_only_exact_user_message_time_unavailable
+                                choice: Continue the unfinished research; not an explicit confirmation of a new topology hypothesis.
+                                alternatives:
+                                  - Keep the previous paused research state until continuation is requested.
+                                evidence: Human 2026-10-09 message requesting continuation.
+                                children:
+                                  - id: N85
+                                    type: question
+                                    title: Does a source-correct direct-signal domain remove an invalid protection requirement without hiding queues?
+                                    provenance: ai-suggested
+                                    timestamp: '2026-10-09T08:46:00Z'
+                                    description: >-
+                                      Map TLS to junction request indices, distinguish four-phase-invariant
+                                      native stop-before-permissive movements from direct signal levers.
+                                      Apply unchanged direct deadlines/dwell/receiving rules to direct links;
+                                      retain every invariant in clocks, metrics, features and explicit alarms.
+                                      No all-movement service guarantee, indirect-effect exclusion or added
+                                      neural module. Old H33 remains closed, not rescored as PASS.
+                                    children:
+                                      - id: N86
+                                        type: experiment
+                                        title: Freeze source-domain tests and verify independent native mapping
+                                        provenance: ai-executed
+                                        timestamp: '2026-10-09T08:46:47Z'
+                                        result: >-
+                                          20fixtures and2293independent checksPASS/0FAIL;192connections,
+                                          128direct and64invariant-permissive,0unsupported.0traffic/updates.
+                                        evidence: [C41, 'outputs/behavior_signal_summary/dbh_h34/source_domain_v1/independent_review.json']
+                                        children:
+                                          - id: N87
+                                            type: experiment
+                                            title: Fresh full-horizon untrained domain gate stops on native teleport
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-09T09:02:19Z'
+                                            result: >-
+                                              Separate34101all16/1800s registration before traffic,
+                                              10configuration fixturesPASS. Actual1658.5s/3317raw,
+                                              3316encoded,165fullintervals,1teleport12.102,0updates.
+                                              39530917scalar arithmetic/hash checksPASS/0FAIL,
+                                              native necessary safety/fullhorizon gateFAIL.
+                                            evidence: [C41, C42, 'outputs/behavior_signal_summary/dbh_h34/full_horizon_gate_v1/independent_audit.json']
+                                            children:
+                                              - id: N88
+                                                type: dead_end
+                                                title: Independently verify failure and close the untrained H34 initializer
+                                                provenance: ai-executed
+                                                timestamp: '2026-10-09T09:13:55Z'
+                                                hypothesis: H34 native actuation-domain correction is sufficient to pass the full1800s initialization safety prerequisite.
+                                                failure_mode: >-
+                                                  Native yield teleport12.102 at1658.5s violates zero-teleport.
+                                                  312closure checksPASS,2299completed/1969unfinished retained.
+                                                  J16green3age245s and other overdue J16:5red are a fairness
+                                                  witness, not a proved causal chain or validated new scheduler.
+                                                lesson: >-
+                                                  Correct native domain and audit arithmetic do not establish
+                                                  physical safety, trained policy efficacy or behavior benefit.
+                                                  No34101retry/34102update/screen; SAMEdbhPAUSED tool-confirmed.
+                                                evidence: [C42, 'outputs/behavior_signal_summary/dbh_h34/full_horizon_gate_v1/closure_crosscheck.json', 'outputs/behavior_signal_summary/dbh_h34/h34b_negative_evidence_stop_report.md']
+  - id: N89
+    type: pivot
+    title: Human redirects behavior use toward individual arrival and start-release timing
+    provenance: user
+    timestamp: '2026-10-12'
+    timestamp_precision: session_date_only_exact_user_message_time_unavailable
+    also_depends_on: [N88]
+    from: Aggregate style-state modules and failed untrained safety initializers.
+    to: Individual behavior/current trajectory to arrival and start-release prediction, then test signal efficiency.
+    trigger: Human explains reducing signal-time waste and authorizes executing the mechanism without forcing better results.
+    children:
+      - id: N90
+        type: decision
+        title: AI preregisters bounded current-vehicle prediction before control fitting
+        provenance: ai-suggested
+        timestamp: '2026-10-12'
+        choice: H35 physical23 plus optional3style matched HGB predictors, fixed10s current200m cohort, oncefit before new heldouts and label-permutation control.
+        alternatives:
+          - Add another complex neural module without proving predictive increment.
+          - Treat aggregate grid proportions as individual driver labels.
+        evidence: Human mechanism N89; native type parameters/trajectory API and original source semantics, not old holdout tuning.
+        children:
+          - id: N91
+            type: experiment
+            title: Preserve typed-boundary failure and unsafe collection, qualify one FixedTime measurement alternative
+            provenance: ai-executed
+            timestamp: '2026-10-12'
+            result: >-
+              Original35100 typedlayout AttributeError before0recordedticks preserved.
+              Local typed-boundary recovery onfresh35110 passes600ticks/958457checks.
+              NativeMP35101/02/03 eachteleport1; raw2899655/2394832/2951131checksPASS,
+              no fit/heldout. Separately registeredONE FixedTime30 measurement alternative
+              sixfresh runs completes18600ticks/0teleport/collision, allrawauditsPASS.
+              Collection failure is not predictor or behavior refutation.
+            evidence: ['outputs/behavior_signal_summary/dbh_h35/prediction_v1/', 'outputs/behavior_signal_summary/dbh_h35/prediction_runtime_recovery1/', 'outputs/behavior_signal_summary/dbh_h35/prediction_fixedtime_v1/']
+            children:
+              - id: N92
+                type: dead_end
+                title: Short-window categorical label fails its incremental prediction gate
+                provenance: ai-executed
+                timestamp: '2026-10-12'
+                hypothesis: H35 optionalindividualstyle improves registered release-cohort count prediction at least5% on both fresh heldout comparisons.
+                failure_mode: >-
+                  Fit18models once on196495training/98152calibration rows before35221/22;
+                  heldout98121/98954rows, physical/BH/permutation arrival/release identical,
+                  pairedcount gains0/0%. Onlystartup-timehead uses6style tree splits and
+                  slightly worsens error. Original4303PASS/18metadataFAIL review retained;
+                  only expectedinstalledquantile=None omission fixed in newreadonlyreview,
+                  4324PASS/0FAIL, no model/data/gate change.
+                lesson: Label incremental value over richphysical features is unproved in this scope; physical behavior forecasting or signal benefits are not generally refuted. No control/RL/formal authorized; heldouts retired.
+                evidence: [C43, 'outputs/behavior_signal_summary/dbh_h35/h35_prediction_summary_report.md']
+                children:
+                  - id: N93
+                    type: question
+                    title: Source-road scale may expose a mechanism not tested by last200m and10s
+                    provenance: ai-suggested
+                    timestamp: '2026-10-12'
+                    description: >-
+                      ONE supplementary H36 source-geometry scope:192incominglanes median
+                      982.475m/free70.73254s implies80s by fixed10s rounding, initial>200m
+                      region only. Same HGB, newknownFTplan2features, newreservedseeds,
+                      sixmodels planned. No oldheldout window scan, headwayfit orNNmodule.
+                    children:
+                      - id: N94
+                        type: experiment
+                        title: Qualify known signal plan and fixed current-road arrival cohorts in a fresh live smoke
+                        provenance: ai-executed
+                        timestamp: '2026-10-12T14:39:59Z'
+                        result: >-
+                          H36A10sourcefixturesPASS,24native-methodmockclockcases. Separately
+                          frozenH36B15fixtures, fresh36100/300s/600ticks;12complete80scohorts,
+                          1485initialcar rows=1041arrival+444censored,styles537/374/574.
+                          1291365independentraw and5996cross-receiptchecksPASS/0FAIL;
+                          knownplanframes match actual clock/actions.0policy/fitupdates,
+                          zero recordedcollision/teleport/route/type/phase errors,420negative
+                          signedlocaldelay retained,118completed/636unfinished. Not gain.
+                        evidence: [C44, 'outputs/behavior_signal_summary/dbh_h36/h36_live_smoke_report.md']
+                        next: Full H36 fresh six-model collection-fit-evaluation runtime and independent actual registration still required; same monitor active, no live batch or full seeds read.
+                        children:
+                          - id: N95
+                            type: experiment
+                            title: Freeze full fresh H36 predictor pipeline and qualify all five measurement datasets
+                            provenance: ai-executed
+                            timestamp: '2026-10-12T15:09:44Z'
+                            result: >-
+                              Newfullprotocol/settings/source18fixturesPASS beforetraffic,
+                              fivefresh1800sseeds36101/02/03and36201/02,18000ticks/435cohorts,
+                              208013initialrows=107517arrivals+100496censored. Zero recorded
+                              nativecollision/teleport/route/type/phase errors,98560710raw
+                              arithmeticchecksPASS/0FAIL. Originalcore/smoke/H35 unchanged.
+                              SixHGBheads oncefit83236train/41579calib,SHA40e2336fa0cf79a021ec4c5c5451d62f678db2eb724d94a07e52619a12cd33f5
+                              frozen15:17:42UTC BEFORE actualnewheldouts.0policyupdates.
+                            evidence: [C46, 'outputs/behavior_signal_summary/dbh_h36/prediction_v1/registration.json']
+                            children:
+                              - id: N96
+                                type: experiment
+                                title: Long-road optional categorical labels fail their frozen incremental prediction gates
+                                provenance: ai-executed
+                                timestamp: '2026-10-12T15:22:11Z'
+                                result: >-
+                                  Heldout36201/02 allthreearms identical restrictedMAE
+                                  7.1021400163/7.0089083141s andBrier0.0816236991/0.0796750232.
+                                  Pairedlabel gains0/0%,mean0 not5%,no beatpermutation.
+                                  Necessarycoverage/safetyPASS cannotrescue mainFAIL.
+                                  Registeredindependentactualtree/selectedrow/coverage/calib/
+                                  pairedgate2150checksPASS/0FAIL. Learnedcontroluntested.
+                                evidence: [C46, C47, 'outputs/behavior_signal_summary/dbh_h36/prediction_v1/independent_outcome_review_v1/result.json']
+                                children:
+                                  - id: N97
+                                    type: dead_end
+                                    title: Verify labels were supplied and pause one exhausted supplementary direction
+                                    provenance: ai-executed
+                                    timestamp: '2026-10-12T15:25:30Z'
+                                    hypothesis: H36currentoptionalstyle adds registered5% pairedarrivalpredictiveincrement beyondmatchedphysical andlabelpermutation.
+                                    failure_mode: >-
+                                      InputbinarybinsBH/permutation[2,2,2]threshold.5 and
+                                      physicalconstant[1,1,1], but0style-feature tree splits
+                                      and0gain. Smallreadonlyclosure102checksPASS/0FAIL;
+                                      full5COMPLETED,0FAILED/RUNNING/PENDING,1680negative
+                                      localdelay andallunfinished retained. Not a wiringfailure.
+                                    lesson: >-
+                                      No categoryincrement in thisregisteredHGB/source/scope;
+                                      not generaldriverphysics or allcontrolrefutation. C45
+                                      humanmechanism remainscontrolUNTESTED. ONEsupplement
+                                      closed,heldoutsretired,no newindependentboundedcandidate;
+                                      SAMEdbhPAUSED toolconfirmed,no blindarchitecture/RL/formal.
+                                    evidence: [C46, C47, 'outputs/behavior_signal_summary/dbh_h36/h36_negative_evidence_stop_report.md']
+                                    children:
+                                      - id: N98
+                                        type: question
+                                        title: Can current individual response ceilings exclude wasted protected-green intervals without categorical model refitting
+                                        provenance: ai-suggested
+                                        timestamp: '2026-10-13'
+                                        also_depends_on: [N90]
+                                        description: >-
+                                          Humancontinue retains C45individual timing mechanism.
+                                          ONEH37 source-supported next10s acceleration bound,
+                                          not exactETA/startup/headwayfit or biggerNN. Proposed
+                                          formula/gates byAI; oldH35/H36data notusedforfitting.
+                                        children:
+                                          - id: N99
+                                            type: experiment
+                                            title: Verify pinned SUMO response ceiling and causal edge-cohort software
+                                            provenance: ai-executed
+                                            timestamp: '2026-10-13'
+                                            result: >-
+                                              Source10fixtures/428checks andruntime8fixturesPASS,
+                                              SUMO1.19maximum acceleration/type-max reference,
+                                              minincoming304.82m>262.5m entryguard. SpeedFactor/
+                                              AllowedSpeed descriptiveonly, notstrictspeedcaps.
+                                              No initialsim/originalcore/frozenfilechange.
+                                            evidence: [C48, 'experiments/h37-individual-response-exclusion/protocol_source_v1.md']
+                                            children:
+                                              - id: N100
+                                                type: experiment
+                                                title: Fresh full-network shadow smoke qualifies response bounds but is not control evidence
+                                                provenance: ai-executed
+                                                timestamp: '2026-10-13T00:02:47Z'
+                                                result: >-
+                                                  Separate37100/300s,600ticks/30windows,
+                                                  2012339rawchecksPASS/0FAIL.368eligible
+                                                  nodewindows;individualextra4on3nodes vsperm2;
+                                                  allfalse0,0nativecollision/teleport/type/route/
+                                                  phase/bound failures;0fit/RL/changedactions.
+                                                evidence: [C48, 'outputs/behavior_signal_summary/dbh_h37/live_smoke_v1/controller_result.json']
+                                                children:
+                                                  - id: N101
+                                                    type: experiment
+                                                    title: Two fresh complete shadow validations fail prospective individual increment
+                                                    provenance: ai-executed
+                                                    timestamp: '2026-10-13T00:10:35Z'
+                                                    result: >-
+                                                      Separate37101/02 each1800s,7200ticks,
+                                                      each2160eligiblewindows;individualextra4/4
+                                                      on4/3nodes vsperm5/4. Rawqualification
+                                                      37257911/37141558checksPASS,0allfalse/
+                                                      native safety/bound/hash errors. Original
+                                                      >=10count andbeatperm gates bothFAIL,
+                                                      secondalso<4nodes.0control/RL/fitupdates.
+                                                    evidence: [C48, C49, 'outputs/behavior_signal_summary/dbh_h37/validation_v1/controller_result.json']
+                                                    children:
+                                                      - id: N102
+                                                        type: dead_end
+                                                        title: Retain accurate bound but close insufficient opportunity-leverage candidate
+                                                        provenance: ai-executed
+                                                        timestamp: '2026-10-13T00:11:51Z'
+                                                        hypothesis: Currentindividual responseceilings add >=10correctwindowcertificates on>=4nodes andbeatcurrent tuplepermutation onboth freshfullseeds.
+                                                        failure_mode: >-
+                                                          Individualadditional4/2160=.185185%
+                                                          incidence eachseed,notcontrolgain;
+                                                          neitherbeatsperm. Smallindependent
+                                                          window/count/gate/SHAclosure1495
+                                                          PASS/0FAIL,allunfinished/negative
+                                                          delay retained. No relaxedgate/retry.
+                                                        lesson: >-
+                                                          Scopedaccel-envelope leverageinsufficient,
+                                                          notgeneralC45drivermechanism refutation.
+                                                          ONEcandidateclosed,37100/01/02retired,
+                                                          noactionvalue/controltrainingauthorized;
+                                                          SAMEdbhPAUSED/noevidencednewcandidate.
+                                                        evidence: [C49, 'outputs/behavior_signal_summary/dbh_h37/h37_temporal_exclusion_summary_report.md']

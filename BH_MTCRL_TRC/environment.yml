@@ -1,0 +1,19 @@
+name: bhmtcrl
+channels:
+  - defaults
+dependencies:
+  - python=3.9.13
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy=1.11.4
+  - scikit-learn=1.0.2
+  - statsmodels=0.13.2
+  - matplotlib=3.5.2
+  - pytorch=2.1.1          # CPU build (cpuonly); no CUDA device was available
+  - pyyaml=6.0
+  - pip
+# External (not conda): SUMO 1.23.1
+#   SUMO_HOME=D:\SUMO\sumo-1.23.1
+#   PYTHONPATH=%SUMO_HOME%\tools
+# Emission model used: PHEMlight5 / PC_EU4_G (HBEFA data are not shipped with this
+# SUMO installation).

@@ -1,0 +1,28 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_shared_ppo_lc.yml
+
+world:
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h14_shared_ppo_lc
+
+redesign_h14:
+  method_name: Shared-PPO-LC
+  hypothesis: causal_recurrent_memory
+  recurrent_memory: false
+  actor_recurrent_memory: false
+  critic_recurrent_memory: false
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

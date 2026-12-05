@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h14/exp_redesign_h14_shared_recurrent_ppo.yml
+
+model:
+  name: confirm_redesign_h14_shared_recurrent_ppo
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+
+redesign_h14:
+  phase: independent_confirmation
+  frozen_seeds: [281, 282, 283]

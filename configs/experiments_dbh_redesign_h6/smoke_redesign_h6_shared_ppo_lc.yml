@@ -1,0 +1,10 @@
+includes:
+  - configs/experiments_dbh_redesign_h6/exp_redesign_h6_shared_ppo_lc.yml
+
+model:
+  name: smoke_redesign_h6_shared_ppo_lc
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300

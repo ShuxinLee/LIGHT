@@ -1,0 +1,51 @@
+session_id: 2026-10-12_001
+date: '2026-10-12'
+recording_phase: post_task_epilogue_after_completed_h35_prediction_wave_and_h36_live_smoke
+user_goal: Apply individual driving behavior/current trajectory to arrival and start-release timing, then test signal efficiency.
+user_provenance: mechanism_and_ongoing_execution_authorization_not_specific_models_windows_or_gates
+ai_proposals:
+  - H35 fixed10s200m sameHGB three-arm prediction with prospective gates and freshseeds.
+  - One separatelyregistered nativeFixedTime measurement alternative after nativeMP collector safety failure.
+  - H36 ONE supplementary source-road geometry horizon80s and initialdistance>200m, unchangedHGB.
+ai_actions:
+  - Scanned actualrepo/core/config/behaviorinterfaces, checked trueWSL resources/processes/sharedquota and primary SUMO/ICAPS literature.
+  - Implemented and tested causalphysical+style/predictors/runtime/streamingauditors; preserved originaltyped0tickfailure and localtypedboundaryrecovery.
+  - Executed MPcollector three failures withoutfitting; separatelyqualified sixFixedTime measurements, onefit, newheldouts and independentactualtree/metric review.
+  - Preserved reviewer defaultdictionary metadataFAIL and fixedonlyquantileNone omission in versionedreadonlyreview.
+  - Implemented/registered source-scaleH36, knownFixedTime clocks and overlappingcausalcohorts; source10/runtime15fixtures and actualfresh36100smoke.
+  - Updated researchstate/findings/log/reports and same existingdbh automation, no duplicate; no algorithmcore/route/type/reward edits.
+results:
+  h35_fixedtime_runs: 6
+  h35_fit_training_rows: 196495
+  h35_calibration_rows: 98152
+  h35_heldout_rows: [98121,98954]
+  h35_models_fitted_once: 18
+  h35_paired_release_count_gain_percent: [0,0]
+  h35_prediction_gate: FAIL_REGISTERED_PREDICTION_GATE
+  h35_outcome_independent_checks: {passed: 4324, failed: 0}
+  h36_live_seed: 36100
+  h36_actual_ticks: 600
+  h36_initial_cohort_rows: 1485
+  h36_observed_arrivals: 1041
+  h36_censored_nonarrivals: 444
+  h36_live_raw_checks: {passed: 1291365, failed: 0}
+  h36_closure_checks: {passed: 5996, failed: 0}
+  h36_policy_or_prediction_fit_updates: 0
+  h36_control_or_prediction_gain_established: false
+preserved_failures:
+  - H35originaltypedboundary35100zero-recordedticks and missinginitialrawaudit.
+  - MP35101/02/03teleport1each with completeavailableprefixarithmeticPASS butnecessaryqualificationFAIL.
+  - H35releasecountgain0/0 and BHstarttimeerrorworse.
+  - Original4303PASS/18defaultmetadataFAIL reviewer, not silentlyoverwritten.
+  - All old H24-H34/B24-B28 negative data and reservedformal heldouts unchanged.
+scope_limits:
+  - n2predictiveheldouts and repeatedfixedvehicleIDs/routes/types, notunseendrivers ornetworktransfer.
+  - SyntheticindividualvType privilegedcontrolled, gridproportions notpervehiclelabels.
+  - SourceH36tenfixtures notlive; subsequent300slive qualification notlearning/safetyguarantee/controlbenefit.
+  - SchemeA reward unchanged; signedunitlessdelaynotseconds, negativevalues/unfinishedtrips retained.
+next: H36fullfreshsixmodelcollectionfitruntime/test then separatelyfreezeactualtraining/calibration/heldoutprotocol before any newdata; originalprospective gatesunchanged.
+automation: {id: dbh, status: ACTIVE, interval_minutes: 30, duplicate_created: false, current_batch: NONE}
+shared_quota_last_read: {short_remaining_percent: 41, weekly_remaining_percent: 78, task_exact_cost: false}
+nodes_added: [N89,N90,N91,N92,N93,N94]
+claims_added: [C43,C44,C45]
+final_dual_ten_percent_or_global_optimality_claimed: false

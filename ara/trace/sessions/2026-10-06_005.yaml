@@ -1,0 +1,33 @@
+session:
+  id: 2026-10-06_005
+  timestamp: '2026-10-06'
+  summary: H31B3 actual fresh teacher execution fails necessary reference safety; preserved partials and independent negative evidence; no passive fit or learned control; same automation paused
+events_logged:
+  - {type: experiment, id: N60, provenance: ai-executed, summary: Freeze141source/input and487protected before116fixtures and exactlytwo new reference trajectories.}
+  - {type: experiment, id: N61, provenance: ai-executed, summary: Both31101/31102 stop on first teleport;6745ticks total;both zero collision and route-type errors;updates0.}
+  - {type: experiment, id: N62, provenance: ai-executed, summary: Original raw audits preservefive necessary failures each;independent bounded tail review1980PASS verifies failures.}
+  - {type: dead_end, id: N63, provenance: ai-executed, summary: Registered safe-reference prerequisite fails;close teacher direction and pause same dbh without blind retries.}
+  - {type: claim, id: C30, provenance: ai-executed, summary: Reference safety failure confirmed,not learned-algorithm effectiveness evidence.}
+ai_actions:
+  - action: Implemented causal continuous teacher collector, passive reference-return and BC primitives, current-label permutation, fixed fit driver and independent raw/fit auditors; only helper fixtures and reference collection executed.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h31_teacher_learning.py, tests/test_h31_teacher_learning.py, scripts/run_h31_teacher_collection.py, scripts/audit_h31_teacher_collection.py, scripts/fit_h31_teacher_warmstart.py, scripts/audit_h31_teacher_warmstart.py]
+  - action: Frozen actual protocol/settings before116software tests and fresh31101/31102;kept WSL-local statuses and SHA-synchronized all partial/log/raw output;no fit or unsupported critic deployment.
+    provenance: ai-executed
+    files_changed: [experiments/h31-reference-constrained-variational/protocol_teacher_collection_v1.md, experiments/h31-reference-constrained-variational/settings_teacher_collection_v1.json]
+  - action: Registered and executed a small independent read-only failure review without rerunning original or old large audits;reconstructed final41ticks and native20tick target arithmetic.
+    provenance: ai-executed
+    files_changed: [experiments/h31-reference-constrained-variational/protocol_teacher_failure_review_v1.md, scripts/review_h31_teacher_failure.py]
+  - action: Updated state/findings/log and negative report,paused existing dbh preserving name/thread/schedule and quiet notification;no duplicate automation,no Word/PDF.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, outputs/behavior_signal_summary/dbh_h31/h31b3_teacher_negative_evidence_report.md]
+claims_touched:
+  - {id: C26, action: updated_scope_with_failed_reference_prerequisite_not_policy_refutation, provenance: ai-executed}
+  - {id: C30, action: created, provenance: ai-executed}
+open_threads:
+  - Teleport causal mechanism remains unknown;do not infer file-lock/resource failure or untrained BH ineffectiveness.
+  - No registered safe reference successor;resume needs new evidenced bounded preregistration,not blind architecture/seed selection.
+  - No critic action-support or live student safety,behavior increment or independent formal dual10percent validation.
+ai_suggestions_pending:
+  - Short reference safety and sampled variational constraints do not certify longer new-seed all-network physical safety.
+  - H31 remains an unvalidated design;teacher direction closure is not an assertion of global inferiority or optimality.

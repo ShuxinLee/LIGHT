@@ -1,0 +1,34 @@
+session:
+  id: 2026-09-06_002
+  timestamp: '2026-09-06'
+  summary: User requested direct execution and verification; six traces and nine fits complete, numerical gate failed, physical safety warning reproduced.
+user_instruction:
+  provenance: user
+  description: Run and verify the pending experiment directly; continue.
+events_logged:
+  - {type: experiment, id: N07, provenance: ai-executed, summary: Ran preregistered H18 predictive gate and replayed 27 heldout checkpoint predictions}
+  - {type: experiment, id: N08, provenance: ai-executed, summary: Read simulation events and reproduced old yellow-preparation bypass without modifying source}
+  - {type: pivot, id: N09, provenance: ai-suggested, summary: Prioritize isolated safety audit before new control screening}
+  - {type: claim, id: C04, provenance: ai-executed, summary: Numerical entry gate FAIL under the frozen budget}
+  - {type: claim, id: C05, provenance: ai-executed, summary: Physical validity not certified by computational PASS}
+ai_actions:
+  - action: Added isolated collector, evaluator, verifier, settings and focused tests.
+    provenance: ai-executed
+    files_changed: [scripts/run_dbh_h18_predictive_gate.py, scripts/verify_dbh_h18_predictive_gate.py, configs/experiments_dbh_redesign_h18/predictive_gate_v1.json, tests/test_dbh_h18_predictive_gate.py]
+  - action: Executed six trajectories and nine predictor fits; independently verified all saved models and scores; preserved all negative outputs.
+    provenance: ai-executed
+    files_changed: [outputs/behavior_signal_summary/dbh_redesign_h18_predictive_gate/v1]
+  - action: Added read-only old-executor characterization, documented severity and updated operational records; final DBH regression suite 257 passed.
+    provenance: ai-executed
+    files_changed: [scripts/audit_dbh_signal_execution_safety.py, tests/test_dbh_signal_safety_characterization.py, research-state.yaml, findings.md, research-log.md]
+claims_touched:
+  - {id: C01, action: weakened, provenance: ai-suggested}
+  - {id: C04, action: created, provenance: ai-executed}
+  - {id: C05, action: created, provenance: ai-executed}
+open_threads:
+  - Preregister isolated safety diagnosis with engine-level phase/event logs before any control training
+  - Do not change H18 thresholds, reinterpret persistence prediction gain as traffic benefit, or reuse old metrics across a repaired environment
+  - Check repeated-execution checkpoint provenance and external baseline endpoints; update manuscripts only after evidence is qualified
+ai_suggestions_pending:
+  - S1 safety pivot is an AI inference from observed defects, not an explicit user-approved detailed experimental protocol
+observations: []

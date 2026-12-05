@@ -1,0 +1,4 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/exp_bcg_08_time_shift_behavior.yml
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_smoke/base_bcg_ppo_smoke.yml
+

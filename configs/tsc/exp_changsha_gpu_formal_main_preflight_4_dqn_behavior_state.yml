@@ -1,0 +1,7 @@
+includes:
+  - configs/tsc/exp_changsha_gpu_formal_main_4_dqn_behavior_state.yml
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300

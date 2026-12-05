@@ -1,0 +1,36 @@
+session:
+  id: 2026-10-06_003
+  timestamp: '2026-10-06'
+  summary: Human-requested H31 constrained policy redesign; source-only37PASS then numeric failures preserved; final50fixtures and345independent checksPASS; no traffic; same monitor resumed for gated integration
+events_logged:
+  - {type: pivot, id: N48, provenance: user, summary: Human asks another redesign, not a closed-batch rerun.}
+  - {type: claim, id: C26, provenance: ai-suggested, summary: Small reference-initialized constrained policy learning with matched style increment remains a hypothesis.}
+  - {type: experiment, id: N50, provenance: ai-executed, summary: Original37software tests pass while independent231/1 exposes inactive-KL numerical boundary.}
+  - {type: experiment, id: N51, provenance: ai-executed, summary: Certified boundary LP resolves originals but weighted duplicate fixture fails; all negatives retained.}
+  - {type: experiment, id: N52, provenance: ai-executed, summary: Exact estimated-state ties preserve constraints and give50/50software and345/0independent checks.}
+  - {type: claim, id: C27, provenance: ai-executed, summary: Scoped source/hash/numerical evidence, not traffic control success.}
+  - {type: decision, id: N53, provenance: ai-executed, summary: Same automation ACTIVE for separately gated H31B source/live integration.}
+ai_actions:
+  - action: Reviewed primary CVPO/CPO and scoped newer papers; froze one bounded new candidate design/software/validation roadmap.
+    provenance: ai-executed
+    files_changed: [experiments/h31-reference-constrained-variational/design_v1.md, experiments/h31-reference-constrained-variational/literature_audit_v1.md, experiments/h31-reference-constrained-variational/validation_plan_v1.md]
+  - action: Implemented432-parameter separate actor/critic model, constrained distribution solve, full optimizer rollback and source-only tests; no simulator or traffic training.
+    provenance: ai-executed
+    files_changed: [utils/traffic/reference_constrained_variational.py, tests/test_h31_reference_constrained_variational.py, scripts/check_h31_architecture.py, scripts/audit_h31_architecture.py]
+  - action: Preserved original independent numeric failure; registered two bounded local wrappers without editing frozen original source/gates/seeds.
+    provenance: ai-executed
+    files_changed: [utils/traffic/reference_constrained_variational_recovery1.py, utils/traffic/reference_constrained_variational_recovery2.py, tests/test_h31_numerical_recovery1.py, tests/test_h31_numerical_recovery2.py, scripts/audit_h31_numerical_recovery1.py, scripts/audit_h31_numerical_recovery2.py]
+  - action: Updated research state/findings/log/report and SAMEdbh monitor ACTIVE, preserving name/thread/schedule and all old closure/metric/safety/quota constraints.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, outputs/behavior_signal_summary/dbh_h31/h31a_redesign_report.md]
+claims_touched:
+  - {id: C26, action: created, provenance: ai-suggested}
+  - {id: C27, action: created, provenance: ai-executed}
+open_threads:
+  - Real ten-field/behavior source mapping, native four-phase and SchemeA/queue/delay target consistency.
+  - Fresh uninterrupted teacher collection, imitation and complete expected-policy critic learner are not implemented.
+  - Action-return support and actual student safety require concrete registrations before any simulation.
+  - Independent behavior increment and dual10percent formal evidence remain unestablished; reserved data unread.
+ai_suggestions_pending:
+  - R-CVPO/BH-R-CVPO are AI-selected hypotheses, not user-certified optimal algorithms or proven useful modules.
+  - Sampled estimated-cost and KL gates do not certify joint traffic physical safety or visited-state transfer.

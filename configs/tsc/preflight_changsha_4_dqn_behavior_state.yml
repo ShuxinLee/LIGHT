@@ -1,0 +1,12 @@
+includes:
+  - configs/tsc/exp_changsha_4_dqn_behavior_state.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300

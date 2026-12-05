@@ -1,0 +1,42 @@
+includes:
+  - configs/tsc/dqn.yml
+
+world:
+  seed: 42
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    # 请将 style_distribution_file 指向 grid_time_style_distribution_wide.csv
+    style_distribution_file: ""
+    # 请将 intersection_mapping_file 指向 intersection_grid_mapping.csv
+    intersection_mapping_file: ""
+    simulation_start_time: ""
+    time_bin_minutes: 15
+    default_behavior: "uniform"
+  behavior_state:
+    enabled: true
+    features:
+      - calm_share
+      - neutral_share
+      - aggressive_share
+      - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: true
+    mode: "risk_weighted_queue"
+    lambda_aggressive: 0.2
+    lambda_entropy: 0.1
+    normalize_entropy: true
+    clip_risk_weight: true
+    min_risk_weight: 1.0
+    max_risk_weight: 1.5
+    log_components: true
+
+trainer:
+  episodes: 100
+  steps: 3600
+  test_steps: 3600
+

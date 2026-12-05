@@ -1,0 +1,412 @@
+% Results and discussion
+\section{Results and discussion}
+\label{sec:results}
+
+All numbers below are aggregates of the simulation outputs stored under
+\texttt{results/eval/} and \texttt{results/statistics/}; every table can be
+regenerated from those files with the commands in the repository README. Two
+evaluation horizons are used: the training horizon (1{,}800\,s) and the full-demand
+horizon (3{,}600\,s followed by 1{,}200\,s of clearance). The test seed fixes the
+arrival sequence, the behaviour-class draw and the SUMO seed, so methods evaluated
+on the same test seed face an identical fleet and can be compared pairwise.
+
+\subsection{How heterogeneity and automation change flow and emissions}
+\label{sec:res-hetero}
+
+We first isolate the composition effect by sweeping the AV penetration $p_{av}$
+from 0 to 1.0 under a fixed-time plan, holding demand and OD fixed (three test
+seeds per point; Table~\ref{tab:penetration}).
+
+\begin{table}[htbp]
+\centering
+\caption{Fixed-time control under increasing AV penetration (3{,}600\,s + 1{,}200\,s clearance, mean of three test seeds).}
+\label{tab:penetration}
+\begin{tabular}{lrrrrr}
+\toprule
+$p_{av}$ & CO$_2$ (kg) & change & g/km & TTT (veh$\cdot$h) & completed trips \\
+\midrule
+0.0 & 8{,}272.2 & --      & 221.0 & 1{,}103.8 & 9{,}302.7 \\
+0.2 & 7{,}900.7 & $-4.5\%$ & 211.3 & 1{,}041.1 & 9{,}303.3 \\
+0.3 & 7{,}762.1 & $-6.2\%$ & 207.7 & 1{,}015.5 & 9{,}303.3 \\
+0.5 & 7{,}431.1 & $-10.2\%$ & 199.2 & 965.5 & 9{,}303.7 \\
+0.7 & 7{,}117.5 & $-14.0\%$ & 191.1 & 914.7 & 9{,}304.7 \\
+1.0 & 6{,}601.0 & $-20.2\%$ & 177.7 & 835.9 & 9{,}306.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three points follow. First, the effect is monotone and close to linear: a fully
+automated fleet emits 20.2\,\% less CO$_2$ and travels 24.3\,\% fewer vehicle-hours,
+while vehicle-kilometres travelled (VKT) change by only $-0.8\%$. The reduction
+therefore originates in the vehicle-level speed and acceleration profile
+(deterministic car following, zero driver imperfection, shorter headways), not in
+route choice or signal timing. Second, emission intensity falls by almost exactly
+the same amount as the total (221.0 to 177.7\,g/km, $-19.6\%$), and completed trips
+stay within four vehicles of 9{,}303, so the reduction is neither a travel-distance
+artefact nor a completion artefact. Third, the capacity-side effect of behaviour
+heterogeneity is small: the calibrated correction $\kappa=0.054$ reduces saturation
+flow by only 1--2\,\% relative to a linear interpolation, an order of magnitude below
+the composition effect on emissions. We therefore treat the behaviour-aware
+discharge model as a consistency correction in the state and pressure definitions,
+not as the main explanatory mechanism.
+
+The same sweep applied to other controllers shows that the elasticity is
+controller-dependent: MP\,+\,eco-routing falls from 9{,}064.4\,kg at $p_{av}=0$ to
+5{,}737.5\,kg at $p_{av}=1.0$ ($-36.7\%$), whereas BH-MTCRL falls from 9{,}218.5\,kg to
+8{,}202.7\,kg ($-11.0\%$). A three-fold difference for the same change in composition
+means that penetration is not a sufficient statistic: it has to be evaluated jointly
+with the control policy.
+
+Figure~\ref{fig:spacetime} makes the mechanism visible on a 3.5\,km corridor that crosses
+three of the sixteen signals. Under the fixed-time plan the stop lines at 1{,}030, 2{,}176
+and 3{,}167\,m hold queues that dissolve within a single green interval, and each green
+window releases a travelling wave that the next stop line interrupts again. Over the 900\,s
+window the vehicles observed on the corridor average 11.5--12.5\,m\,s$^{-1}$ and spend
+4--12\,\% of their time below 1\,m\,s$^{-1}$ (calm 4.4\,\%, automated 7.6\,\%, aggressive
+9.2\,\%, neutral 11.9\,\%); these are descriptive shares for the vehicles that happened to
+traverse the corridor, not a controlled comparison, because entry times differ.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../figures/pdf/fig08_spacetime.pdf}
+\caption{Space--time diagram of a 3.5\,km corridor under the intrinsic fixed-time plan
+(seed 7, 900\,s). (a) Trajectories of the four vehicle classes, one line per vehicle; the
+dotted lines mark stop lines. (b) Phase sequence of the middle intersection.}
+\label{fig:spacetime}
+\end{figure}
+
+\subsection{Overall performance}
+\label{sec:res-overall}
+
+Table~\ref{tab:main} reports the full-demand horizon. Methods with several training
+seeds are averaged over seeds, and every method is evaluated on the same five test
+seeds.
+
+\begin{table}[htbp]
+\centering
+\caption{Full-demand horizon (3{,}600\,s + 1{,}200\,s clearance, five paired test seeds). $\Delta$ is relative to fixed time.}
+\label{tab:main}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & CO$_2$ (kg) & s.d. & $\Delta$ & g/km & TTT (veh$\cdot$h) & completed \\
+\midrule
+Fixed time + static route      & 7{,}755.3 & 11.6  & --       & 207.6 & 1{,}014.4 & 9{,}303.2 \\
+Max pressure                   & 7{,}995.8 & 64.3  & $+3.10\%$ & 214.1 & 1{,}093.8 & 9{,}302.6 \\
+Max pressure + eco-routing     & \textbf{7{,}639.8} & 72.5 & $\mathbf{-1.49\%}$ & 213.1 & 1{,}033.4 & 9{,}298.2 \\
+Independent PPO/MAPPO (2 seeds) & 9{,}201.2 & 61.9 & $+18.64\%$ & 225.1 & 1{,}338.3 & 9{,}208.9 \\
+Shared global reward (2 seeds) & 8{,}676.7 & 131.4 & $+11.88\%$ & 224.9 & 1{,}266.3 & 9{,}046.5 \\
+MT cooperative, no behaviour (3 seeds) & 8{,}375.8 & 58.7 & $+8.00\%$ & 217.5 & 1{,}171.5 & 9{,}245.5 \\
+BH-MTCRL (3 seeds)             & 8{,}511.6 & 28.1  & $+9.75\%$ & 225.1 & 1{,}231.0 & 9{,}095.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the training horizon the picture is different: fixed time 3{,}472.8\,kg,
+MP\,+\,eco-routing 3{,}394.8\,kg ($-2.25\%$), MT-cooperative seed 1 3{,}382.4\,kg
+($-2.60\%$) and BH-MTCRL seed 1 3{,}400.0\,kg ($-2.10\%$). Averaged over the three
+training seeds, however, BH-MTCRL is 3{,}578.3\,kg ($+3.04\%$) and MT-cooperative is
+3{,}552.3\,kg ($+2.29\%$).
+
+Three statements must be made explicitly. (i) \emph{Variance across training seeds
+exceeds the differences between methods.} The three BH-MTCRL seeds give 8{,}811.7,
+7{,}708.5 and 9{,}014.5\,kg, a range of 1{,}306\,kg (17\,\%), while the mean gap
+between BH-MTCRL and MT-cooperative is 136\,kg (1.7\,\%). Reporting only the best seed
+supports ``BH-MTCRL beats the baselines''; reporting all seeds supports the opposite.
+Both come from the same data; we use all seeds as the primary statistic and treat the
+single-seed result as a stability analysis. (ii) \emph{No learned controller is
+significantly better than fixed time.} Paired permutation tests on the five test
+seeds with Holm correction give minimum $p=0.755$ (3{,}600\,s) and $p=0.378$
+(1{,}800\,s); this is not an equivalence claim, it says the differences are below the
+resolution of five demand realisations. (iii) \emph{The fixed-time plan is a strong
+baseline} because its green splits match this OD; consequently max pressure is 3.10\,\%
+worse, a result confirmed independently by the six-point parameter grid in
+Section~\ref{sec:res-tradeoff}.
+
+One observation that matters for the mechanism analysis is independent of method
+ranking: route guidance reduces distance while increasing emission per kilometre.
+MP\,+\,eco-routing uses 35{,}847.9\,km of VKT ($-4.05\%$) at 213.1\,g/km ($+2.67\%$);
+BH-MTCRL seed 1 shows VKT $-3.29\%$ and g/km $+2.80\%$. The small emission savings come
+from travelling less, not from travelling more smoothly, and the traffic diverted onto
+shorter paths absorbs more stop-and-go.
+
+Figure~\ref{fig:matrix} presents the full metric matrix behind Table~\ref{tab:main}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../figures/pdf/fig07_performance_matrix.pdf}
+\caption{Overall performance matrix relative to fixed time (blue: lower than the
+reference). Rows are methods, columns are metrics; numbers are percentages.}
+\label{fig:matrix}
+\end{figure}
+
+\subsection{Demand--supply coordination and the emission mechanism}
+\label{sec:res-mechanism}
+
+\paragraph{Route and signal contributions.} We run the four-cell design on the same
+fleet: $E_{00}$ (reference route, reference signal), $E_{10}$ (learned route,
+reference signal), $E_{01}$ (reference route, learned signal) and $E_{11}$ (both
+learned). Savings are $E_{00}-E_{ij}$, positive when emissions fall; the identity
+$R_{route}+R_{signal}+I_{rs}=R_{total}$ holds to machine precision
+(residual $0.000$). For BH-MTCRL seed 1 over three test seeds:
+$R_{route}=+209.9$\,kg ($+2.70\%$) at a cost of $+2.03\%$ TTT;
+$R_{signal}=-218.5$\,kg ($-2.81\%$) with a gain of $-7.11\%$ TTT;
+$I_{rs}=+52.0$\,kg ($+0.67\%$); $R_{total}=+43.5$\,kg ($+0.56\%$) with $-2.75\%$ TTT.
+
+This is the central mechanism result. The two policies pull in opposite directions on
+emissions: route guidance buys 2.70\,\% of CO$_2$ with 2.03\,\% of travel time, signal
+control buys 7.11\,\% of travel time with 2.81\,\% of CO$_2$. Adding the two
+single-policy effects would predict a 0.11\,\% saving; the realised saving is 0.56\,\%,
+and the difference is carried by an interaction term that is \emph{positive}
+(sub-additive), not the positive synergy often assumed for joint optimisation. The sign
+is robust across training seeds ($+0.46\%$ on seed 0), but the magnitude of the route
+component is not: on seed 0 the route term is $-10.17\%$ (guidance \emph{increases}
+emissions by 10.17\,\%) and the total is $-13.68\%$. Same algorithm, same code, different
+training seed.
+
+Figure~\ref{fig:decomp} plots the four cells and the three derived components.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../figures/pdf/fig11_decomposition.pdf}
+\caption{Two-by-two decomposition of the emission change into route, signal and
+interaction components. Savings are positive when emissions fall.}
+\label{fig:decomp}
+\end{figure}
+
+\paragraph{Class-level attribution.} Per-vehicle accounting (edge-level totals retained
+for reward and observation, class attribution added) gives emission intensities that are
+stable across methods: aggressive 261, neutral 231, calm 214 and automated 206\,g/km
+under fixed time. The aggressive class is 22.0\,\% more emission-intensive than the calm
+class, and the automated class is 21.1\,\% less than the aggressive class. Behaviour
+heterogeneity thus acts on emissions through the speed-acceleration profile at a
+magnitude (22\,\%) far above its effect on saturation flow (1--2\,\%). In terms of
+shares under fixed time, automated vehicles carry 28.0\,\% of CO$_2$ for 29.8\,\% of VKT,
+whereas aggressive drivers carry 17.4\,\% of CO$_2$ for 14.6\,\% of VKT; allocating
+mitigation responsibility per vehicle would systematically under-price the aggressive
+class.
+
+A measurement caveat applies. Enabling per-vehicle subscriptions perturbs the numerical
+trajectory (different floating-point accumulation order, amplified by congestion): VKT
+moves by about 1\,\% for rule-based controllers and about 6\,\% for learned ones.
+Class intensities and shares are therefore used within a run, for ordering and
+attribution, and not for precise cross-method percentages; cross-method totals use the
+edge-level accounting of Table~\ref{tab:main}.
+
+\paragraph{Stops and accelerations.} The same instrumented runs give, from fixed time to
+BH-MTCRL seed 1: stopped-time ratio 0.15 to 0.25, hard-acceleration events 8{,}842 to
+11{,}692 ($+32.2\%$), hard-deceleration events 12{,}072 to 14{,}629 ($+21.2\%$), VKT
+36{,}888 to 38{,}863\,km. MP\,+\,eco-routing moves the other way (hard accelerations
+$-2.96\%$, VKT $-2.65\%$). Eco-routing saves emissions by shortening trips at the cost of
+more stop-and-go on the receiving corridors; the learned joint controller adds both
+distance and stop-and-go on the seeds where it fails.
+
+\subsection{Spatial redistribution of traffic and emissions}
+\label{sec:res-spatial}
+
+Aggregating the 80 non-internal edges over five test seeds and differencing against
+fixed time gives three distinct spatial fingerprints despite totals within 4\,\% of each
+other (Table~\ref{tab:spatial}). Max pressure correlates positively with baseline edge
+emissions ($+0.30$): it adds emissions where they are already high, and its 10th
+percentile ratio of 0.985 shows almost no edge becomes cleaner. Route guidance
+correlates negatively ($-0.26$ and $-0.09$) and widens the distribution
+($p_{10}\approx0.89$, $p_{90}\approx1.10$): it moves emissions off busy corridors onto
+secondary ones. For BH-MTCRL seed 1 the largest increases are E21 ($+44.8$\,kg) and E19
+($+20.2$\,kg), the largest decreases are -E11 ($-25.2$\,kg) and E29 ($-22.7$\,kg); single
+edges move by more than 20\,\% of their baseline while the network total moves by
+$-0.6\%$.
+
+\begin{table}[htbp]
+\centering
+\caption{Edge-level emission redistribution relative to fixed time (80 edges, mean of five test seeds).}
+\label{tab:spatial}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & total (kg) & $\Delta$ & median ratio & $p_{10}$ & $p_{90}$ \\
+\midrule
+Max pressure            & 7{,}995.8 & $+3.10\%$ & 1.013 & 0.985 & 1.076 \\
+Max pressure + eco-routing & 7{,}639.8 & $-1.49\%$ & 1.004 & 0.900 & 1.067 \\
+BH-MTCRL (seed 1)       & 7{,}708.5 & $-0.60\%$ & 1.006 & 0.892 & 1.098 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+An unchanged network total therefore does not mean an unchanged spatial impact: the top
+ten edges carry 21.8\,\% of network CO$_2$ under fixed time, so redistribution is
+concentrated on a few corridors and would matter for any edge-based pricing or
+low-emission-zone design.
+
+Figure~\ref{fig:spatial} maps the totals and the two differences.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../figures/pdf/fig09_carbon_spatial.pdf}
+\caption{Network CO$_2$ under BH-MTCRL and its change relative to fixed time and to
+max pressure with eco-routing (diverging scale centred on zero).}
+\label{fig:spatial}
+\end{figure}
+
+\subsection{Interaction of penetration and behaviour composition}
+\label{sec:res-interaction}
+
+\paragraph{Aggressive share.} At $p_{av}=0.30$, raising the aggressive share among human
+drivers from 0.10 to 0.50 raises fixed-time CO$_2$ from 7{,}599.4 to 8{,}169.7\,kg
+($+7.5\%$), raises intensity from 203.2 to 219.1\,g/km ($+7.8\%$) and lowers TTT from
+1{,}040.0 to 959.3\,veh$\cdot$h ($-7.8\%$). The curve is a clean efficiency--emission
+trade-off driven purely by behaviour parameters. The learned controllers respond less and
+non-monotonically (BH-MTCRL: $-1.8\%$ at 0.30, $+1.4\%$ at 0.50 relative to its own 0.10
+level), which we read as adaptation to the training composition (aggressive share 0.212)
+rather than as behaviour-aware generalisation.
+
+\paragraph{Demand intensity.} Scaling departure times by 0.6, 1.0, 1.4 and 1.8 (values
+above one compress departures and raise the peak; the fleet and OD are unchanged) gives
+fixed-time CO$_2$ of 6{,}177.8, 7{,}762.1, 8{,}095.1 and 8{,}677.7\,kg. Eco-routing is
+beneficial at low intensity ($-3.1\%$) and harmful at high intensity ($+5.6\%$); BH-MTCRL
+is worse at every level ($+9.5\%$ to $+26.9\%$) and, at 1.8, strands 184 vehicles
+(fixed time: 0) with TTT 1{,}868.7 against 1{,}255.3\,veh$\cdot$h. The 0.6 row is not
+comparable in absolute terms: stretching departures pushes 1{,}943 trips beyond the
+analysis window, so its lower total is a window artefact rather than a saving.
+
+\paragraph{Response surface.} A $6\times3$ grid over $p_{av}$ and aggressive share
+(one test seed per cell) gives the surfaces of Fig.~\ref{fig:surface}. Penetration
+dominates but its strength is controller-dependent: from $p_{av}=0$ to 1.0,
+MP\,+\,eco-routing falls by 36.1--37.2\,\% while BH-MTCRL falls by 8.1--13.2\,\%. The
+aggressive-share effect is an order of magnitude smaller ($-5.0\%$ to $+5.4\%$) and its
+sign depends on the controller: at $p_{av}=0.5$, moving the aggressive share from 0.10 to
+0.50 raises MP\,+\,eco-routing by 5.4\,\% but lowers BH-MTCRL by 5.1\,\%. At $p_{av}=1.0$
+the aggressive share is structurally irrelevant; MP\,+\,eco-routing returns exactly
+5{,}737\,kg in all three cells, whereas BH-MTCRL varies by 0.6\,\% because the random
+stream that draws automated speed factors shifts with the composition, which we report as
+an implementation check that does not pass exactly.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{../../figures/pdf/fig10_response_surface.pdf}
+\caption{Emission response surface over AV penetration and the aggressive share of
+human drivers, for max pressure with eco-routing and for BH-MTCRL.}
+\label{fig:surface}
+\end{figure}
+
+\subsection{Efficiency--emission trade-off}
+\label{sec:res-tradeoff}
+
+Taking the (TTT, CO$_2$) coordinates of all twenty evaluated policies and retaining the
+non-dominated set leaves exactly two: fixed time (7{,}755.3\,kg, 1{,}014.4\,veh$\cdot$h)
+and MP\,+\,eco-routing (7{,}639.8\,kg, 1{,}033.4\,veh$\cdot$h). The other eighteen,
+including the 40-episode BH-MTCRL (7{,}683.2\,kg, 1{,}044.9\,veh$\cdot$h), are dominated.
+
+In $\varepsilon$-constraint terms: with a 2\,\% travel-time budget, the only admissible
+method is MP\,+\,eco-routing ($+1.87\%$ TTT for $-1.50\%$ CO$_2$); BH-MTCRL seed 1 needs
+2.59\,\% of time budget for 0.60\,\% of CO$_2$, and the 40-episode model needs 3.01\,\% for
+0.93\,\%. A local frontier from the six-point max-pressure grid runs along the same
+direction ((7{,}976.9, 1{,}089.0), (8{,}036.5, 1{,}107.2), (8{,}094.0, 1{,}126.0)) but
+lies entirely to the right of fixed time. We did not run the $\lambda$ sweep that would
+produce a theoretical frontier, because each $\lambda$ requires a separate training run
+and the CPU-only budget did not allow it; the frontier above is the envelope of realised
+policies and must not be read as evidence that no feasible operating point exists for
+learned control.
+
+Figure~\ref{fig:pareto} places every evaluated policy in this plane.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{../../figures/pdf/fig12_efficiency_emission.pdf}
+\caption{Efficiency--emission plane for all evaluated policies; the dashed line marks
+the non-dominated set.}
+\label{fig:pareto}
+\end{figure}
+
+\subsection{Ablation, robustness and generalisation}
+\label{sec:res-ablation}
+
+\paragraph{Modules.} Holding the training seed fixed at 0, all eight ablations are worse
+than the full model (Table~\ref{tab:ablation}). Removing counterfactual credit assignment
+costs the most ($+19.8\%$), followed by one-way route$\to$signal information ($+13.6\%$);
+one-way signal$\to$route costs only $+2.5\%$, consistent with the sub-additive interaction
+found in Section~\ref{sec:res-mechanism}. These numbers must be read together with
+Table~\ref{tab:main}: they show that each module helps \emph{relative to the full model},
+not that the full model beats the baselines, and with one training seed per ablation and a
+17\,\% seed range they are directional evidence only.
+
+\begin{table}[htbp]
+\centering
+\caption{Module ablation at training seed 0 (3{,}600\,s, five test seeds).}
+\label{tab:ablation}
+\begin{tabular}{lrrr}
+\toprule
+Model & CO$_2$ (kg) & vs fixed time & vs BH seed 0 \\
+\midrule
+BH-MTCRL (seed 0)            & 8{,}811.7 & $+13.62\%$ & -- \\
+A1 no behaviour information  & 9{,}648.1 & $+24.41\%$ & $+9.49\%$ \\
+A2 no dynamic saturation     & 9{,}561.9 & $+23.29\%$ & $+8.51\%$ \\
+A3 no two-way feedback       & 9{,}372.5 & $+20.85\%$ & $+6.36\%$ \\
+A4 no multi-timescale return & 9{,}880.6 & $+27.40\%$ & $+12.13\%$ \\
+A5 no counterfactual credit  & 10{,}557.3 & $+36.13\%$ & $+19.81\%$ \\
+A6 no carbon term            & 9{,}403.9 & $+21.26\%$ & $+6.72\%$ \\
+A7 route$\to$signal only     & 10{,}008.4 & $+29.05\%$ & $+13.58\%$ \\
+A8 signal$\to$route only     & 9{,}033.1 & $+16.48\%$ & $+2.51\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:ablation} shows the same ablation as percentage changes.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../figures/pdf/fig13_ablation.pdf}
+\caption{Module ablation at training seed 0 relative to fixed time.}
+\label{fig:ablation}
+\end{figure}
+
+\paragraph{Counterfactual value.} Replaying the same episode as four branches that share
+an identical prefix and then swap modules, we compare the joint critic at the branch state
+with the realised returns. The validation uses the final checkpoint of seed 1, two test
+seeds (0 and 1) and two decision epochs (300 and 900\,s), giving four states and sixteen
+deterministic branch replays of 1{,}800\,s each (Fig.~\ref{fig:cf}). The critic is
+\emph{exactly insensitive to the route action}: $Q_{11}=Q_{01}$ and $Q_{10}=Q_{00}$ hold in
+every state, while the signal action does move the output ($Q_{11}\neq Q_{10}$). The level
+is badly biased -- global MAE 53.56 and RMSE 55.67 in return units, because the critic
+output spans only 0.13 while the realised returns span 31.3 -- but the centred error is
+small (MAE 0.197, RMSE 0.234), i.e.\ the critic has fitted the state value and discarded
+precisely the branch differences that credit assignment needs. The Spearman rank
+correlation over the sixteen branch returns is $-0.40$ and the sign agreement of the
+interaction term is $0.0\%$: the realised interaction is negative in all four states
+($-0.18$ to $-0.61$) whereas the predicted interaction is always close to zero. We
+therefore do not claim that counterfactual credit assignment is validated; the ablation
+shows that the module changes training dynamics, not that it attributes credit correctly.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{../../figures/pdf/fig14_counterfactual_validation.pdf}
+\caption{Validation of the joint critic against sixteen branch replays: (a) absolute level,
+(b) within-state discrimination after removing the state mean, (c) realised branch returns
+against the critic's branch response (ticks, right axis).}
+\label{fig:cf}
+\end{figure}
+
+\paragraph{Training budget.} Doubling training from 20 to 40 episodes for the same seed
+lowers the last-five-episode training CO$_2$ from 4{,}643 to 4{,}474\,kg ($-3.6\%$) and the
+test CO$_2$ from 7{,}708.5 to 7{,}683.2\,kg, i.e.\ from $-0.60\%$ to $-0.93\%$ against
+fixed time (paired permutation $p=0.063$, all five seeds of the same sign), with TTT still
+$+3.0\%$. Training budget is a binding constraint, but doubling it buys less than 0.4
+percentage points and does not change the ranking.
+
+\paragraph{What was not done.} Behaviour-identification error injection, partial
+observability, communication delay, capacity drops, replanning-interval sensitivity,
+emission-parameter uncertainty, a $6\times6$ network and a second real city network were
+planned in Section~\ref{sec:exp} and are \emph{not} reported here. In particular,
+all conclusions are conditional on the Changsha $4\times4$ network and this OD.
+
+\subsection{Computational efficiency}
+\label{sec:res-compute}
+
+On a CPU-only machine (torch 2.1.1+cpu, 24 logical cores) a 1{,}800\,s episode takes
+25.9\,s of wall time on average, about 69.5 times faster than real time per process and
+roughly 350 times with five concurrent processes; a full 3{,}600\,s + 1{,}200\,s evaluation
+takes about 52\,s, so the 21-method $\times$ 5-seed matrix completes in about 20 minutes at
+five-way parallelism. The networks are small: signal actor 24{,}068 parameters, central
+critic 213{,}761, route actor 22{,}020, route critic 213{,}761 and joint action-value
+network 297{,}729, for 771{,}339 trainable parameters in total. Inference is negligible
+relative to simulation (one forward pass per 5\,s step for 16 agents against 42\,ms of
+TraCI exchange per 5\,s step). The absence of a $6\times6$ and of a second city network is
+a limitation, not a scaling claim.

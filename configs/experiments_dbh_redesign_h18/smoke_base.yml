@@ -1,0 +1,36 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_shared_ppo_lc.yml
+
+world:
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: smoke_redesign_h18_base
+  update_interval: 16
+  behavior_gate: false
+  behavior_graph: false
+  behavior_confidence: false
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h18:
+  phase: implementation_smoke_only
+  protocol: experiments/h18-behavior-queue-dynamics/protocol.md
+  seed: 351
+  network: changsha4x4_behavior_spatially_heterogeneous
+  synthetic_upper_bound: true
+  only_signal_control: true
+  screening_authorized: false
+  confirmation_authorized: false

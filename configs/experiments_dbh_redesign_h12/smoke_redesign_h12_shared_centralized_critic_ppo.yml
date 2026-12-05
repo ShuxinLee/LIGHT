@@ -1,0 +1,17 @@
+includes:
+  - configs/experiments_dbh_redesign_h12/exp_redesign_h12_shared_centralized_critic_ppo.yml
+
+model:
+  name: smoke_redesign_h12_shared_centralized_critic_ppo
+  update_interval: 16
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h12:
+  phase: paired_smoke_and_centralized_critic_probe
+  frozen_seeds: [231]
+  smoke_probe_update_interval: 16
+  formal_update_interval_unchanged: true

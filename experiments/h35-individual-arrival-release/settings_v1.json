@@ -1,0 +1,23 @@
+{
+  "stage": "H35_INDIVIDUAL_ARRIVAL_START_RELEASE_PREDICTION",
+  "software_seed": 35199, "smoke_seed": 35100, "smoke_seconds": 300,
+  "train_seeds": [35101,35102], "calibration_seeds": [35103], "holdout_seeds": [35201,35202],
+  "seconds": 1800, "step_seconds": 0.5, "action_ticks": 20, "window_seconds": 10,
+  "intersections": 16, "actions": 4, "yellow_seconds": 3,
+  "max_parallel": 2, "threads": 1, "collector": "native_maxpressure", "t_min": 10,
+  "feature_radius_m": 200, "arrival_radius_m": 20, "stopped_threshold": 0.1, "start_threshold": 0.5,
+  "permutation_seed": 35104, "train_row_limit": 100000,
+  "predictor": {"loss":"squared_error","max_iter":80,"learning_rate":0.05,"max_leaf_nodes":8,"max_depth":3,"min_samples_leaf":100,"l2_regularization":1.0,"max_bins":64,"early_stopping":false,"random_state":35199},
+  "gate": {"count_mae_mean_improvement_percent":5,"positive_both_seeds":true,"beat_permutation_both_seeds":true,"brier_nonworse_both_seeds":true,"false_release_cost_pp_max":2,"training_cell_rows_min":100,"training_cell_release_positives_min":5,"training_style_rows_min":200},
+  "source_timeout_seconds": 180, "run_timeout_seconds": 1800, "audit_timeout_seconds": 900, "fit_timeout_seconds": 1800,
+  "reference_config": "configs/tsc/b22_confirm_ppo_s1121.yml", "reference_sim": "configs/sim/b22_confirm_ppo_s1121.cfg",
+  "network_file": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "route_file": "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml",
+  "style_types": {"behavior_calm":0,"behavior_neutral":1,"behavior_aggressive":2},
+  "prior_registration": "outputs/behavior_signal_summary/dbh_h34/full_horizon_gate_v1/registration.json",
+  "output_root": "outputs/behavior_signal_summary/dbh_h35/prediction_v1",
+  "runtime_root": "/home/lee/dbh_h35_runtime/prediction_v1",
+  "protocol": "experiments/h35-individual-arrival-release/protocol_v1.md",
+  "design": "experiments/h35-individual-arrival-release/design_v1.md",
+  "closed_loop_authorized": false, "rl_training_authorized": false, "formal_authorized": false
+}

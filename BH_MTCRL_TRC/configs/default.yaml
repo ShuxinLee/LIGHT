@@ -1,0 +1,81 @@
+# Default BH-MTCRL configuration (Changsha 4x4, moderate demand, 30 % AV penetration)
+network:
+  name: changsha_4x4
+  net_file: data/raw/changsha4x4/changsha4x4.net.xml
+  route_file: data/raw/changsha4x4/changsha4x4.rou.xml
+
+sim:
+  step_length: 1.0
+  end: 3600
+  clearance: 1200
+  seed: 42
+  gui: false
+  time_to_teleport: -1
+
+demand:
+  depart_scale: 1.0          # >1 compresses departures (higher intensity)
+
+composition:
+  p_av: 0.30
+  agg_share_hdv: 0.212
+  controllable_share: 1.0
+  connected_share: 1.0
+
+signal:
+  decision_interval: 5
+  min_green: 15
+  max_green: 60
+  all_red: 0
+  starvation: 90
+  mp_beta: 1.0            # tuned on test seed 4 (scripts/tune_max_pressure.py)
+  mp_margin: 1.0
+
+routing:
+  decision_interval: 60
+  k_candidates: 4
+  max_detour: 1.8
+  min_replan_gap: 120
+
+emission:
+  interval: 5
+  mode: edge
+
+learning:
+  lr: 3.0e-4
+  hidden: 128
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip: 0.2
+  ppo_epochs: 4
+  batch_size: 256
+  entropy: 0.01
+  max_grad: 0.5
+  beta_cf: 0.5
+  cf_warmup: 3
+
+metrics:
+  hard_accel: 2.5
+  hard_decel: -3.0
+
+behavior_model:
+  # Calibrated with scripts/calibrate_discharge.py (single-lane stop-line
+  # discharge test at 0.1 s step, 3 seeds, 260-430 vehicles per run).
+  # Fitted h(p) = sum_k p_k h_k * (1 + kappa * Gini(p)):
+  #   R2 = 0.9952, MAE = 0.0089 s, implied kappa per mixture 0.014 / 0.053 / 0.095.
+  heterogeneity_kappa: 0.054
+  base_saturation_vph: 1724.1        # 3600 / 2.088 s (pure calm)
+  headway_s:
+    calm: 2.088
+    neutral: 1.646
+    aggressive: 1.439
+    av: 1.400
+
+reward:
+  e_ref: 100.0
+  t_ref: 4.2
+  epsilon_time: 0.05
+  w_emission: 1.0
+  w_time: 1.0
+  lambda_init: 0.5
+  mu_queue: 0.2
+

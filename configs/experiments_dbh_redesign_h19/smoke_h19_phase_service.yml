@@ -1,0 +1,12 @@
+includes:
+  - configs/experiments_dbh_redesign_h19/smoke_h19_base.yml
+
+model:
+  name: smoke_h19_phase_service_ppo
+  h19_mode: traffic_only
+
+redesign_h19:
+  method_name: PhaseService-PPO
+  mode: traffic_only
+  behavior_input: false
+  capacity_matched_residual: true

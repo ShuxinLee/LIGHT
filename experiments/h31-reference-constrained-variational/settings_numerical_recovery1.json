@@ -1,0 +1,35 @@
+{
+  "stage": "H31A_INACTIVE_KL_BOUNDARY_RECOVERY1_SOFTWARE_ONLY",
+  "protocol": "experiments/h31-reference-constrained-variational/protocol_numerical_recovery1.md",
+  "model": "utils/traffic/reference_constrained_variational_recovery1.py",
+  "tests": "tests/test_h31_numerical_recovery1.py",
+  "test_module": "tests.test_h31_numerical_recovery1",
+  "output_root": "outputs/behavior_signal_summary/dbh_h31/numerical_recovery1",
+  "protected_registrations": [
+    "outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h30/architecture_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h31/architecture_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h31/architecture_review_v1/registration.json"
+  ],
+  "reference_inputs": [
+    "configs/tsc/b22_confirm_ppo_s1121.yml",
+    "configs/sim/b22_confirm_ppo_s1121.cfg",
+    "data/raw_data/changsha4x4/changsha4x4.net.xml",
+    "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml",
+    "outputs/behavior_signal_summary/dbh_h31/architecture_v1/decision.json",
+    "outputs/behavior_signal_summary/dbh_h31/architecture_v1/software_tests.log",
+    "outputs/behavior_signal_summary/dbh_h31/architecture_review_v1/independent_review.json",
+    "scripts/audit_h31_numerical_recovery1.py"
+  ],
+  "runner_timeout_seconds": 180,
+  "original_numeric_seed": 31001,
+  "original_examples_kept": 8,
+  "kl_budget": 0.02,
+  "solver_max_iterations": 400,
+  "feasibility_tolerance": 1e-7,
+  "relative_dual_gap_tolerance": 1e-6,
+  "simulation_authorized": false,
+  "policy_training_authorized": false,
+  "formal_authorized": false
+}

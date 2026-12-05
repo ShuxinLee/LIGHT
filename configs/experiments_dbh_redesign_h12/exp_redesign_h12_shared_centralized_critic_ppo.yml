@@ -1,0 +1,25 @@
+includes:
+  - configs/experiments_dbh_redesign_h12/exp_redesign_h12_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h12_shared_centralized_critic_ppo
+  h12_global_aggregation: synchronized_elementwise_mean
+  h12_diagnostic_interval_updates: 20
+
+redesign_h12:
+  method_name: Shared-CentralizedCritic-PPO
+  hypothesis: centralized_critic_global_context
+  centralized_critic: true
+  global_aggregation: synchronized_elementwise_mean
+  global_context_source: synchronized_linked_local_states
+  actor_global_context: false
+  critic_global_context: true
+  critic_global_columns_initialization: 0.0
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

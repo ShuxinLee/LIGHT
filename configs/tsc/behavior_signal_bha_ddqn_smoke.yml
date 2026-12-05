@@ -1,0 +1,61 @@
+includes:
+  - configs/tsc/behavior_signal_bha_ddqn.yml
+
+world:
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    # Optional for smoke: empty paths fall back to uniform/default behavior.
+    style_distribution_file: ""
+    intersection_mapping_file: ""
+    simulation_start_time: ""
+    time_bin_minutes: 15
+    default_behavior: "uniform"
+  behavior_state:
+    enabled: true
+    features:
+      - calm_share
+      - neutral_share
+      - aggressive_share
+      - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: true
+    mode: "risk_weighted_queue"
+    lambda_aggressive: 0.2
+    lambda_entropy: 0.1
+    normalize_entropy: true
+    clip_risk_weight: true
+    min_risk_weight: 1.0
+    max_risk_weight: 1.5
+    log_components: true
+
+model:
+  name: "bha_ddqn"
+  behavior_dim: 4
+  behavior_fusion: "concat"
+  hidden_size: 32
+  behavior_hidden_size: 8
+  double_dqn: true
+  batch_size: 1
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay: 0.995
+
+trainer:
+  episodes: 1
+  steps: 20
+  test_steps: 0
+  action_interval: 5
+  learning_start: 0
+  buffer_size: 32
+  update_model_rate: 1
+  update_target_rate: 2
+  test_when_train: false
+
+logger:
+  save_rate: 999

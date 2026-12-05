@@ -1,0 +1,11 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_gpu/1_fixedtime_signal_only_changsha_gpu.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true

@@ -1,0 +1,88 @@
+\section{Introduction}
+\label{sec:intro}
+
+Urban traffic control is being asked to do something it was not designed for.
+Road networks that were managed by adjusting green splits against a slowly varying
+demand now have to accommodate two transitions at once: the vehicle fleet is
+partially electrified and partially automated, and neither transition is uniform
+in space or in time. A corridor may carry a mixture of automated vehicles with
+short, precise headways and human drivers whose acceleration, gap acceptance and
+speed choice differ systematically. The same signal plan that maximises throughput
+for one mixture can waste capacity for another, and the same route assignment that
+relieves one bottleneck can create another.
+
+The two classical levers act on different objects. Route guidance allocates
+\emph{demand} in space; signal control allocates \emph{capacity} in time. Their
+coupling is not additive. A diversion that shortens travel time for the diverted
+vehicles also changes the arrival pattern at the downstream intersection, which
+changes the pressure that the signal controller responds to, which changes the
+travel time that the routing policy used to evaluate the diversion. When the fleet
+is heterogeneous, the coupling acquires a third dimension: the composition of the
+platoon arriving at an intersection changes its effective discharge rate, so the
+same number of vehicles can represent different capacity consumption depending on
+who is in the queue.
+
+Automated vehicles make this coupling controllable in a way that was not available
+before. Because a subset of the fleet can be routed directly, the spatial
+allocation of demand becomes an action rather than a forecast. But controllability
+also concentrates the difficulty: the two controllers decide at different
+frequencies (seconds for signals, minutes for routes), act in different spaces
+(discrete stages versus continuous allocation ratios) and share a single reward
+whose attribution to either policy is ambiguous. Learning them jointly with plain
+policy gradient methods therefore tends to credit one policy for the effect of the
+other.
+
+This paper addresses the resulting three questions. First, how do driving-behaviour
+heterogeneity and AV penetration jointly change network states, effective
+discharge capacity and emissions? Second, how do the spatial allocation of demand
+and the temporal allocation of capacity interact in a heterogeneous mixed fleet?
+Third, how can two policies with different decision frequencies and action spaces
+be trained together when the global return cannot be attributed?
+
+We answer them on a behaviour-heterogeneous mixed-autonomy environment built on a
+16-intersection sub-network of Changsha, China, with class shares taken from 4.52
+million trip records and class-specific saturation headways measured in dedicated
+discharge experiments. On this environment we implement and evaluate BH-MTCRL,
+which couples a group-based route-guidance policy with a multi-agent signal policy
+through behaviour-aware arrival and capacity signals, aligns their returns with a
+semi-Markov formulation, and adds a joint action-value critic with counterfactual
+credit assignment.
+
+The contributions are the following.
+
+\begin{enumerate}
+\item A behaviour-heterogeneous mixed-autonomy environment in which the four vehicle
+classes differ in car-following, speed imperfection and lane changing, AVs are
+parameterised as automated rather than cautious vehicles, and the class shares are
+reconciled with trip-level empirical data. Saturation headways are measured per
+class and the heterogeneity correction of the discharge model is estimated and
+cross-validated, rather than assumed.
+
+\item A formulation of the demand--capacity coupling in which the arrival signal
+passed from routing to signals and the capacity signal passed back are both
+functions of the class composition, so that heterogeneity enters the transition
+model rather than being appended to the state vector as an extra variable.
+
+\item A multi-timescale cooperative learning scheme with semi-Markov route returns,
+a shared joint action-value critic and counterfactual credit assignment, together
+with an explicit validation protocol that replays paired simulation branches from
+identical states to test whether the critic's counterfactual estimates can be
+trusted.
+
+\item An evaluation that separates the route and signal contributions to emissions
+through a $2\times2$ design on a frozen joint policy, and reports the resulting
+interaction term instead of a single aggregate improvement.
+
+\item A candid account of what did not work. The counterfactual critic does not
+resolve route-side counterfactuals at the training budget available, the learned
+joint policy does not beat a tuned max-pressure plus eco-routing baseline on the
+full-demand horizon, and the emission advantage observed at the training horizon
+does not survive a change of horizon. We report these outcomes with the evidence
+that produced them, because they constrain how carbon-aware cooperative control
+should be designed and evaluated.
+\end{enumerate}
+
+The remainder of the paper reviews related work (\cref{sec:related}), presents the
+method (\cref{sec:method}), describes the experimental design
+(\cref{sec:exp}), reports results (\cref{sec:results}) and concludes
+(\cref{sec:conclusions}).

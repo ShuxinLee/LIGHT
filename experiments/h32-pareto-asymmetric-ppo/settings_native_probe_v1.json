@@ -1,0 +1,20 @@
+{
+  "stage": "H32B2_NATIVE_ALL16_FRESH_EVAL_INTERFACE_PROBE",
+  "seed": 32101, "seconds": 300, "step_seconds": 0.5, "action_ticks": 20,
+  "yellow_seconds": 3, "intersections": 16, "actions": 4,
+  "execution_device": "cpu", "torch_threads": 1, "max_parallel": 1,
+  "wall_timeout_seconds": 900, "fixture_timeout_seconds": 120,
+  "metric_tolerance": 1e-7, "feature_tolerance": 1e-6, "intent_coverage_minimum": 0.9,
+  "style_types": {"behavior_calm": 0, "behavior_neutral": 1, "behavior_aggressive": 2},
+  "reference_config": "configs/tsc/b22_confirm_ppo_s1121.yml",
+  "reference_sim": "configs/sim/b22_confirm_ppo_s1121.cfg",
+  "network_file": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "route_file": "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml",
+  "software_registration": "outputs/behavior_signal_summary/dbh_h32/rollout_fixture_recovery2/registration.json",
+  "software_review": "outputs/behavior_signal_summary/dbh_h32/rollout_fixture_recovery2/independent_review.json",
+  "learner_settings": "experiments/h32-pareto-asymmetric-ppo/settings_rollout_interface_v1.json",
+  "protocol": "experiments/h32-pareto-asymmetric-ppo/protocol_native_probe_v1.md",
+  "runtime_root": "/home/lee/dbh_h32_runtime/native_probe_v1",
+  "output_root": "outputs/behavior_signal_summary/dbh_h32/native_probe_v1",
+  "policy_training_authorized": false, "screen_authorized": false, "formal_authorized": false
+}

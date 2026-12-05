@@ -1,0 +1,32 @@
+includes:
+  - configs/experiments_dbh_redesign_h15/exp_redesign_h15_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h15_shared_local_adapter_ppo
+  h15_adapter_rank: 4
+  h15_diagnostic_interval_updates: 1
+
+redesign_h15:
+  method_name: Shared-PPO-LocalAdapters
+  local_adapters: true
+  actor_local_adapter: true
+  critic_local_adapter: true
+  adapter_rank: 4
+  adapter_activation: tanh
+  adapter_bias: false
+  adapter_output_initialization: 0.0
+  adapter_location: second_hidden_to_output_residual
+  shared_actor_trunk: true
+  shared_critic_trunk: true
+  distinct_actor_adapters: 16
+  distinct_critic_adapters: 16
+  sample_adapter_routing: intersection_rank
+  agent_id_observation: false
+  behavior_input: false
+  parameter_sharing: partial
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

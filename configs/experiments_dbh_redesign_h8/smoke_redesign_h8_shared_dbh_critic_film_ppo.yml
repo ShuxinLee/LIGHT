@@ -1,0 +1,16 @@
+includes:
+  - configs/experiments_dbh_redesign_h8/exp_redesign_h8_shared_dbh_critic_film_ppo.yml
+
+model:
+  name: smoke_redesign_h8_shared_dbh_critic_film_ppo
+  h8_diagnostic_interval_updates: 1
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h8:
+  phase: smoke
+  frozen_seeds: [151]
+

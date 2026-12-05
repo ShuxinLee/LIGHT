@@ -1,0 +1,27 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_shared_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h8_shared_ppo_lc
+
+redesign_h8:
+  method_name: Shared-PPO-LC
+  hypothesis: critic_only_behavior_conditioning
+  behavior_fusion: none
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  actor_behavior_path: false
+  critic_behavior_path: false
+  future_data_allowed: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

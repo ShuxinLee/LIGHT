@@ -1,0 +1,80 @@
+task:
+  description: use RL methods to optimize traffic signal control problems
+  task_name: tsc
+world:
+  interval: 0.5
+  seed: 1502
+  dir: data/
+  saveReplay: true
+  report_log_mode: normal
+  report_log_rate: 10
+  no_warning: true
+  gui: false
+  rlTrafficLight: true
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+  emv_preemption: none
+  freeze_sim_config: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  strict_signal_transition: true
+  strict_yellow_duration_seconds: 3.0
+  safety_diagnostics_enabled: true
+trainer:
+  thread: 4
+  ngpu: 0
+  learning_start: 0
+  buffer_size: 1024
+  steps: 3840
+  test_steps: 3840
+  yellow_length: 5
+  action_interval: 40
+  episodes: 200
+  update_model_rate: 1
+  update_target_rate: 10
+  test_when_train: false
+model:
+  name: h23_ppo_ck1122_s1502
+  train_model: false
+  test_model: true
+  load_model: true
+  graphic: false
+  vehicle_max: 1
+  learning_rate: 0.0003
+  batch_size: 64
+  gamma: 0.99
+  epsilon: 0.0
+  epsilon_decay: 1.0
+  epsilon_min: 0.0
+  grad_clip: 0.5
+  one_hot: true
+  phase: true
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ppo_epochs: 4
+  entropy_coef: 0.01
+  value_coef: 0.5
+  update_interval: 1024
+  behavior_gate: false
+  behavior_graph: false
+  behavior_confidence: false
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+logger:
+  root_dir: data_with_emv/
+  log_dir: logger/
+  replay_dir: replay/
+  model_dir: model/
+  data_dir: dataset/
+  save_model: true
+  save_rate: 20
+  attention: false

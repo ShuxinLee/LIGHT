@@ -1,0 +1,131 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": false,
+ "test_seeds": [
+  0,
+  1,
+  2
+ ],
+ "out_dir": "results/eval/aggressive",
+ "methods": [
+  {
+   "label": "BH_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "Fixed_a10",
+   "algo": "fixed_time",
+   "overrides": {
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_a20",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "agg": 0.2
+   }
+  },
+  {
+   "label": "MPEco_a20",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "agg": 0.2
+   }
+  },
+  {
+   "label": "Fixed_a20",
+   "algo": "fixed_time",
+   "overrides": {
+    "agg": 0.2
+   }
+  },
+  {
+   "label": "BH_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "Fixed_a30",
+   "algo": "fixed_time",
+   "overrides": {
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_a40",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "agg": 0.4
+   }
+  },
+  {
+   "label": "MPEco_a40",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "agg": 0.4
+   }
+  },
+  {
+   "label": "Fixed_a40",
+   "algo": "fixed_time",
+   "overrides": {
+    "agg": 0.4
+   }
+  },
+  {
+   "label": "BH_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "Fixed_a50",
+   "algo": "fixed_time",
+   "overrides": {
+    "agg": 0.5
+   }
+  }
+ ]
+}

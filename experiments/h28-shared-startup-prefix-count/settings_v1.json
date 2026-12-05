@@ -1,0 +1,30 @@
+{
+  "network": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "route": "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml",
+  "reference_config": "configs/tsc/b22_confirm_ppo_s1121.yml",
+  "reference_sim": "configs/sim/b22_confirm_ppo_s1121.cfg",
+  "protocol": "experiments/h28-shared-startup-prefix-count/protocol_v1.md",
+  "output_root": "outputs/behavior_signal_summary/dbh_h28",
+  "profile": "outputs/behavior_signal_summary/dbh_h28/calibration_v1/fit/profile.json",
+  "methods": ["neutral_nmpc"],
+  "smoke_seed": 1670,
+  "calibration_seeds": [1671, 1672],
+  "holdout_seeds": [1673, 1674],
+  "smoke_seconds": 300,
+  "calibration_seconds": 1800,
+  "holdout_seconds": 1800,
+  "step_seconds": 0.5,
+  "action_ticks": 20,
+  "yellow_seconds": 3.0,
+  "expected_intersections": 16,
+  "max_parallel": 2,
+  "wall_timeout_seconds": 1800,
+  "smoke_fixture_profile": {"tau": 1.0, "pooled_h": 2.0, "style_h": {"calm": 2.0, "neutral": 2.0, "aggressive": 2.0}},
+  "planner": {
+    "interval_seconds": 10, "horizon_intervals": 3, "model_tick_seconds": 1,
+    "yellow_seconds": 3.0, "vehicle_storage_meters": 7.5, "stopped_speed_threshold": 0.1,
+    "headway_seconds": {"calm": 3.0, "neutral": 2.6, "aggressive": 2.4},
+    "startup_seconds": {"calm": 1.0, "neutral": 0.9, "aggressive": 0.8},
+    "type_ids": {"behavior_calm": "calm", "behavior_neutral": "neutral", "behavior_aggressive": "aggressive"}
+  }
+}

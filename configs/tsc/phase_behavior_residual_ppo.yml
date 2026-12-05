@@ -1,0 +1,18 @@
+includes:
+  - configs/tsc/ppo.yml
+
+model:
+  name: phase_behavior_residual_ppo
+  b24_count_scale: 20.0
+  b24_phase_hidden: 16
+  b24_strict_unknown_types: true
+  b24_provider_log_interval_queries: 0
+  b24_diagnostic_interval_updates: 20
+
+world:
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  behavior_reward:
+    enabled: false

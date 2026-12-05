@@ -1,0 +1,49 @@
+includes:
+  - configs/tsc/dqn.yml
+
+world:
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    # Fill these paths before running behavior-aware signal-control experiments.
+    style_distribution_file: ""
+    intersection_mapping_file: ""
+    simulation_start_time: ""
+    time_bin_minutes: 15
+    default_behavior: "uniform"
+  behavior_state:
+    enabled: true
+    features:
+      - calm_share
+      - neutral_share
+      - aggressive_share
+      - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: true
+    mode: "risk_weighted_queue"
+    lambda_aggressive: 0.2
+    lambda_entropy: 0.1
+    normalize_entropy: true
+    clip_risk_weight: true
+    min_risk_weight: 1.0
+    max_risk_weight: 1.5
+    log_components: true
+
+model:
+  name: "bha_ddqn"
+  behavior_dim: 4
+  behavior_fusion: "concat"
+  hidden_size: 64
+  behavior_hidden_size: 16
+  double_dqn: true
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay: 0.995
+
+trainer:
+  update_target_rate: 200

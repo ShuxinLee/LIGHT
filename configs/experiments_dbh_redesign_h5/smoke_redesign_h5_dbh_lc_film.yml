@@ -1,0 +1,11 @@
+includes:
+  - configs/experiments_dbh_redesign_h5/exp_redesign_h5_dbh_lc_film.yml
+
+model:
+  name: smoke_redesign_h5_dbh_lc_film
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+

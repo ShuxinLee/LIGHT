@@ -1,0 +1,33 @@
+includes:
+  - configs/experiments_dbh_redesign_h9/exp_redesign_h9_shared_ppo_lc.yml
+
+world:
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h17_shared_ppo_lc
+
+redesign_h17:
+  method_name: Shared-PPO-LC
+  hypothesis: phase_conditioned_behavior_service
+  phase_behavior_residual: false
+  behavior_input: false
+  controlled_upper_bound: true
+  deployable_method_claim: false
+  typed_route_shared_by_pair: true
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  critic_behavior_input: false
+  future_data_allowed: false
+  state_mutation_allowed: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

@@ -1,0 +1,142 @@
+task:
+  description: use RL methods to optimize traffic signal control problems
+  task_name: tsc
+world:
+  interval: 0.5
+  seed: 1101
+  dir: data/
+  saveReplay: true
+  report_log_mode: normal
+  report_log_rate: 10
+  no_warning: true
+  gui: false
+  rlTrafficLight: true
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+  emv_preemption: none
+  network: changsha4x4
+  interface: libsumo
+  behavior_perturbation:
+    enabled: false
+    mode: none
+    seed: 42
+    shift_bins: 1
+    preserve_distribution: true
+    log_mapping: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  freeze_sim_config: true
+  strict_signal_transition: true
+  strict_yellow_duration_seconds: 3.0
+  safety_diagnostics_enabled: true
+trainer:
+  thread: 4
+  ngpu: 0
+  learning_start: 32
+  buffer_size: 256
+  steps: 1200
+  test_steps: 1200
+  yellow_length: 3
+  action_interval: 20
+  episodes: 1
+  update_model_rate: 1
+  update_target_rate: 10
+  test_when_train: false
+model:
+  name: b22_ppo_lc_smoke
+  train_model: true
+  test_model: true
+  load_model: false
+  graphic: false
+  vehicle_max: 1
+  learning_rate: 0.0003
+  batch_size: 32
+  gamma: 0.99
+  epsilon: 0.0
+  epsilon_decay: 1.0
+  epsilon_min: 0.0
+  grad_clip: 0.5
+  one_hot: true
+  phase: false
+  gae_lambda: 0.95
+  hidden_dim: 128
+  behavior_dim: 4
+  behavior_hidden_dim: 32
+  fused_dim: 128
+  behavior_fusion: gated_residual
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  behavior_graph_file: data/behavior/changsha/changsha4x4_intersection_adjacency.npy
+  log_behavior_gate: true
+  diagnostic_log_interval_steps: 60
+  update_interval: 32
+  ppo_epochs: 4
+  clip_range: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  use_gpu: true
+  device: cuda
+  behavior_gate: false
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_confidence_gate: false
+logger:
+  root_dir: data_with_emv/
+  log_dir: logger
+  replay_dir: replay
+  model_dir: model/
+  data_dir: dataset
+  save_model: true
+  save_rate: 1
+  attention: false
+  get_attention: false
+bcg_screening:
+  experiment_id: 1
+  experiment_name: PPO/IPPO
+  behavior_state_enabled: false
+  behavior_gate: false
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_confidence_gate: false
+bg_ppo_200ep:
+  experiment_id: 1
+  method_name: PPO
+  behavior_state: false
+  behavior_gate: false
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_reward: false
+  behavior_perturbation: none
+redesign_v2:
+  method_name: PPO-LC
+  observation: incoming_lane_count
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+redesign_h5:
+  method_name: PPO-LC
+  hypothesis: reliability_aware_film_on_frozen_ppo_state
+  behavior_fusion: none
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+redesign_h4:
+  method_name: PPO-LC
+  hypothesis: parameter_sharing
+  parameter_sharing: false
+  pooled_rollouts: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

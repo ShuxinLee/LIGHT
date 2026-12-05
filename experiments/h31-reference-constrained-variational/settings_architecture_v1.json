@@ -1,0 +1,35 @@
+{
+  "stage": "H31A_REFERENCE_CONSTRAINED_VARIATIONAL_SOFTWARE",
+  "protocol": "experiments/h31-reference-constrained-variational/protocol_architecture_v1.md",
+  "model": "utils/traffic/reference_constrained_variational.py",
+  "tests": "tests/test_h31_reference_constrained_variational.py",
+  "test_module": "tests.test_h31_reference_constrained_variational",
+  "output_root": "outputs/behavior_signal_summary/dbh_h31/architecture_v1",
+  "protected_registrations": [
+    "outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h30/architecture_v1/registration.json",
+    "outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/registration.json"
+  ],
+  "reference_inputs": [
+    "configs/tsc/b22_confirm_ppo_s1121.yml",
+    "configs/sim/b22_confirm_ppo_s1121.cfg",
+    "data/raw_data/changsha4x4/changsha4x4.net.xml",
+    "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml"
+  ],
+  "common_dim": 10,
+  "style_dim": 3,
+  "hidden_dim": 16,
+  "actions": 4,
+  "intersections": 16,
+  "initialization_fixture_seed": 31000,
+  "numerical_fixture_seed": 31001,
+  "kl_budget": 0.02,
+  "eta_floor": 1e-8,
+  "solver_max_iterations": 400,
+  "feasibility_tolerance": 1e-7,
+  "relative_dual_gap_tolerance": 1e-6,
+  "runner_timeout_seconds": 180,
+  "simulation_authorized": false,
+  "policy_training_authorized": false,
+  "formal_authorized": false
+}

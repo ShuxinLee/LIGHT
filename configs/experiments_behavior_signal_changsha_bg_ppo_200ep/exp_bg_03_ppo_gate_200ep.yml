@@ -1,0 +1,50 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/exp_bcg_03_ppo_gate.yml
+
+world:
+  network: changsha4x4
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+  behavior_perturbation:
+    enabled: false
+    mode: none
+
+model:
+  name: bcg_ppo
+  behavior_fusion: gated_residual
+  use_behavior_gate: true
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  behavior_gate: true
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_confidence_gate: false
+  log_behavior_gate: true
+  diagnostic_log_interval_steps: 60
+  diagnostic_dir: outputs/behavior_signal_bg_ppo_200ep/changsha/diagnostics
+  use_gpu: true
+  device: cuda
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false
+
+bg_ppo_200ep:
+  experiment_id: 3
+  method_name: "PPO+Gate"
+  behavior_state: true
+  behavior_gate: true
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_reward: false
+  behavior_perturbation: none
+

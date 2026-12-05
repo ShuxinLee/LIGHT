@@ -1,0 +1,26 @@
+includes:
+  - configs/experiments_dbh_redesign_h13/exp_redesign_h13_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h13_shared_local_neighbor_ppo
+  h13_neighbor_aggregation: synchronized_degree_normalized_one_hop_mean
+  h13_context_interval_decisions: 10
+  h13_diagnostic_interval_updates: 20
+
+redesign_h13:
+  method_name: Shared-LocalNeighbor-PPO
+  local_neighbor_context: true
+  neighbor_aggregation: synchronized_degree_normalized_one_hop_mean
+  adjacency_source: frozen_sumo_physical_one_hop
+  actor_neighbor_context: true
+  critic_neighbor_context: true
+  actor_neighbor_columns_initialization: 0.0
+  critic_neighbor_columns_initialization: 0.0
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

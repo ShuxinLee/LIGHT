@@ -1,0 +1,104 @@
+task:
+  description: use RL methods to optimize traffic signal control problems
+  task_name: tsc
+world:
+  interval: 0.5
+  seed: 1212
+  dir: data/
+  saveReplay: true
+  report_log_mode: normal
+  report_log_rate: 10
+  no_warning: true
+  gui: false
+  rlTrafficLight: true
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+  emv_preemption: none
+  freeze_sim_config: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  strict_signal_transition: true
+  strict_yellow_duration_seconds: 3.0
+  safety_diagnostics_enabled: true
+trainer:
+  thread: 4
+  ngpu: -1
+  learning_start: 5000
+  buffer_size: 10000
+  steps: 7200
+  test_steps: 7200
+  yellow_length: 3
+  action_interval: 20
+  episodes: 50
+  update_model_rate: 30
+  update_target_rate: 30
+  test_when_train: false
+model:
+  name: maddpg
+  train_model: true
+  test_model: true
+  load_model: false
+  graphic: false
+  vehicle_max: 1
+  learning_rate: 0.001
+  batch_size: 256
+  gamma: 0.95
+  epsilon: 0.5
+  epsilon_decay: 0.99
+  epsilon_min: 0.01
+  grad_clip: 0.5
+  one_hot: false
+  phase: false
+  local_q_learn: false
+  tau: 0.01
+  NEIGHBOR_NUM: 4
+  NEIGHBOR_EDGE_NUM: 4
+  device: cuda
+  use_gpu: true
+  behavior_gate: false
+  behavior_graph: false
+  behavior_confidence: false
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  update_interval: 1024
+logger:
+  root_dir: data_with_emv/
+  log_dir: logger
+  replay_dir: replay
+  model_dir: model/
+  data_dir: dataset
+  save_model: true
+  save_rate: 50
+  attention: false
+  save_dir: model
+  get_attention: false
+  ave_model: true
+  train_model: true
+  test_model: true
+  load_model: false
+traffic:
+  one_hot: false
+  phase: false
+  thread_num: 4
+  ACTION_PATTERN: set
+  MIN_ACTION_TIME: 10
+  YELLOW_TIME: 5
+  ALL_RED_TIME: 0
+  NUM_PHASES: 8
+  NUM_LANES: 1
+  ACTION_DIM: 2
+  MEASURE_TIME: 10
+  IF_GUI: true
+  DEBUG: false
+  INTERVAL: 1
+  SAVEREPLAY: true
+  RLTRAFFICLIGHT: true

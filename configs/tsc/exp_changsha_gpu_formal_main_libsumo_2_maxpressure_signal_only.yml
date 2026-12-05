@@ -1,0 +1,17 @@
+includes:
+  - configs/tsc/exp_changsha_gpu_formal_main_2_maxpressure_signal_only.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+
+trainer:
+  episodes: 100
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false

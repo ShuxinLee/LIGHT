@@ -1,0 +1,30 @@
+includes:
+  - configs/experiments_dbh_redesign_h11/exp_redesign_h11_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h11_shared_temporal_delta_ppo
+  h11_delta_scale: 20.0
+  h11_delta_clip: [-1.0, 1.0]
+  h11_log_interval_queries: 30
+  h11_diagnostic_interval_updates: 20
+
+redesign_h11:
+  method_name: Shared-TemporalDelta-PPO
+  hypothesis: causal_temporal_delta_state
+  temporal_delta_state: true
+  temporal_source: causal_one_step_lane_count_difference
+  delta_scale: 20.0
+  delta_clip: [-1.0, 1.0]
+  episode_initial_delta: 0.0
+  actor_temporal_input: true
+  critic_temporal_input: true
+  temporal_columns_initialization: 0.0
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

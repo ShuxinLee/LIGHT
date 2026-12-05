@@ -1,0 +1,79 @@
+task:
+  description: use RL methods to optimize traffic signal control problems
+  task_name: tsc
+world:
+  interval: 0.5
+  seed: 1112
+  dir: data/
+  saveReplay: true
+  report_log_mode: normal
+  report_log_rate: 10
+  no_warning: false
+  gui: false
+  rlTrafficLight: true
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+  emv_preemption: none
+  freeze_sim_config: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  strict_signal_transition: true
+  strict_yellow_duration_seconds: 3.0
+  safety_diagnostics_enabled: true
+trainer:
+  thread: 4
+  ngpu: 0
+  learning_start: 0
+  buffer_size: 0
+  steps: 7200
+  test_steps: 7200
+  yellow_length: 5
+  action_interval: 20
+  episodes: 50
+  update_model_rate: 0
+  update_target_rate: 0
+  test_when_train: false
+  learning_rate: 0
+model:
+  name: b22_diag_fixedtime_s1112
+  train_model: false
+  test_model: true
+  load_model: true
+  graphic: false
+  vehicle_max: 1
+  learning_rate: 0.001
+  batch_size: 64
+  gamma: 0.95
+  epsilon: 0.5
+  epsilon_decay: 0.99
+  epsilon_min: 0.05
+  grad_clip: 5.0
+  one_hot: false
+  phase: false
+  t_fixed: 30
+  behavior_gate: false
+  behavior_graph: false
+  behavior_confidence: false
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+logger:
+  root_dir: data_with_emv/
+  log_dir: logger/
+  replay_dir: replay/
+  model_dir: model/
+  data_dir: dataset/
+  save_model: false
+  save_rate: 10
+  attention: false
+  train_model: false
+  test_model: true
+  load_model: false

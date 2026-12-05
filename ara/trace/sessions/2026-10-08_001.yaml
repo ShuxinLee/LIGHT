@@ -1,0 +1,29 @@
+session:
+  id: 2026-10-08_001
+  timestamp: '2026-10-08'
+  summary: Explicit new human redesign after H31 reference closure;H32 PA/BH-PA-PPO source prototype and independent arithmetic pass;no simulation/control result
+events_logged:
+  - {type: pivot, id: N64, provenance: user, summary: Human requests new algorithm,not a retry or guaranteed gain.}
+  - {type: decision, id: N65, provenance: ai-suggested, summary: Select direct two-cost policy gradient and training-only informed value critic instead of actor concat/teacher/oracle.}
+  - {type: experiment, id: N66, provenance: ai-executed, summary: Preregistered39source tests and1033independent checksPASS;280protected hashes unchanged;zero traffic.}
+  - {type: decision, id: N67, provenance: ai-executed, summary: Resume SAMEdbh ACTIVE for actual H32B implementation and separately registered smoke only.}
+ai_actions:
+  - action: Verified official ICML2026 informed asymmetric actor-critic,ICLR2025 C-MORL and classical gradient foundation;read reproduced PPO comparisons without treating unsafe/short-screen gains as final evidence.
+    provenance: ai-executed
+    files_changed: [experiments/h32-pareto-asymmetric-ppo/design_v1.md, experiments/h32-pareto-asymmetric-ppo/literature_audit_v1.md]
+  - action: Created typed all16 independent-model/vector-GAE/cost-surrogate/common-gradient and actual Adam transaction primitives;preregistered before39fixtures and1033independent sums/grid/model/rollback checks.
+    provenance: ai-executed
+    files_changed: [utils/traffic/pareto_asymmetric_ppo.py, tests/test_h32_pareto_asymmetric_ppo.py, scripts/check_h32_architecture.py, scripts/review_h32_architecture.py, experiments/h32-pareto-asymmetric-ppo/protocol_architecture_v1.md, experiments/h32-pareto-asymmetric-ppo/settings_architecture_v1.json, experiments/h32-pareto-asymmetric-ppo/validation_plan_v1.md]
+  - action: Updated state/findings/log and scoped report;restored same automation on new human authority,retaining name/thread/30min/quiet notification and all old closure/seed restrictions;no Word/PDF or traffic.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, outputs/behavior_signal_summary/dbh_h32/h32a_redesign_report.md]
+claims_touched:
+  - {id: C31, action: created_untested_control_hypothesis, provenance: ai-suggested}
+  - {id: C32, action: created_scoped_software_evidence, provenance: ai-executed}
+open_threads:
+  - H32B actual native configuration/observation/phase/reward/cost/update and causal-label adapter is not complete;traffic requires new actual pre-data registration.
+  - Actor never takes behavior at deployment;hypothesis is training value-information gain and needs matched neutral/permutation control attribution.
+  - Sampled guards and exact gradient arithmetic do not establish whole-network safety,critic informativeness,formal dual10percent or global optimality.
+ai_suggestions_pending:
+  - Native environment reward is unchanged but policy-learning objective explicitly differs;apply identically to neutral and BH and disclose in comparisons.
+  - H31 reference safety failure did not test its untrained policy;preserve that scope and avoid making old negative evidence a proof of new success.

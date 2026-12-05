@@ -1,0 +1,11 @@
+{
+  "stage": "H33B1_CAUSAL_TELEMETRY_SOURCE_ONLY",
+  "software_seed": 33100,
+  "source_timeout_seconds": 180,
+  "prior_registration": "outputs/behavior_signal_summary/dbh_h33/architecture_v1/registration.json",
+  "protocol": "experiments/h33-service-deficit-ppo/protocol_causal_source_v1.md",
+  "network_file": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "output_root": "outputs/behavior_signal_summary/dbh_h33/causal_source_v1",
+  "traffic_authorized": false,
+  "training_authorized": false
+}

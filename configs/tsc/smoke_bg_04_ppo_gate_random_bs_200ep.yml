@@ -1,0 +1,3 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bg_ppo_200ep_smoke/smoke_bg_04_ppo_gate_random_bs_200ep.yml
+

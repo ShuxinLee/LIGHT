@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Temporary scratch files
+tmp_*.py
+tmp_*.tex
+
+# Large regenerable outputs
+# SUMO tripinfo traces (1.4 GB) are rebuilt by any rerun; the aggregated metrics are in
+# results/eval/*/eval_rows.json
+results/raw/**/trip_*.xml
+# Intermediate training checkpoints: model_final.pt / jointq_final.pt are kept
+results/raw/**/model_ep*.pt
+results/raw/**/jointq_ep*.pt
+
+# Third-party raw behaviour table (820 MB, not redistributable)
+data/raw/behavior/*.csv
+
+# Delivery archive (duplicate of the repository contents)
+*.zip
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

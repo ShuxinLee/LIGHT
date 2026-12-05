@@ -1,0 +1,34 @@
+session:
+  id: 2026-10-04_001
+  timestamp: '2026-10-04'
+  summary: Completed bounded H25 module redesign and retained the failed prediction result.
+user_instruction:
+  provenance: user
+  description: Redesign behavior module because behavior-neutral improves over MP but behavioral version is worse.
+events_logged:
+  - {type: question, id: N10, provenance: user, summary: User proposes possible attachment problem;causality unconfirmed}
+  - {type: decision, id: N11, provenance: ai-suggested, summary: Freeze prefix-service and predictive adequacy before control}
+  - {type: experiment, id: N12, provenance: ai-executed, summary: 29 tests and four bounded simulations;raw independent audit passes}
+  - {type: dead_end, id: N13, provenance: ai-executed, summary: Prefix service MAE worsens9.905257%;frozen gate closes v1}
+claims_touched:
+  - {id: C06, action: created, provenance: ai-executed}
+  - {id: C07, action: created, provenance: ai-executed}
+ai_actions:
+  - action: Registered protocol before implementing ordered cohort dynamics and a locked isolated controller.
+    provenance: ai-executed
+    files_changed: [experiments/h25-prefix-behavior-service, utils/traffic/prefix_behavior_network_control.py, utils/traffic/prefix_prediction_diagnostics.py, scripts/run_h25_prefix_behavior_control.py]
+  - action: Executed smoke1610 and neutral-acting shadow predictions1611/1612;no model fit or optimizer update.
+    provenance: ai-executed
+    files_changed: [outputs/behavior_signal_summary/dbh_h25/smoke_v1, outputs/behavior_signal_summary/dbh_h25/prediction_v1]
+  - action: Reproduced failed gate independently and updated all operational records and reports.
+    provenance: ai-executed
+    files_changed: [scripts/analyze_h25_prefix_prediction.py, scripts/audit_h25_prefix_prediction_independent.py, scripts/audit_h25_labels_postrun.py, research-state.yaml, findings.md, research-log.md]
+open_threads:
+  - New effective-service identifiability/calibration question needs a separate finite protocol and untouched seeds.
+  - Physical stopped-queue evaluation and strongest safety-qualified baseline remain unresolved.
+  - H25 prediction failure cannot establish unrun control benefit or lack thereof.
+ai_suggestions_pending:
+  - Investigate service-model parameter applicability before further architecture changes;not yet an executed or human-confirmed calibration protocol.
+observations:
+  - Current delay is dimensionless speed loss,not seconds per vehicle.
+  - Fixed route/action/reward hashes intact;all failures/negative seeds retained;no active experimental process at completion.

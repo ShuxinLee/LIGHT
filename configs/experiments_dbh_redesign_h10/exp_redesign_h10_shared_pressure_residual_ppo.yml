@@ -1,0 +1,26 @@
+includes:
+  - configs/experiments_dbh_redesign_h10/exp_redesign_h10_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h10_shared_pressure_residual_ppo
+  h10_pressure_normalization: per_intersection_max_abs_floor_1
+  h10_provider_log_interval_queries: 30
+  h10_diagnostic_interval_updates: 20
+
+redesign_h10:
+  method_name: Shared-PressureResidual-PPO
+  hypothesis: phase_structured_pressure_residual
+  phase_pressure_residual: true
+  pressure_source: current_lane_count_and_static_phase_links
+  pressure_normalization: per_intersection_max_abs_floor_1
+  alpha_initialization: 0.0
+  alpha_shared: true
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  critic_pressure_input: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

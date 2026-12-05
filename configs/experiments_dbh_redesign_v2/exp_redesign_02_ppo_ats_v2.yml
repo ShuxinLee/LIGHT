@@ -1,0 +1,24 @@
+includes:
+  - configs/experiments_dbh_redesign_v2/exp_redesign_01_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: false
+
+model:
+  name: exp_redesign_02_ppo_ats_v2
+  phase: true
+  one_hot: true
+  hidden_dim: 128
+  lane_count_scale: 20.0
+  lane_waiting_scale: 20.0
+  phase_duration_scale: 60.0
+
+redesign_v2:
+  method_name: PPO-ATS
+  observation: lane_count_waiting_ratio_phase_duration
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

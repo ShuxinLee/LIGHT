@@ -1,0 +1,90 @@
+session_id: 2026-10-04_007
+date: '2026-10-04'
+mode: post_task_epilogue
+scope: H29_runtime_integration_engineering_not_control_performance
+user_intent:
+  provenance: user
+  statement: Continue genuinely redesigned algorithm with bounded real runtime integration and independent audits.
+actions:
+  provenance: ai-executed
+  feature_collector: utils/traffic/movement_competition_features.py
+  learner_wrapper: utils/traffic/movement_competition_learner.py
+  interval_helper: utils/traffic/h29_common_interval.py
+  runner: scripts/run_h29_movement_competition_smoke.py
+  independent_auditor: scripts/audit_h29_runtime_smoke.py
+  test_count: 38
+  test_result: PASS_software_fixtures
+  test_seconds: 2.270
+  parameters_per_arm: 2222
+  original_agent_world_trainer_modified: false
+  old_closed_protocols_rerun: false
+  formal1701_1705: unread
+executions:
+  provenance: ai-executed
+  h29b_original:
+    seed: 1810
+    child_runs: 2
+    execution: FAILED_before_first_replay_update
+    updates_per_arm: 0
+    wall_seconds: [5.0537, 5.0403]
+  h29b_recovery1:
+    seed: 1810
+    child_runs: 2
+    execution: COMPLETED
+    audit: FAIL_frozen_physical_lane_95pct_gate
+    updates_per_arm: 27
+    exact_attribution_pct: [78.47127759757246, 81.75675675675676]
+    wall_seconds: [13.2931, 13.2385]
+    failed_checks: 2
+  read_only_semantics:
+    same_edge_disagreement_snapshots: 7652
+    cross_edge_errors: 0
+    past_gate_changed: false
+  h29c_intended_movement:
+    seed: 1811
+    child_runs: 2
+    execution: COMPLETED
+    audit: PASS_209_independent_checks
+    train_seconds: 300
+    test_seconds: 300
+    replay_transitions_per_arm: 480
+    updates_per_arm: 27
+    evaluation_updates: 0
+    wall_seconds: [15.316817456, 15.316210763]
+    route_type_phase_safety_errors: 0
+    identical_initial_states_tensors_Q: true
+    labels: PRIVILEGED_SYNTHETIC_CONTROLLED_INPUT
+    movement_scope: current_first_TLS_intent_not_future_executed_turn
+limitations:
+  - H29B/C endpoint reward is not native PPO twenty_tick temporal mean.
+  - Engineering smoke is not baseline performance evidence; no checkpoint promotion.
+  - No final dual10percent, strongest baseline or global optimality claim.
+  - Field style labels and executed future turning lanes are not validated.
+proposal:
+  provenance: ai-suggested
+  next: H29D_native_baseline_and_temporal_reward_preflight
+  protocol: experiments/h29-movement-competitive-ddqn/protocol_matched_baseline_harness_v1.md
+  fresh_seed: 1812
+  arms: [PPO, MaxPressure, neutral_N_MPC, APC_DDQN, BH_APC_DDQN]
+  source_fixtures_and_actual_hash_freeze_before_live: true
+  native_PPO_rollout: 1024
+  temporal_accumulator_software_tests: 4
+  live_temporal_adapter: pending
+  live_baseline_wrappers: pending
+  performance_screen_authorized: false
+operations:
+  provenance: ai-executed
+  current_experiment_processes: 0
+  wsl_available_mib: 18898
+  swap_used_mib: 0
+  account_short_remaining_pct: 76
+  account_weekly_remaining_pct: 49
+  account_quota_is_not_task_cost: true
+  same_automation: dbh
+  automation_status: ACTIVE
+  automation_interval_minutes: 30
+  updated_state_findings_log: true
+  word_or_PDF_generated: false
+claims: [C17, C18, C19]
+nodes: [N30, N31, N32, N33]
+evidence: outputs/behavior_signal_summary/dbh_h29/runtime_integration_summary.md

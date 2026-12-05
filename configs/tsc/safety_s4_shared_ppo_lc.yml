@@ -1,0 +1,42 @@
+includes:
+  - configs/experiments_dbh_redesign_h16/exp_redesign_h16_shared_ppo_lc.yml
+
+model:
+  name: safety_s4_shared_ppo_lc
+  device: cuda
+  train_model: false
+  test_model: true
+
+world:
+  interval: 0.5
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  emv_preemption: none
+  strict_signal_transition: true
+  strict_yellow_duration_seconds: 3.0
+  safety_diagnostics_enabled: true
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+trainer:
+  episodes: 200
+  steps: 7200
+  test_steps: 7200
+  action_interval: 20
+  test_when_train: false
+
+redesign_s4:
+  purpose: trained_h16_checkpoint_safety_transfer
+  source_epoch: 200
+  evaluation_only: true
+  historical_metric_comparison_authorized: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

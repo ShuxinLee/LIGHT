@@ -1,0 +1,31 @@
+includes:
+- configs/tsc/dqn.yml
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: true
+    style_distribution_file: data\behavior\changsha\grid_time_style_distribution_wide_formal.csv
+    intersection_mapping_file: data\behavior\changsha\intersection_grid_mapping.csv
+    simulation_start_time: '2022-02-07 07:15:00'
+    time_bin_minutes: 15
+    default_behavior: uniform
+  behavior_state:
+    enabled: true
+    features:
+    - calm_share
+    - neutral_share
+    - aggressive_share
+    - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: false
+trainer:
+  episodes: 100
+  steps: 3600
+  test_steps: 3600

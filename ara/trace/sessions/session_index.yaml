@@ -1,0 +1,79 @@
+sessions:
+  - id: 2026-09-05_001
+    path: 2026-09-05_001.yaml
+    summary: H18 redesign prototype, four smoke runs, and scoped evidence recording
+  - id: 2026-09-06_001
+    path: 2026-09-06_001.yaml
+    summary: Versioned endpoint repair and pre-data predictive gate registration
+  - id: 2026-09-06_002
+    path: 2026-09-06_002.yaml
+    summary: Executed H18 prediction gate, retained negative result and escalated simulator safety
+  - id: 2026-10-04_001
+    path: 2026-10-04_001.yaml
+    summary: H25 prefix-service redesign, four bounded runs, independently audited failed prediction gate
+  - id: 2026-10-04_002
+    path: 2026-10-04_002.yaml
+    summary: H26 service parameter applicability, five bounded simulations and independently audited failed count-transfer gate
+  - id: 2026-10-04_003
+    path: 2026-10-04_003.yaml
+    summary: H27 clock/service source characterization;fresh measurement frozen and deferred by shared quota
+  - id: 2026-10-04_004
+    path: 2026-10-04_004.yaml
+    summary: H27 actual-clock measurements and independent audit;insufficient pure-style intercept coverage;prospective minimal H28
+  - id: 2026-10-04_005
+    path: 2026-10-04_005.yaml
+    summary: H28 common-startup count validation failed on two fresh holdouts;independent audit and bounded stop with automation paused
+  - id: 2026-10-04_006
+    path: 2026-10-04_006.yaml
+    summary: Human-requested algorithm pivot;small movement-competition Q prototype passes19fixturetests;real integration deferred by shared quota
+  - id: 2026-10-04_007
+    path: 2026-10-04_007.yaml
+    summary: H29 real DDQN integration;preserved1810 attribution failure;fresh1811engineering209checksPASS;temporal reward parity pending fivearm preflight
+  - id: 2026-10-04_008
+    path: 2026-10-04_008.yaml
+    summary: H29D fivearm416checksPASS;separate H29E49tests/hashfreeze and15run50ep matchedscreen launched;early safety evidence retained,no endpoint yet
+  - id: 2026-10-05_001
+    path: 2026-10-05_001.yaml
+    summary: Read-only H29E failure review verified;14 complete and one failed;necessary safety and behavior gates fail;bounded candidate closed and existing dbh paused
+  - id: 2026-10-06_001
+    path: 2026-10-06_001.yaml
+    summary: Human-requested H30 reference-relative dynamics redesign;44 new and77 regression fixtures PASS;pre-data joint-support correction;no traffic execution;existing monitor resumed for bounded fresh work
+  - id: 2026-10-06_002
+    path: 2026-10-06_002.yaml
+    summary: Fresh H30B identity replay failed before predictor fitting;82 software fixtures and3247read-only checks verify negative evidence;original failure retained and same dbh paused
+  - id: 2026-10-06_003
+    path: 2026-10-06_003.yaml
+    summary: Human-requested H31 constrained policy redesign; original numerical failures retained;50software fixtures and345independent checksPASS; no traffic; same monitor resumed for gated live integration
+  - id: 2026-10-06_004
+    path: 2026-10-06_004.yaml
+    summary: Fresh H31 reference probe174216checksPASS exposes signed-delay incompatibility; preserved dtype and import failures; same30signed fixtures plus72regressions and170independent checksPASS; next concrete teacher integration,not control efficacy
+  - id: 2026-10-06_005
+    path: 2026-10-06_005.yaml
+    summary: Registered H31B3 fresh teachers both fail zero-teleport;116software fixtures and1980negative-receipt checksPASS; no fit/student; bounded reference direction closed and same monitor paused
+  - id: 2026-10-08_001
+    path: 2026-10-08_001.yaml
+    summary: Human-requested H32 two-cost PPO and informed training critic redesign;39source fixtures and1033independent checksPASS;no traffic;existing monitor resumed only for gated native-runtime implementation
+  - id: 2026-10-08_002
+    path: 2026-10-08_002.yaml
+    summary: H32 source69tests and2277checks plus fresh600tick native evaluation174341checksPASS; retained failures; genuine traffic optimization pending; same monitor continues bounded registration
+  - id: 2026-10-08_003
+    path: 2026-10-08_003.yaml
+    summary: H32B3 source failures preserved then22tests and616checksPASS; fresh four-arm initialization all teleport before update;2802negative checks verify failure and censoring;direction closed and same monitor paused
+  - id: 2026-10-08_004
+    path: 2026-10-08_004.yaml
+    summary: Human failure-informed H33 redesign;33software tests and1674independent checksPASS;0traffic;permissive-only static limits disclosed;same monitor ACTIVE for bounded causal interface preregistration
+  - id: 2026-10-08_005
+    path: 2026-10-08_005.yaml
+    summary: H33causal16tests/889checks andlive8testsPASS;registered33101untrainedgate910spermissive-onlyinfeasible;streamingand259closurechecksPASS;zero updates/direction closed/same monitor paused
+  - id: 2026-10-09_001
+    path: 2026-10-09_001.yaml
+    summary: Human continuation;new H34domain20tests2293checksPASS;fresh34101untrainedgate1658.5s native teleport;39530917arithmetic and312closurechecksPASS;zero updates/bounded stop/same monitor paused
+  - id: 2026-10-12_001
+    path: 2026-10-12_001.yaml
+    summary: Human individualarrivalmechanism; H35qualified predictionlabelgain0/0 negativegate retained; source-scaledONE H36supplement source10/runtime15fixtures andfresh600tick smoke1291365raw+5996closurePASS;0fit/controlgain; same monitoractive for actualnextregistration
+  - id: 2026-10-12_002
+    path: 2026-10-12_002.yaml
+    summary: FullH36fresh5datasets/6oncefitmodels,98560710raw+2150outcome+102closurePASS;twoheldoutlabelgains0/0 despiteactualbinaryinputbins;registered5%predictionFAIL;scopedcandidateclosed/SAMEmonitorPAUSED/no controlbenefit
+  - id: 2026-10-13_001
+    path: 2026-10-13_001.yaml
+    summary: H37currentaccel temporalexclusion source18fixtures/428checks andfresh7800ticksqualified;fullindividualextra4/4 vsperm5/4 failsregisteredleverage;raw74399469/closure1495PASS;candidateclosed/sameautomationpaused/broadhumanmechanismuntested

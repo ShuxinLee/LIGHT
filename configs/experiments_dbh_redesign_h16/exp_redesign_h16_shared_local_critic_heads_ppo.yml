@@ -1,0 +1,26 @@
+includes:
+  - configs/experiments_dbh_redesign_h16/exp_redesign_h16_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h16_shared_local_critic_heads_ppo
+  h16_diagnostic_interval_updates: 1
+
+redesign_h16:
+  method_name: Shared-PPO-LocalCriticHeads
+  local_critic_heads: true
+  shared_actor: true
+  actor_personalization: false
+  shared_critic_trunk: true
+  distinct_scalar_critic_heads: 16
+  critic_head_initialization: exact_h4_copy
+  sample_head_routing: intersection_rank
+  agent_id_observation: false
+  behavior_input: false
+  parameter_sharing: actor_complete_critic_trunk_only
+  pooled_rollouts: true
+  per_intersection_gae: true
+  global_advantage_normalization: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

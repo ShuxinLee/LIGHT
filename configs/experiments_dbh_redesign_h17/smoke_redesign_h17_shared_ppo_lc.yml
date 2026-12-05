@@ -1,0 +1,18 @@
+includes:
+  - configs/experiments_dbh_redesign_h17/exp_redesign_h17_shared_ppo_lc.yml
+
+model:
+  name: smoke_redesign_h17_shared_ppo_lc
+  update_interval: 16
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h17:
+  phase: paired_smoke_and_mechanism_probe
+  frozen_seeds: [331]
+  smoke_probe_update_interval: 16
+  formal_update_interval_unchanged: true
+

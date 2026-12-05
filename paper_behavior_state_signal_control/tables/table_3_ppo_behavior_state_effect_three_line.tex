@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Effect of behavior-state input on PPO/IPPO.}
+\label{tab:ppo_bs_effect}
+\begin{tabular}{lccccc}
+\toprule
+Metric & Win seeds & Mean improvement (\%) & Std (\%) & Stable advantage & >=0.5\% rule \\
+\midrule
+Travel time (↓) & 3.0/3.0 & 1.01 & 1.01 & True & True \\
+Queue length (↓) & 3.0/3.0 & 10.02 & 11.94 & True & True \\
+Delay (↓) & 3.0/3.0 & 1.96 & 2.39 & True & True \\
+Throughput (↑) & 2.0/3.0 & 0.46 & 0.79 & True & False \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item Improvement is computed relative to PPO/IPPO. Lower-is-better metrics use (base-new)/|base|; throughput uses (new-base)/|base|.
+\end{tablenotes}
+\end{table}

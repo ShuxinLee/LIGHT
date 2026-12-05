@@ -1,0 +1,23 @@
+includes:
+  - configs/experiments_dbh_redesign_h5/exp_redesign_h5_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h5_dbh_lc_film
+  behavior_max_trip_count: 20.0
+  film_scale: 0.25
+
+redesign_h5:
+  method_name: DBH-LC-FiLM-PPO
+  hypothesis: reliability_aware_film_on_frozen_ppo_state
+  behavior_fusion: identity_initialized_reliability_film
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

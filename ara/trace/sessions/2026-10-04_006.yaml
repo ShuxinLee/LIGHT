@@ -1,0 +1,48 @@
+session_id: 2026-10-04_006
+date: '2026-10-04'
+mode: post_task_epilogue
+scope: human_requested_H29_algorithm_redesign_architecture_prototype_only
+user_intent:
+  provenance: user
+  statement: Redesign the algorithm rather than continue extending failed methods.
+proposal:
+  provenance: ai-suggested
+  name: APC-DDQN_and_BH-APC-DDQN
+  mechanism: Small shared movement-masked phase competition Q, not style service tables or PPO priors.
+  control_efficacy: untested
+actions:
+  provenance: ai-executed
+  model: utils/traffic/movement_competition_q.py
+  tests: tests/test_h29_movement_competition.py
+  test_count: 19
+  test_result: PASS_synthetic_software_fixtures_only
+  test_seconds: 2.140
+  parameters_per_arm: 2222
+  traffic_simulations: 0
+  policy_training: false
+  source_integration: pending
+  reward_adapter_audit: pending
+  documentation: experiments/h29-movement-competitive-ddqn/design_v1.md
+  state_yaml_json_consistency: PASS
+decisions:
+  provenance: ai-executed
+  old_service_branch: stays_closed
+  formal1701_1705: unread
+  new_execution_protocol: must_be_frozen_before_simulation
+  quota_short_remaining_pct: 10
+  quota_weekly_remaining_pct: 53
+  quota_not_task_cost: true
+  current_experiment_processes: 0
+  wsl_available_mib: 18897
+  swap_used_mib: 0
+  same_automation: dbh
+  automation_status: ACTIVE_for_new_human_authorized_bounded_integration
+  quota_aware_interval_minutes: 180
+  next: after_reset_runtime_mapping_and_feature_reward_learner_integration_then_separate_frozen_smoke
+claims: [C15, C16]
+nodes: [N26, N27, N28, N29]
+limitations:
+  - Architecture record saved after synthetic tests, not called preregistered traffic evidence.
+  - No simulator mapping or actual control acceptance has passed.
+  - Synthetic vType labels do not establish field-observed style attribution.
+  - No final dual10percent or strongest/global_optimality claim.

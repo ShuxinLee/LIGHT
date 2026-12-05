@@ -1,0 +1,28 @@
+includes:
+  - configs/experiments_dbh_redesign_h7/exp_redesign_h7_shared_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h7_shared_dbh_logit_residual_ppo
+  behavior_max_trip_count: 20.0
+  h7_residual_hidden: 32
+  h7_diagnostic_interval_updates: 20
+
+redesign_h7:
+  method_name: Shared-DBH-LogitResidual-PPO
+  hypothesis: behavior_conditioned_logit_residual
+  behavior_fusion: zero_initialized_reliability_gated_actor_logit_residual
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  actor_only_behavior_path: true
+  critic_behavior_path: false
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

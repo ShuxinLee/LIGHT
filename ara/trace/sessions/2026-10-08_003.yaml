@@ -1,0 +1,36 @@
+session:
+  id: 2026-10-08_003
+  timestamp: '2026-10-08T07:36:11Z'
+  summary: Bounded genuine-update initialization fails before learning; negative evidence independently verified and same monitor paused
+events_logged:
+  - {type: experiment, id: N72, provenance: ai-executed, summary: Retain original19/21 source result with independent scalar reset and legal queue fixture faults before traffic.}
+  - {type: experiment, id: N73, provenance: ai-executed, summary: Versioned bounded recording recovery passes22assertions and616independent checks with model and guards unchanged.}
+  - {type: experiment, id: N74, provenance: ai-executed, summary: Registered fresh32102four-arm actual probe all teleport at1033s before first optimizer update; equal103action prefixes.}
+  - {type: experiment, id: N75, provenance: ai-executed, summary: Preserve original engineeringFAIL and independently verify2802negative checks plus1477current unfinished IDs per arm.}
+  - {type: dead_end, id: N76, provenance: ai-executed, summary: Close bounded initialization direction and pause same automation with no independently evidenced registered successor.}
+ai_actions:
+  - action: Implemented true-update recorder, bounded all16 harness, streaming auditor and source fixtures; original agent/world/trainer/model/guard unchanged.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h32_update_recording.py, scripts/run_h32_genuine_update_probe.py, scripts/audit_h32_genuine_update_probe.py, tests/test_h32_update_recording.py]
+  - action: Preserved original source failures and registered versioned scalar-audit/legal-fixture recovery before tests and actual traffic.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h32_update_recording_recovery1.py, tests/test_h32_update_recording_recovery1.py, scripts/run_h32_genuine_update_recording_recovery1.py, scripts/audit_h32_genuine_update_recording_recovery1.py, experiments/h32-pareto-asymmetric-ppo/protocol_genuine_update_recording_recovery1.md]
+  - action: Ran separately frozen32102four-arm max2WSL-local probe; stopped offending ticks, retained all failed raw/status and sequential original audit, no rerun/seed replacement.
+    provenance: ai-executed
+    files_changed: [outputs/behavior_signal_summary/dbh_h32/genuine_update_recording_recovery1/]
+  - action: Registered bounded independent tail/receipt review, verified censoring and exact expected failures without repeating full auditor or simulation.
+    provenance: ai-executed
+    files_changed: [scripts/review_h32_failed_probe_receipts.py, experiments/h32-pareto-asymmetric-ppo/protocol_failed_probe_receipt_review_v1.md]
+  - action: Closed state/findings/log and negative report; existingdbh update confirmed PAUSED with same name/thread/cadence and no duplicate automation.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, outputs/behavior_signal_summary/dbh_h32/h32b3_negative_evidence_stop_report.md]
+claims_touched:
+  - {id: C31, action: retained_untested_control_hypothesis_not_refuted_by_preupdate_safety_failure, provenance: ai-executed}
+  - {id: C35, action: created_scoped_source_recording_recovery_evidence, provenance: ai-executed}
+  - {id: C36, action: created_actual_initialization_negative_evidence, provenance: ai-executed}
+open_threads:
+  - Teleport root cause is unknown; no evidence-based new bounded successor is registered.
+  - Learned PA/BH policy safety, control benefit and behavioral increment remain untested;0actual optimizer updates.
+  - Completed trips and completed-only travel time are unavailable in partial summaries;1477current unfinished IDs per arm are retained.
+  - Screen/confirmation/formal seeds remain unread and unauthorized; no direct50/200ep or failed32102rerun.
+ai_suggestions_pending: []

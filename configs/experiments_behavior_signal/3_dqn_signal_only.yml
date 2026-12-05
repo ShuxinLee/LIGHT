@@ -1,0 +1,26 @@
+includes:
+  - configs/tsc/dqn.yml
+
+world:
+  seed: 42
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  behavior_data:
+    enabled: false
+    style_distribution_file: ""
+    intersection_mapping_file: ""
+    simulation_start_time: ""
+    time_bin_minutes: 15
+    default_behavior: "uniform"
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+trainer:
+  episodes: 100
+  steps: 3600
+  test_steps: 3600
+

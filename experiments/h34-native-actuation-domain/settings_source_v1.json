@@ -1,0 +1,20 @@
+{
+  "stage": "H34A_NATIVE_ACTUATION_DOMAIN_SOURCE",
+  "software_seed": 34100,
+  "source_timeout_seconds": 180,
+  "review_timeout_seconds": 180,
+  "intersections": 16, "native_actions": 4,
+  "expected_connections": 192,
+  "expected_direct_connections": 128,
+  "expected_invariant_permissive_connections": 64,
+  "minimum_green_seconds": 10.0,
+  "service_deadline_seconds": 120.0,
+  "receiver_block_threshold": 0.9,
+  "network_file": "data/raw_data/changsha4x4/changsha4x4.net.xml",
+  "inherited_registration": "outputs/behavior_signal_summary/dbh_h33/full_horizon_gate_v1/registration.json",
+  "protocol": "experiments/h34-native-actuation-domain/protocol_source_v1.md",
+  "output_root": "outputs/behavior_signal_summary/dbh_h34/source_domain_v1",
+  "traffic_authorized": false, "training_authorized": false,
+  "reserved_live_seed_unrun": 34101,
+  "reserved_update_seed_unrun": 34102
+}

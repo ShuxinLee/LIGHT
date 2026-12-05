@@ -1,0 +1,23 @@
+session:
+  id: 2026-09-06_001
+  timestamp: '2026-09-06'
+  summary: Continued source repair and validation design; no new simulation or efficacy result.
+events_logged:
+  - {type: experiment, id: N05, provenance: ai-executed, summary: Re-extracted final-test metrics with explicit duplicate-execution caveats}
+  - {type: decision, id: N06, provenance: ai-suggested, summary: Registered held-out predictive protocol v1}
+  - {type: claim, id: C03, provenance: ai-executed, summary: Old real_observed queue advantage not supported by Final metrics}
+ai_actions:
+  - action: Added strict endpoint repair, opt-in identical-repeat numerical handling and seven regression tests.
+    provenance: ai-executed
+    files_changed: [scripts/repair_dbh_final_test_endpoints.py, tests/test_dbh_endpoint_repair.py]
+  - action: Wrote new result version and registered predictive protocol; preserved all source results.
+    provenance: ai-executed
+    files_changed: [outputs/behavior_signal_summary/final_test_endpoint_repair/v1, experiments/h18-behavior-queue-dynamics/predictive_gate_protocol_v1.md]
+claims_touched:
+  - {id: C03, action: created, provenance: ai-executed}
+open_threads:
+  - Implement collector/evaluator under predictive protocol; no dataset or score exists yet
+  - Review checkpoint/worker provenance for three repeated 7G-D logs
+  - Audit external baseline endpoints and propagate corrected results into manuscripts
+ai_suggestions_pending:
+  - Prediction thresholds and seed choices are AI-selected preregistration, not explicit user choices

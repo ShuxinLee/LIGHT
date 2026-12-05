@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h12/exp_redesign_h12_shared_ppo_lc.yml
+
+model:
+  name: confirm_redesign_h12_shared_ppo_lc
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+
+redesign_h12:
+  phase: independent_confirmation
+  frozen_seeds: [241, 242, 243]

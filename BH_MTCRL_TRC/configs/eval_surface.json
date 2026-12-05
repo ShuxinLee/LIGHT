@@ -1,0 +1,338 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": false,
+ "test_seeds": [
+  0
+ ],
+ "out_dir": "results/eval/surface",
+ "methods": [
+  {
+   "label": "BH_p000_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p000_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p000_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p000_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p000_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p000_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.0,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "BH_p020_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p020_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p020_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p020_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p020_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p020_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.2,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "BH_p030_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p030_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p030_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p030_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p030_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p030_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.3,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "BH_p050_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p050_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p050_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p050_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p050_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p050_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.5,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "BH_p070_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p070_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p070_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p070_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p070_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p070_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 0.7,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "BH_p100_a10",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "MPEco_p100_a10",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.1
+   }
+  },
+  {
+   "label": "BH_p100_a30",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "MPEco_p100_a30",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.3
+   }
+  },
+  {
+   "label": "BH_p100_a50",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.5
+   }
+  },
+  {
+   "label": "MPEco_p100_a50",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "p_av": 1.0,
+    "agg": 0.5
+   }
+  }
+ ]
+}

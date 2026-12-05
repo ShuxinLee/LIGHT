@@ -1,0 +1,17 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/exp_bcg_06_bcg_ppo_full.yml
+
+world:
+  behavior_perturbation:
+    enabled: true
+    mode: space_shuffle_behavior
+    seed: 42
+    shift_bins: 1
+    preserve_distribution: true
+    log_mapping: true
+
+bcg_screening:
+  experiment_id: 9
+  experiment_name: "BCG-PPO spatial-shuffle behavior placebo"
+  behavior_placebo: space_shuffle_behavior
+

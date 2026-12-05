@@ -1,0 +1,15 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/base_bcg_ppo_50ep.yml
+
+model:
+  name: ppo
+
+bcg_screening:
+  experiment_id: 2
+  experiment_name: "PPO/IPPO+BS"
+  behavior_state_enabled: true
+  behavior_gate: false
+  behavior_confidence: false
+  behavior_graph: false
+  behavior_confidence_gate: false
+  behavior_graph: false

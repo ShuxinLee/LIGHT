@@ -1,0 +1,108 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "edge",
+ "dump_edges": false,
+ "test_seeds": [
+  0,
+  1,
+  2
+ ],
+ "out_dir": "results/eval/demand",
+ "methods": [
+  {
+   "label": "BH_d060",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "demand": 0.6
+   }
+  },
+  {
+   "label": "MPEco_d060",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "demand": 0.6
+   }
+  },
+  {
+   "label": "Fixed_d060",
+   "algo": "fixed_time",
+   "overrides": {
+    "demand": 0.6
+   }
+  },
+  {
+   "label": "BH_d100",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "demand": 1.0
+   }
+  },
+  {
+   "label": "MPEco_d100",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "demand": 1.0
+   }
+  },
+  {
+   "label": "Fixed_d100",
+   "algo": "fixed_time",
+   "overrides": {
+    "demand": 1.0
+   }
+  },
+  {
+   "label": "BH_d140",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "demand": 1.4
+   }
+  },
+  {
+   "label": "MPEco_d140",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "demand": 1.4
+   }
+  },
+  {
+   "label": "Fixed_d140",
+   "algo": "fixed_time",
+   "overrides": {
+    "demand": 1.4
+   }
+  },
+  {
+   "label": "BH_d180",
+   "algo": "bh_mtcrl",
+   "train_seed": 0,
+   "ckpt": "results/raw/bh_mtcrl_v3/seed0/model_final.pt",
+   "overrides": {
+    "demand": 1.8
+   }
+  },
+  {
+   "label": "MPEco_d180",
+   "algo": "mp_ecoroute",
+   "overrides": {
+    "demand": 1.8
+   }
+  },
+  {
+   "label": "Fixed_d180",
+   "algo": "fixed_time",
+   "overrides": {
+    "demand": 1.8
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+includes:
+  - configs/tsc/base.yml
+
+model:
+  name: ppo
+  train_model: True
+  one_hot: True
+  phase: True
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ppo_epochs: 4
+  entropy_coef: 0.01
+  value_coef: 0.5
+  update_interval: 1024
+  batch_size: 64
+  grad_clip: 0.5
+  epsilon: 0.0
+  epsilon_decay: 1.0
+  epsilon_min: 0.0
+
+trainer:
+  learning_start: 0
+  buffer_size: 1024
+  update_model_rate: 1
+  update_target_rate: 10

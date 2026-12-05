@@ -1,0 +1,33 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_01_ppo_base_200ep.yml
+
+world:
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_01_ppo_lc
+  phase: false
+  one_hot: true
+  device: cuda
+
+trainer:
+  episodes: 50
+  steps: 3600
+  test_steps: 3600
+  test_when_train: false
+
+redesign_v2:
+  method_name: PPO-LC
+  observation: incoming_lane_count
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

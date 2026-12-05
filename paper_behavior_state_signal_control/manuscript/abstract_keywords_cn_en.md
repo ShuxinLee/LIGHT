@@ -1,0 +1,10 @@
+# 摘要与关键词
+
+## 中文摘要
+随着城市路网交通需求持续增长，交叉口信号控制需要同时面对交通流时空波动和驾驶行为差异带来的运行不确定性。为在不改变车辆路径选择和需求输入的前提下利用驾驶行为异质性信息，本文构建了驾驶行为状态增强的强化学习信号控制框架。首先，将外部驾驶行为识别结果归并为 Calm、Neutral 和 Aggressive 三类比例，并计算行为熵，形成交叉口—时间粒度的行为状态向量；其次，在固定 OD 与 route 文件的仅信号控制设定下，将行为状态作为可选状态输入接入信号控制智能体；最后，以长沙 4×4 路网为案例，对 PPO/IPPO、PPO/IPPO+BS、DQN+BS、PressLight 和 PressLight+BS 等方法进行比较。实验结果表明，PPO/IPPO+BS 在最终候选方法中取得最优综合主指标表现。与未引入行为状态的 PPO/IPPO 相比，PPO/IPPO+BS 在三个随机种子下均降低了平均行程时间、平均排队长度和平均延误，平均改善率分别为 1.01%、10.02% 和 1.96%。同时，PPO/IPPO+BS 与 DQN+BS 的差距较小，说明行为状态增强并不依赖单一强化学习框架。本文结果支持在信号控制中引入驾驶行为异质性状态信息，但由于实验仅包含三个随机种子和单一路网，相关结论仍需在更多城市路网和更高行为覆盖率数据下进一步验证。
+
+## 英文摘要
+Urban traffic signal control must cope with both time-varying traffic demand and heterogeneity in driving behavior. This study develops a behavior-state-aware reinforcement learning framework for traffic signal control while keeping vehicle routes, OD demand, and route choice fixed during training. External driving-style recognition results are aggregated into Calm, Neutral, and Aggressive shares, together with behavior entropy, to form intersection-level behavior states over time. These behavior states are optionally appended to the signal-control observation without changing the action space or vehicle routing process. Using the Changsha 4×4 network as a case study, we compare PPO/IPPO, PPO/IPPO+BS, DQN+BS, PressLight, and PressLight+BS. The results show that PPO/IPPO+BS achieves the best overall ranking among the final candidate methods. Compared with PPO/IPPO without behavior-state input, PPO/IPPO+BS reduces average travel time, queue length, and delay under all three random seeds, with mean improvements of 1.01%, 10.02%, and 1.96%, respectively. Meanwhile, its performance remains close to DQN+BS, indicating that behavior-state enhancement is not tied to a single reinforcement learning framework. These findings suggest that driving behavior heterogeneity can provide useful state information for signal control, although the conclusions should be further validated on more networks and datasets with higher behavior coverage.
+
+## 关键词
+关键词：驾驶行为异质性；交通信号控制；强化学习；PPO/IPPO；行为状态增强；城市路网

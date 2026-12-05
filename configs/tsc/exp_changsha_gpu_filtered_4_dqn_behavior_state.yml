@@ -1,0 +1,7 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_gpu_filtered/4_dqn_behavior_state_changsha_gpu_filtered.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci

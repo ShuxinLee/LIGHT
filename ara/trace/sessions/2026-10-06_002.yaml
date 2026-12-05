@@ -1,0 +1,91 @@
+session:
+  id: 2026-10-06_002
+  timestamp: '2026-10-06T02:18Z'
+  summary: Fresh H30B replay engineering failed; independently verified negative evidence and registered bounded stop.
+
+events_logged:
+  - type: experiment
+    id: N44
+    provenance: ai-executed
+    summary: Freeze actual31inputs/3libraries; execute reference-only fresh30100smoke, not predictor or control efficacy.
+  - type: experiment
+    id: N45
+    provenance: ai-executed
+    summary: Original18022PASS/598FAIL preserved; seven newfixtures and3247read-onlychecks verify raw failure evidence and hashes.
+  - type: dead_end
+    id: N46
+    provenance: ai-executed
+    summary: Exact physical replay and necessary safety fail; paired labels unusable under this registered mechanism.
+  - type: decision
+    id: N47
+    provenance: ai-executed
+    summary: Execute predeclared stop rule and pause same dbh; no retry, unpaired substitution or H30C launch.
+  - type: claim
+    id: C25
+    provenance: ai-executed
+    summary: Source recorded-safe but replay diverged and teleported; engineering failure verified, behavior efficacy untested.
+
+ai_actions:
+  - action: Implement current-only common/style features and explicit engine/RNG/cache/clock replay plus independent auditor and fixtures.
+    provenance: ai-executed
+    files_changed:
+      - utils/traffic/h30_causal_features.py
+      - utils/traffic/h30_identity_replay.py
+      - scripts/run_h30_identity_replay.py
+      - scripts/audit_h30_identity_replay.py
+      - tests/test_h30_identity_replay.py
+      - experiments/h30-reference-pareto-dynamics/protocol_identity_replay_v1.md
+      - experiments/h30-reference-pareto-dynamics/identity_replay_settings_v1.json
+  - action: Register and execute separate read-only verifier; preserve original failure evidence.
+    provenance: ai-executed
+    files_changed:
+      - experiments/h30-reference-pareto-dynamics/protocol_failure_closure_v1.md
+      - scripts/verify_h30_identity_failure_v1.py
+      - tests/test_h30_failure_closure.py
+      - outputs/behavior_signal_summary/dbh_h30/h30b_closure_report.md
+  - action: Pause existing automation through app tool; verify savedPAUSED and no live research processes; update research state and append findings/log.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md]
+
+claims_touched:
+  - id: C23
+    previous_status: untested
+    current_status: revised
+    reason: Paired collection feasibility failed; behavior-control benefit still empirically untested, not refuted.
+  - id: C24
+    previous_status: supported
+    current_status: supported
+    reason: Historical source-only prototype PASS retained, not expanded into physical replay or efficacy evidence.
+  - id: C25
+    previous_status: null
+    current_status: supported
+    reason: Independently reconstructed original failure, arithmetic, safety IDs, completeness and hashes.
+
+scope_and_outcome:
+  seed: 30100
+  source_ticks: 600
+  replay_a_ticks: 72
+  replay_b_ticks: 60
+  expected_total_ticks: 1800
+  completed_interval_receipts: 36
+  expected_interval_receipts: 90
+  recorded_source_colliding_and_teleport_start_ids: 0
+  recorded_replay_colliding_ids: ['2.0', '2.2']
+  recorded_replay_teleport_start_ids: ['2.2']
+  replay_component_mismatches: 538
+  original_audit_pass_fail: [18022, 598]
+  negative_evidence_verifier_pass_fail: [3247, 0]
+  specific_internal_serialization_cause: UNKNOWN
+  learned_prediction_or_control_tested: false
+  new_simulation_during_verification: false
+  next_stage_authorized: false
+  automation_id: dbh
+  automation_status: PAUSED
+  no_prior_closed_or_reserved_data_reopened: true
+  user_vs_AI_boundary: User authorized autonomous bounded redesign; AI executed implementation, measured failure and prescribed stop, not a user-confirmed mechanism attribution.
+
+evidence:
+  - outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/registration.json
+  - outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/independent_audit.json
+  - outputs/behavior_signal_summary/dbh_h30/identity_replay_v1/failure_closure_v1/closure_verification.json
+  - outputs/behavior_signal_summary/dbh_h30/h30b_closure_report.md

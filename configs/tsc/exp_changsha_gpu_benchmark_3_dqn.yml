@@ -1,0 +1,13 @@
+includes:
+  - configs/tsc/exp_changsha_gpu_3_dqn_signal_only.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci
+
+trainer:
+  episodes: 5
+  steps: 3600
+  test_steps: 0
+

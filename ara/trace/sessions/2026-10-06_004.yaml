@@ -1,0 +1,36 @@
+session:
+  id: 2026-10-06_004
+  timestamp: '2026-10-06'
+  summary: H31B1 fresh reference-only live engineering complete; H31B2 signed native return software complete after preserved local failures; teacher and learner control gates remain pending
+events_logged:
+  - {type: experiment, id: N54, provenance: ai-executed, summary: Fresh31100 reference-only300s probe174216independent checksPASS and no model update.}
+  - {type: claim, id: C28, provenance: ai-executed, summary: Reference arithmetic/mapping verified while590negative native delay labels preserved.}
+  - {type: decision, id: N55, provenance: ai-suggested, summary: Exact signed native return interface,not metric clipping or reward change.}
+  - {type: experiment, id: N56, provenance: ai-executed, summary: Original30tests27PASS/3dtype errors retained.}
+  - {type: experiment, id: N57, provenance: ai-executed, summary: Dtype recovery subprocess MKL import-before-fixture failure retained.}
+  - {type: experiment, id: N58, provenance: ai-executed, summary: Same30tests plus72regressions and170independent signed checksPASS.}
+  - {type: claim, id: C29, provenance: ai-executed, summary: Software signed-domain compatibility only,not reliable traffic critic.}
+  - {type: decision, id: N59, provenance: ai-executed, summary: Same monitor advances separately registered teacher integration without long-training authorization.}
+ai_actions:
+  - action: Registered fresh31100 current feature/native action/reward reference probe,WSL-local state and hash-synchronized receipts; independently rebuilt raw tick arithmetic.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h31_current_features.py, tests/test_h31_current_features.py, scripts/run_h31_current_feature_probe.py, scripts/audit_h31_current_feature_probe.py]
+  - action: Registered signed native delay return model/exact cost translation/expected policy targets/fullmodel optimizer rollback software; preserved two failures then verified local source recovery.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h31_signed_returns.py, utils/traffic/h31_signed_returns_recovery1.py, tests/test_h31_signed_returns.py, tests/test_h31_signed_returns_recovery1.py, tests/test_h31_signed_returns_import_recovery2.py, scripts/audit_h31_signed_returns.py, scripts/audit_h31_signed_returns_recovery1.py, scripts/audit_h31_signed_returns_import_recovery2.py]
+  - action: Updated state/findings/log/two scoped reports and same ACTIVEdbh schedule/thread for next teacher integration; no simulator remains running.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, outputs/behavior_signal_summary/dbh_h31/h31b1_current_feature_report.md, outputs/behavior_signal_summary/dbh_h31/h31b2_signed_return_report.md]
+claims_touched:
+  - {id: C26, action: updated_historical_scope, provenance: ai-executed}
+  - {id: C27, action: updated_historical_scope, provenance: ai-executed}
+  - {id: C28, action: created, provenance: ai-executed}
+  - {id: C29, action: created, provenance: ai-executed}
+open_threads:
+  - Teacher31101/31102 continuous1800s collection and BC/critic real updates need concrete harness/config/budget/hash registration.
+  - Real per-state/action return support and student31103 safety have not been validated or authorized by software checks.
+  - Signed metric compatibility must not be conflated with favorable traffic performance or physical safety.
+  - Same-capacity permutation and dual10percent independent formal remain gated/unread/unestablished.
+ai_suggestions_pending:
+  - R-CVPO/BH-R-CVPO remain AI-selected bounded hypotheses,not user-certified optimal algorithms.
+  - Reference-only probe safety and sampled estimated-cost constraints do not certify learned all16joint control.

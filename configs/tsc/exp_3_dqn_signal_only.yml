@@ -1,0 +1,17 @@
+includes:
+  - configs/experiments_behavior_signal/3_dqn_signal_only.yml
+
+world:
+  seed: 42
+
+trainer:
+  episodes: 1
+  steps: 100
+  test_steps: 0
+  learning_start: 0
+  buffer_size: 512
+  update_model_rate: 1
+  update_target_rate: 10
+
+model:
+  batch_size: 1

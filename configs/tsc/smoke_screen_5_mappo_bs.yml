@@ -1,0 +1,2 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_algorithm_screening/smoke_screen_5_mappo_bs.yml

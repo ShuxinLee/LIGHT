@@ -1,0 +1,15 @@
+includes:
+  - configs/experiments_dbh_redesign_v2/exp_redesign_01_ppo_lc.yml
+
+model:
+  name: exp_redesign_h5_ppo_lc
+
+redesign_h5:
+  method_name: PPO-LC
+  hypothesis: reliability_aware_film_on_frozen_ppo_state
+  behavior_fusion: none
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false
+

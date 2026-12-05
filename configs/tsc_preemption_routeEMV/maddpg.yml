@@ -1,0 +1,54 @@
+includes:
+  - configs/tsc_preemption_routeEMV/base.yml
+
+model:
+  name: maddpg
+  train_model: True
+  test_model: True
+  load_model: False
+
+  # observation augmentation (consistent with MA2C)
+  phase: True
+  one_hot: True
+
+  # MADDPG core
+  global_critic: True
+  gamma: 0.99
+  tau: 0.01
+  gumbel_tau: 1.0
+
+  # optim
+  learning_rate_actor: 0.0005
+  learning_rate_critic: 0.001
+  hidden_dim: 256
+  batch_size: 256
+  grad_clip: 0.5
+
+  # replay / update
+  replay_size: 50000
+  update_interval: 512
+  updates_per_train: 1
+
+  # exploration (epsilon-greedy on phases)
+  epsilon: 0.30
+  epsilon_decay: 0.995
+  epsilon_min: 0.05
+
+  # reward shaping (same knobs as MA2C, used in get_reward())
+  reward_scale: 0.005
+  stay_bonus: 0.0
+
+trainer:
+  episodes: 200
+  steps: 3600
+  test_steps: 3600
+  action_interval: 10
+  yellow_length: 3
+
+  learning_start: 0
+  buffer_size: 4096
+  update_model_rate: 1
+  update_target_rate: 10
+
+logger:
+  save_rate: 20

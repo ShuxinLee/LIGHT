@@ -1,0 +1,34 @@
+includes:
+  - configs/experiments_dbh_redesign_h14/exp_redesign_h14_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h14_shared_recurrent_ppo
+  h14_recurrent_hidden_width: 32
+  h14_sequence_length: 16
+  h14_log_interval_queries: 10
+  h14_diagnostic_interval_updates: 1
+
+redesign_h14:
+  method_name: Shared-Recurrent-PPO
+  recurrent_memory: true
+  actor_recurrent_memory: true
+  critic_recurrent_memory: true
+  recurrent_cell: GRU
+  recurrent_layers: 1
+  recurrent_hidden_width: 32
+  recurrent_sequence_length: 16
+  recurrent_residual_bias: false
+  recurrent_residual_initialization: 0.0
+  per_intersection_hidden: true
+  reset_hidden_each_episode: true
+  causal_local_history_only: true
+  cross_intersection_carryover: false
+  cross_episode_carryover: false
+  behavior_input: false
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

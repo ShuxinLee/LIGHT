@@ -1,0 +1,29 @@
+includes:
+  - configs/experiments_dbh_redesign_h4/exp_redesign_h4_shared_ppo_lc.yml
+
+world:
+  behavior_data:
+    enabled: false
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h16_shared_ppo_lc
+
+redesign_h16:
+  method_name: Shared-PPO-LC
+  hypothesis: intersection_specific_critic_heads
+  local_critic_heads: false
+  shared_actor: true
+  shared_critic_trunk: true
+  behavior_input: false
+  parameter_sharing: complete
+  pooled_rollouts: true
+  per_intersection_gae: true
+  global_advantage_normalization: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

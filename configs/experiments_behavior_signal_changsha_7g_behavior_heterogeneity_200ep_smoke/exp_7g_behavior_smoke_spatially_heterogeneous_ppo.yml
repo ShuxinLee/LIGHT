@@ -1,0 +1,63 @@
+includes:
+- configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_01_ppo_base_200ep.yml
+world:
+  network: changsha4x4_behavior_spatially_heterogeneous
+  interface: libsumo
+  only_signal_control: true
+  disable_route_guidance: true
+  disable_emv_injection: true
+  disable_emv_preemption: true
+  disable_reroute: true
+  disable_dynamic_assignment: true
+  behavior_data:
+    enabled: true
+    style_distribution_file: data/behavior/changsha/heterogeneity_scenarios/behavior_state_spatially_heterogeneous.csv
+    intersection_mapping_file: data/behavior/changsha/intersection_grid_mapping.csv
+    simulation_start_time: '2023-09-08 18:30:00'
+    time_bin_minutes: 15
+    default_behavior: uniform
+  behavior_state:
+    enabled: false
+  behavior_reward:
+    enabled: false
+  behavior_perturbation:
+    enabled: false
+    mode: none
+model:
+  name: ppo
+  use_behavior_gate: false
+  use_behavior_graph: false
+  use_behavior_confidence: false
+  behavior_gate: false
+  behavior_graph: false
+  behavior_confidence: false
+  behavior_confidence_gate: false
+  use_gpu: true
+  device: cuda
+  log_behavior_gate: false
+  diagnostic_log_interval_steps: 60
+  diagnostic_dir: outputs/behavior_signal_7g_behavior_heterogeneity_smoke/changsha/diagnostics/exp_7g_behavior_smoke_spatially_heterogeneous_ppo
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+  test_when_train: false
+partc_7g_d_behavior_heterogeneity:
+  stage: 7G-D-Driving-Behavior-Heterogeneity-Sensitivity-200ep
+  scenario_name: spatially_heterogeneous
+  method: PPO
+  engineering_name: PPO
+  behavior_composition:
+    calm: 0.34
+    neutral: 0.33
+    aggressive: 0.33
+  behavior_state_file: data/behavior/changsha/heterogeneity_scenarios/behavior_state_spatially_heterogeneous.csv
+  route_file: data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml
+  vtype_file: data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.vtype.xml
+  route_equivalence_audit: data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous_route_equivalence_audit.md
+  synthetic_behavior_profile: true
+  demand_scale: 1.0
+  behavior_reward: false
+  behavior_graph: false
+  behavior_confidence: false
+  smoke: true

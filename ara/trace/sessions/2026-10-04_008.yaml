@@ -1,0 +1,104 @@
+session_id: 2026-10-04_008
+date: '2026-10-04'
+mode: post_task_epilogue
+scope: completed_h29d_engineering_and_h29e_registered_screen_setup_not_final_research_completion
+user_intent:
+  provenance: user
+  statement: Autonomously continue genuine H29 redesign with native temporal fairness and bounded paired screening, not old service fitting.
+actions:
+  provenance: ai-executed
+  native_adapters: utils/traffic/h29_baseline_adapters.py
+  five_arm_runner: scripts/run_h29_matched_harness.py
+  five_arm_auditor: scripts/audit_h29_matched_harness.py
+  screen_runtime: utils/traffic/h29_screen_runtime.py
+  screen_runner: scripts/run_h29_bounded_screen.py
+  screen_auditor: scripts/audit_h29_bounded_screen.py
+  screen_analyzer: scripts/analyze_h29_bounded_screen.py
+  original_agent_world_trainer_modified: false
+  word_or_PDF_generated: false
+h29d:
+  provenance: ai-executed
+  fresh_seed: 1812
+  registered_utc: '2026-10-04T19:29:57.235577Z'
+  software_tests_passed: 42
+  test_seconds: 4.687
+  completed_runs: 5
+  failed_runs: 0
+  independent_checks_passed: 416
+  per_tick_and_temporal_mean_error: 0
+  metric_max_error: 2.78e-16
+  safety_route_type_phase_errors: 0
+  q_transitions_per_arm: 480
+  q_optimizer_steps_per_arm: 27
+  native_ppo_real_updates: 0
+  native_ppo_source_fixture_samples: 1024
+  native_ppo_source_fixture_steps_per_network: 64
+  software_fixture_is_not_traffic_training: true
+  wall_seconds: [23.628472352, 11.810083742, 11.993794241, 16.392130531, 16.573960149]
+  no_smoke_ranking: true
+h29e:
+  provenance: ai-executed
+  protocol: experiments/h29-movement-competitive-ddqn/protocol_bounded_screen_v1.md
+  registered_before_screen_data: true
+  registered_utc: '2026-10-04T19:58:58.819506Z'
+  train_seeds: [1821, 1822, 1823]
+  endpoint_seeds: [1921, 1922, 1923]
+  arms: [PPO, APC_DDQN, BH_APC_DDQN, MaxPressure, neutral_N_MPC]
+  expected_runs: 15
+  episodes: 50
+  train_seconds_per_episode: 1800
+  endpoint_seconds: 1800
+  software_tests_passed: 49
+  software_test_seconds: 7.042
+  source_config_input_hashes: 112
+  library_hashes: 2
+  launched_utc: '2026-10-04T20:01:26.067057Z'
+  launch_command: python -u scripts/run_h29_bounded_screen.py --all --resume --max-parallel 2
+  controller_pid: 350
+  worker_pids: [434, 433]
+  completed_runs_at_snapshot: 0
+  running_runs_at_snapshot: 2
+  pending_runs_at_snapshot: 13
+  failed_runs_at_snapshot: 0
+  observed_training_episodes_in_progress: [7, 8]
+  observed_completed_training_episodes: [6, 7]
+  observed_training_teleports: [224, 10]
+  observed_training_collisions: [0, 0]
+  first_native_ppo_rollout_updated_nodes: 16
+  observed_apc_optimizer_steps: 1288
+  all_failure_logs_and_seeds_retained: true
+  interim_endpoint_control_claim: false
+  confirmation_authorized: false
+  formal_authorized: false
+operations:
+  provenance: ai-executed
+  frozen_worker_maximum: 2
+  available_wsl_memory_mib: 17447
+  swap_used_mib: 0
+  gpu_used_mib: 1902
+  gpu_total_mib: 16303
+  latest_account_short_remaining_pct: 38
+  latest_account_weekly_remaining_pct: 43
+  account_capacity_is_not_task_specific_cost: true
+  same_automation_id: dbh
+  automation_active: true
+  automation_interval_minutes: 120
+  actual_automation_thread_preserved: true
+  no_duplicate_controller: true
+  post_launch_registered_hashes_still_match: true
+  updated_state_findings_log: true
+limitations:
+  - H29D is engineering only;H29E endpoint comparison has not finished.
+  - Current intention and synthetic labels are privileged inputs,not future turns or field labels.
+  - Both live training arms show retained teleports,safety eligibility cannot be assumed or rescued.
+  - Queue/delay control gain,independent dual10percent and global optimality remain unestablished.
+next:
+  provenance: ai-executed
+  action: Monitor real controller/child/auditor/analyzer;independently review full completed artifacts and unchanged gates before any fresh confirmation.
+claims: [C20, C21]
+updated_claim: C16
+nodes: [N34, N35, N36]
+evidence:
+  - outputs/behavior_signal_summary/dbh_h29/h29d_preflight_summary.md
+  - outputs/behavior_signal_summary/dbh_h29/h29e_pre_run_check.md
+  - outputs/behavior_signal_summary/dbh_h29/h29e_monitor_latest.md

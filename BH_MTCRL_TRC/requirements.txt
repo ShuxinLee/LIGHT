@@ -1,0 +1,13 @@
+# BH-MTCRL — verified against the interpreter used for every experiment
+# Python 3.9.13 (D:\Anconda\python.exe), no CUDA available (CPU-only torch).
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+scikit-learn==1.0.2
+statsmodels==0.13.2
+matplotlib==3.5.2
+torch==2.1.1
+PyYAML==6.0
+# SUMO 1.23.1 must be installed separately; traci/sumolib are imported from
+# %SUMO_HOME%\tools (add it to PYTHONPATH).  gym / libsumo / lightgbm are NOT
+# required by this project and could not be installed on the experiment machine.

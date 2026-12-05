@@ -1,0 +1,13 @@
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+  test_when_train: false
+
+logger:
+  save_rate: 999
+
+bg_ppo_200ep_smoke:
+  seed: 42
+  expected_output_dir: outputs/behavior_signal_bg_ppo_200ep_smoke/changsha
+

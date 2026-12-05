@@ -1,0 +1,100 @@
+task:
+  description: use RL methods to optimize traffic signal control problems
+  task_name: tsc_preemption
+
+world:
+# necessary and distinctive parameters for simulators
+  interval: 1.0
+  seed: 0
+  dir: data/
+
+  saveReplay: True
+  report_log_mode: normal # cbengine
+  report_log_rate: 10
+
+  no_warning: True
+  gui: False
+  rlTrafficLight: True
+
+  # Signal-control-only experiments keep fixed OD/routes and disable guidance.
+  only_signal_control: True
+  disable_route_guidance: True
+  disable_emv_injection: True
+  disable_emv_preemption: True
+
+  # Stage 2 only exposes behavior data access; it does not change state/reward/action.
+  behavior_data:
+    enabled: false
+    style_distribution_file: ""
+    intersection_mapping_file: ""
+    simulation_start_time: ""
+    time_bin_minutes: 15
+    default_behavior: "uniform"
+  behavior_state:
+    enabled: false
+    features:
+      - calm_share
+      - neutral_share
+      - aggressive_share
+      - behavior_entropy
+    normalize_entropy: true
+  behavior_reward:
+    enabled: false
+    mode: "risk_weighted_queue"
+    lambda_aggressive: 0.2
+    lambda_entropy: 0.1
+    normalize_entropy: true
+    clip_risk_weight: true
+    min_risk_weight: 1.0
+    max_risk_weight: 1.5
+    log_components: true
+
+  emv_preemption: intrusive   # none / intrusive
+  emv_preemption_distance: 200
+  emv_preemption_release: 3
+  emv_preemption_debug: false
+
+
+trainer:
+  thread: 4
+  ngpu: 0
+  learning_start: 5000
+  buffer_size: 5000
+  steps: 3600
+  test_steps: 3600
+  yellow_length: 5
+  action_interval: 10
+  episodes: 200
+  update_model_rate: 1
+  update_target_rate: 10
+  test_when_train: False
+
+model:
+  name: "non-rl"
+  train_model: False
+  test_model: True
+  load_model: False
+  graphic: False
+  vehicle_max: 1 # TODO: what is this for
+  learning_rate: 0.001
+  batch_size: 64
+  gamma: 0.95
+  epsilon: 0.5
+  epsilon_decay: 0.99
+  epsilon_min: 0.05
+  grad_clip: 5.0
+
+  one_hot: False
+  phase: False
+
+logger:
+#  root_dir: "data/output_data/"
+  root_dir: "data_with_emv/"
+  log_dir: "logger/"
+  replay_dir: "replay/"
+  model_dir: "model/"
+  data_dir: "dataset/"
+  save_model: True
+  save_rate: 5
+  attention: False
+

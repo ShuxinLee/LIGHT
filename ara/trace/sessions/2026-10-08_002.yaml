@@ -1,0 +1,35 @@
+session:
+  id: 2026-10-08_002
+  timestamp: '2026-10-08'
+  summary: H32 native on-policy interfaces and fresh evaluation probe pass; preserved import and fixture failures; real traffic training still pending
+events_logged:
+  - {type: experiment, id: N68, provenance: ai-executed, summary: Preserve import-before-test failure and subsequent66PASS/3fixture errors without changing production assertions.}
+  - {type: experiment, id: N69, provenance: ai-executed, summary: Bounded fixture-generator correction passes SAME69 assertions and2277independent software checks;306protected hashes unchanged.}
+  - {type: experiment, id: N70, provenance: ai-executed, summary: Separately registered fresh32101evaluation probe600ticks passes174341independent checks;actual observation dimension16;zero safety errors and zero training updates.}
+  - {type: decision, id: N71, provenance: ai-executed, summary: Update same ACTIVEdbh monitor for source-tested and separately registered H32B3 genuine-update harness; no new traffic authorization.}
+ai_actions:
+  - action: Implemented actual-dimension causal frame/label/metric interface, episode-boundary-aware GAE and an external native PPO boundary wrapper; original agent/world/trainer files unchanged.
+    provenance: ai-executed
+    files_changed: [utils/traffic/h32_on_policy_interface.py, utils/traffic/h32_native_ppo_boundary.py, tests/test_h32_on_policy_interface.py]
+  - action: Preserved original SUMO import failure and recovery1 fixture errors; versioned recovery2 corrects hand-written signed delay and one-row endpoint caching only, with identical production checks and gates.
+    provenance: ai-executed
+    files_changed: [tests/test_h32_rollout_fixture_recovery2.py, scripts/check_h32_rollout_fixture_recovery2.py, scripts/review_h32_rollout_fixture_recovery2.py]
+  - action: Froze fresh32101actual input/config/library hashes before300s evaluation, ran WSL-local exclusive probe and independently rebuilt rewards, queue, signed delay, phase clocks, native features and label mapping.
+    provenance: ai-executed
+    files_changed: [experiments/h32-pareto-asymmetric-ppo/protocol_native_probe_v1.md, experiments/h32-pareto-asymmetric-ppo/settings_native_probe_v1.json, scripts/run_h32_native_probe.py, scripts/audit_h32_native_probe.py, tests/test_h32_native_probe_configuration.py]
+  - action: Updated state/findings/log and scoped progress report; same automation ACTIVE with preserved thread/name/30min cadence and quiet notification policy; wrote B3 plan only, not training authorization.
+    provenance: ai-executed
+    files_changed: [research-state.yaml, findings.md, research-log.md, experiments/h32-pareto-asymmetric-ppo/plan_genuine_update_probe_v1.md, outputs/behavior_signal_summary/dbh_h32/h32b_interface_progress_report.md]
+claims_touched:
+  - {id: C31, action: retained_untested_control_hypothesis, provenance: ai-executed}
+  - {id: C33, action: created_scoped_source_update_evidence, provenance: ai-executed}
+  - {id: C34, action: created_scoped_native_evaluation_evidence, provenance: ai-executed}
+open_threads:
+  - H32B3 actual training harness and actual pre-data registration are not complete; reserved32102 is unread and unrun.
+  - Source1024rows/64committed software updates do not establish real-traffic optimizer behavior or learned-policy safety.
+  - Fresh32101is engineering-only, not fitting or method selection. No control improvement, behavioral increment or formal dual10percent result exists.
+  - Actual observation dimension16 gives38315nominal parameters/node and613040/all16; old H32A counts apply to dimension12 fixtures only.
+  - Paired rollout budget must distinguish native64optimizer steps/node from candidate64global attempts, commits, rejection and total compute.
+ai_suggestions_pending:
+  - Keep proposed six1800s episodes plus300s evaluation bounded; separately freeze source/config/input/library hashes and budgets before running any genuine update.
+  - Preserve all failures, signed negative delays, unfinished trips and retired/unread seeds; do not weaken guards to force an update or infer safety from a short untrained path.

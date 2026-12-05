@@ -1,0 +1,28 @@
+includes:
+  - configs/experiments_dbh_redesign_h17/exp_redesign_h17_shared_ppo_lc.yml
+
+model:
+  name: exp_redesign_h17_shared_phase_behavior_residual_ppo
+  h17_count_scale: 20.0
+  h17_phase_hidden: 16
+  h17_strict_unknown_types: true
+  h17_provider_log_interval_queries: 240
+  h17_diagnostic_interval_updates: 20
+  h17_online_vtype_type_map:
+    behavior_calm: calm
+    behavior_neutral: neutral
+    behavior_aggressive: aggressive
+
+redesign_h17:
+  method_name: Shared-PhaseBehaviorResidual-PPO
+  phase_behavior_residual: true
+  behavior_input: true
+  information_source: current_phase_incoming_lane_vtype_counts
+  phase_feature_order: [calm_count, neutral_count, aggressive_count, observed]
+  phase_encoder: linear_4_16_relu_linear_16_1
+  residual_initialization: exact_zero_final_layer
+  actor_base_initialization: exact_h4_copy
+  critic_behavior_input: false
+  current_step_only: true
+  provider_read_only: true
+

@@ -1,0 +1,14 @@
+includes:
+  - configs/experiments_dbh_redesign_h10/exp_redesign_h10_shared_pressure_residual_ppo.yml
+
+model:
+  name: smoke_redesign_h10_shared_pressure_residual_ppo
+
+trainer:
+  episodes: 1
+  steps: 300
+  test_steps: 300
+
+redesign_h10:
+  phase: paired_smoke_and_pressure_probe
+  frozen_seeds: [191]

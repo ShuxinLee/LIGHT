@@ -1,0 +1,44 @@
+session: 2026-10-04_004
+recorded_as: post_task_epilogue
+user_intent:
+  provenance: user
+  request: Continue startup/service correspondence before a minimal behavior correction,not added complexity.
+actions:
+  - provenance: ai-executed
+    action: Implement isolated read-only actual phase-clock collector and immutable neutral-runner adapter.
+  - provenance: ai-executed
+    action: Test32fixtures;preserve prefreeze Python310 syntaxfailure and fixbefore simulations.
+  - provenance: ai-executed
+    action: Complete smoke1640 and paired neutral-only measurements1641/1642,max2workers.
+  - provenance: ai-executed
+    action: Independently reconstruct rawclocks,crossings,leaders,rank/headway/intercept arithmetic.
+    checks_passed: 5781039
+outcome:
+  provenance: ai-executed
+  first_latency_median_seconds: 1.0
+  old_observer_lag_seconds: 0.5
+  first_discharges: 5985
+  six_prefix_sequences: 322
+  pure_style_sequences: [5, 0, 2]
+  decision: INSUFFICIENT_SERVICE_INTERCEPT_IDENTIFICATION
+  correction_authorized: false
+  training_authorized: false
+prospective_pivot:
+  provenance: ai-suggested
+  protocol: experiments/h28-shared-startup-prefix-count/protocol_v1.md
+  status: registered_not_implemented_not_run
+  description: Shared first latency,oneversusthree follower headways,initial-prefix count prediction.
+continuation:
+  provenance: ai-executed
+  automation_id: dbh
+  status: ACTIVE
+  interval_minutes: 30
+evidence:
+  - outputs/behavior_signal_summary/dbh_h27/h27_service_clock_identifiability_report.md
+  - outputs/behavior_signal_summary/dbh_h27/collection_v1/independent_analysis_audit.json
+  - outputs/behavior_signal_summary/dbh_h27/collection_v1/analysis/summary.json
+constraints:
+  unchanged: [OD, departure_schedule, routes, vehicle_types, reward, actions, neutral_controller]
+  parameter_fit_count: 0
+  word_generated: false
+  final_ten_percent_control_success: false

@@ -1,0 +1,7 @@
+includes:
+  - configs/experiments_behavior_signal_changsha/1_fixedtime_signal_only_changsha.yml
+
+world:
+  seed: 42
+  network: changsha4x4
+  interface: traci

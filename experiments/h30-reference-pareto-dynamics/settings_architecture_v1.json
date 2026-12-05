@@ -1,0 +1,32 @@
+{
+  "stage": "H30A_SOFTWARE_ONLY",
+  "module": "utils/traffic/reference_pareto_dynamics.py",
+  "test_module": "tests.test_h30_reference_pareto_dynamics",
+  "protocol": "experiments/h30-reference-pareto-dynamics/protocol_architecture_v1.md",
+  "design": "experiments/h30-reference-pareto-dynamics/design_v1.md",
+  "output_root": "outputs/behavior_signal_summary/dbh_h30/architecture_v1",
+  "traffic_dim": 12,
+  "behavior_dim": 6,
+  "output_names": ["delta_queue", "delta_dimensionless_delay", "delta_scheme_a_cost"],
+  "ridge_lambda": 1.0,
+  "minimum_fit_samples": 64,
+  "calibration_quantile": 0.9,
+  "minimum_calibration_samples": 64,
+  "strict_improvement_epsilon": 1e-9,
+  "expected_intersections": 16,
+  "native_actions_per_intersection": 4,
+  "runner_timeout_seconds": 180,
+  "reference_inputs": [
+    "utils/traffic/network_predictive_control_recovery1.py",
+    "utils/traffic/phase_pressure.py",
+    "configs/tsc/b22_confirm_ppo_s1121.yml",
+    "configs/sim/b22_confirm_ppo_s1121.cfg",
+    "experiments/h24-literature-driven-network-control/settings_recovery1.json",
+    "data/raw_data/changsha4x4/changsha4x4.net.xml",
+    "data/sumo/changsha4x4/heterogeneity_scenarios/spatially_heterogeneous.rou.xml"
+  ],
+  "protected_registration": "outputs/behavior_signal_summary/dbh_h29/bounded_screen_v1/registration.json",
+  "simulation_authorized": false,
+  "long_training_authorized": false,
+  "formal_authorized": false
+}

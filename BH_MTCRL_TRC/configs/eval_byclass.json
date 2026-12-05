@@ -1,0 +1,16 @@
+{
+ "config": "configs/default.yaml",
+ "tag": "_v3",
+ "end": 3600,
+ "clearance": 1200,
+ "mode": "vehicle",
+ "dump_edges": false,
+ "test_seeds": [0, 1, 2],
+ "out_dir": "results/eval/byclass",
+ "methods": [
+  {"label": "FixedTime", "algo": "fixed_time"},
+  {"label": "MP_EcoRoute", "algo": "mp_ecoroute"},
+  {"label": "MTNB_s1", "algo": "mt_no_behavior", "train_seed": 1},
+  {"label": "BH_s1", "algo": "bh_mtcrl", "train_seed": 1}
+ ]
+}

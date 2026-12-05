@@ -1,0 +1,26 @@
+includes:
+  - configs/experiments_dbh_redesign_h6/exp_redesign_h6_shared_ppo_lc.yml
+
+world:
+  behavior_state:
+    enabled: true
+  behavior_reward:
+    enabled: false
+
+model:
+  name: exp_redesign_h6_shared_dbh_film_ppo
+  behavior_max_trip_count: 20.0
+  film_scale: 0.25
+  h6_diagnostic_interval_updates: 20
+
+redesign_h6:
+  method_name: Shared-DBH-FiLM-PPO
+  hypothesis: behavior_conditioned_parameter_sharing
+  behavior_fusion: identity_initialized_reliability_film
+  parameter_sharing: true
+  pooled_rollouts: true
+  per_intersection_gae: true
+  objective_changed: false
+  action_changed: false
+  reward_changed: false
+  route_changed: false

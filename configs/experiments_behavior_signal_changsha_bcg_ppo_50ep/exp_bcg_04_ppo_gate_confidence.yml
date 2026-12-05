@@ -1,0 +1,19 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bcg_ppo_50ep/base_bcg_ppo_50ep.yml
+
+model:
+  name: bcg_ppo
+  behavior_fusion: gated_residual
+  use_behavior_gate: true
+  use_behavior_graph: false
+  use_behavior_confidence: true
+
+bcg_screening:
+  experiment_id: 4
+  experiment_name: "PPO/IPPO+Confidence Gate"
+  behavior_state_enabled: true
+  behavior_gate: true
+  behavior_confidence: true
+  behavior_graph: false
+  behavior_confidence_gate: true
+  behavior_graph: false

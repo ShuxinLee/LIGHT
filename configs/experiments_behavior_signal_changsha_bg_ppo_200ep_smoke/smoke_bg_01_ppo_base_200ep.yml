@@ -1,0 +1,4 @@
+includes:
+  - configs/experiments_behavior_signal_changsha_bg_ppo_200ep/exp_bg_01_ppo_base_200ep.yml
+  - configs/experiments_behavior_signal_changsha_bg_ppo_200ep_smoke/base_bg_ppo_200ep_smoke.yml
+
